@@ -1,7 +1,7 @@
 {
   "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=291447&type=HTML&mobileYn=&efYd=20261027": {
     "title": "[법령] 산업안전보건법",
-    "summary": "일부개정 | 공포 2026-10-27 | 시행 2026-10-27 | 소관: 고용노동부 | 개정 이유: [일부개정] ◇ 개정이유 및 주요내용 사업주 또는 도급인의 작업중지 의무 사유에 산업재해가 발생할 급박한 위험이 있어 근로자 등이 작업중지를 요구하는 경우 등을 추가하고, 근로자의 작업중지권 행사 요건을 완화하며, 고용노동부장관의 시정조치 명령을 받은 사업주는 시정조치를 완료할 때까지 작업을 할 수 없도록 하고, 건설공사 기간의 연장 사유에 폭염ㆍ한파를 추가하는 한편, 최근 3년간 산업재해 발생으로 영업정지 처분을 2회 이상 받은 사업주가 다시 영업정지 요청 대상이 된 경우에는 고용노동부장관이 관계 행정기관의 장에게 해당 사업의 등…",
+    "summary": "일부개정 | 공포 2026-10-27 | 시행 2026-10-27 | 소관: 고용노동부",
     "source": "법제처 (공공데이터포털 API)",
     "date": "2026-10-27",
     "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=291447&type=HTML&mobileYn=&efYd=20261027",
@@ -10,7 +10,7 @@
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=228817&type=HTML&mobileYn=&efYd=20220127": {
     "title": "[법령] 중대재해 처벌 등에 관한 법률",
-    "summary": "제정 | 공포 2021-01-26 | 시행 2022-01-27 | 소관: 고용노동부,공정거래위원회,국토교통부,기후에너지환경부,법무부,산업통상부,중소벤처기업부 | 개정 이유: [제정] ◇ 제정이유 현대중공업 아르곤 가스 질식 사망사고, 태안화력발전소 압사사고, 물류창고 건설현장 화재사고와 같은 산업재해로 인한 사망사고와 함께 가습기 살균제 사건 및 4ㆍ16 세월호 사건과 같은 시민재해로 인한 사망사고 발생 등이 사회적 문제로 지적되어 왔음. 이에 사업주, 법인 또는 기관 등이 운영하는 사업장 등에서 발생한 중대산업재해와 공중이용시설 또는 공중교통수단을 운영하거나 위험한 원료 및 제조물을 취급하면서 안전ㆍ보건 조치의무를 위반하여 인명사고가 발생한 중대시민재해의 경우, 사업주와 경영책임자 및 법인 등을 처벌…",
+    "summary": "제정 | 공포 2021-01-26 | 시행 2022-01-27 | 소관: 고용노동부,공정거래위원회,국토교통부,기후에너지환경부,법무부,산업통상부,중소벤처기업부",
     "source": "법제처 (공공데이터포털 API)",
     "date": "2021-01-26",
     "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=228817&type=HTML&mobileYn=&efYd=20220127",
@@ -19,7 +19,7 @@
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=259933&type=HTML&mobileYn=&efYd=20250807": {
     "title": "[법령] 위험물안전관리법",
-    "summary": "타법개정 | 공포 2024-02-06 | 시행 2025-08-07 | 소관: 소방청 | 개정 이유: [일부개정] ◇ 개정이유 및 주요내용 종전 유독물질의 범주를 인체급성유해성물질, 인체만성유해성물질, 생태유해성물질로 차등화하고, 유해화학물질을 인체급성유해성물질, 인체만성유해성물질, 생태유해성물질 및 사고대비물질로 정비하며, 이 법의 적용범위에서 「폐기물관리법」에 따른 지정 폐기물을 제외하고, 소비자가 유해화학물질을 일상생활에서 사용하는 경우에 대해서는 유해화학물질의 일반적인 취급ㆍ관리 의무에서 제외할 수 있도록 특례를 신설하며, 금지ㆍ제한ㆍ허가물질을 국내에 유통하지 아니하고 국외로 전량 수출하기 위하여 제조ㆍ수입하거나 시험용ㆍ연구…",
+    "summary": "타법개정 | 공포 2024-02-06 | 시행 2025-08-07 | 소관: 소방청",
     "source": "법제처 (공공데이터포털 API)",
     "date": "2024-02-06",
     "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=259933&type=HTML&mobileYn=&efYd=20250807",
@@ -71,14 +71,59 @@
     "original_title": "",
     "lang": "ko"
   },
-  "https://www.donga.com/news/Society/article/all/20261204/135141119/2": {
-    "title": "‘근로감독’ 권한 넘겨받은 지자체, 인건비 두고 정부와 마찰",
-    "summary": "일터에 안전장치를 갖췄는지, 월급은 제때 주는지 등을 점검하는 ‘근로감독’ 권한이 8일부터 중앙정부에서 서울·경기 등 지방자치단체로 단계적으로 넘어간다. 1953년 근로기준법 제정 이후 73년 만의 변화다. 그런데 감독관 인건비를 누가 낼지를 두고 정부와 지자체가 맞서고 있다. 지자체들은 정부 안대로 감독관이 모두 충원되는 2029년까지 해마다 수십억 원의 비용이 더 발생할 것으로 추산한다. 4월 제정된 노동감독관 직무집행법이 이달 8일 시행되면 고용노동부 장관은 근로감독 권한 일부를 시·도지사에게 넘길 수 있다. 대상은 종사자 30명 미만 사업장으로 전체 사업장의 95% 이상이다. 산업안전보건법·근로기준법 위반 여부를 단속하던 ‘근로감독관’도 ‘노동감독관’으로 이름이 바뀐다. 노동부가 한 해 감독하는 사업장은 약 5만4000곳으로 전체의 2.6%에 그친다. 정부 인력만으로는 작은 사업장까지 살피기 어려워 지자체와 권한을 나누는 것이다. 문제는 돈이다. 노동부가 시도별로 배정한",
+  "https://www.donga.com/news/Society/article/all/20261204/135143635/1": {
+    "title": "하남 도로서 재활용품 수집차량 화재…40분 만에 진화",
+    "summary": "4일 오전 10시 58분께 경기 하남시 초이동 한 도로를 달리던 재활용품 수집 차량에서 불이 나 약 40분 만에 꺼졌다.소방 당국에 따르면 운전자는 스스로 대피해 인명 피해는 발생하지 않았다.목격자 신고를 접수한 소방 당국은 장비 18대와 인력 45명을 투입해 오전 11시 38분께 화재를 진압했다.불은 재활용품 수집 차량을 모두 태운 것으로 전해졌다.경찰과 소방 당국은 엔진 주변에서 불이 시작된 것으로 보고 정확한 화재 경위를 조사 중이다.(하남=뉴스1)",
     "source": "동아일보 (사회/사고)",
     "date": "2026-12-04",
-    "link": "https://www.donga.com/news/Society/article/all/20261204/135141119/2",
+    "link": "https://www.donga.com/news/Society/article/all/20261204/135143635/1",
     "original_title": "",
     "lang": "ko"
+  },
+  "https://www.etnews.com/20261204000185": {
+    "title": "[ET특징주] 오전까진 '불기둥', 오후되자 '털썩'…삼성전자·SK하이닉스 약세 전환",
+    "summary": "미국발 반도체 훈풍에 장 초반 강세를 보였던 삼성전자와 SK하이닉스가 오후 들어 급격히 하락하고 있다. 챗GPT 개발사 오픈AI의 매출 부진 소식에 인공지능(AI) 산업의 수익성 우려가 재부각되면서 국내 증시 전반의 투자심리가 얼어붙은 것으로 풀이된다. 4일 오후 1시 5분 기준 삼성전자(005930)와 SK하이닉스(000660)는 전 거래일 대비 각각 3.28%, 3.07% 하락한 가격에 거래되고 있다. 이날 오전 9시25분께 삼성전자가 2.",
+    "source": "전자신문 IT",
+    "date": "2026-12-04",
+    "link": "https://www.etnews.com/20261204000185",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261204000169": {
+    "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
+    "summary": "인공지능(AI) 메모리 수요를 등에 업고 사상 처음 연간 수출 1조달러를 넘어선 뒤 맞은 첫 무역의 날, 정부가 '제품을 잘 파는 나라'를 넘어 '세계와 함께 성장하는 나라'로 무역 전략을 바꾸겠다고 밝혔다. 반도체에 쏠린 수출 구조를 다변화하고, 수출 성과가 지역과 중소기업, 일자리로 퍼지도록 하겠다는 구상이다. 산업통상부와 한국무역협회(KITA)는 4일 서울 삼성동 코엑스에서 '제63회 무역의 날' 기념식을 열고 수출 1조달러 시대의 新무역",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-04",
+    "link": "https://www.etnews.com/20261204000169",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261204000026": {
+    "title": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고 등급",
+    "summary": "NH투자증권은 글로벌 환경정보 공개기관인 탄소정보공개프로젝트(CDP)의 '2026 기후변화 대응 평가'에서 최고 등급인 A를 2년 연속 받았다고 4일 밝혔다. CDP는 매년 전 세계 주요 기업의 기후변화 대응 전략과 온실가스 배출량, 감축 노력 등을 평가한다. NH투자증권은 지배구조, 사업전략, 감축목표 등 세부 평가 영역 17개 가운데 12개에서 A등급을 받았다. 올해는 CDP에 제출한 답변과 증빙자료를 외부 전문기관에서 검증받았다. 임철순",
+    "source": "전자신문 IT",
+    "date": "2026-12-04",
+    "link": "https://www.etnews.com/20261204000026",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.semiconductor-digest.com/micross-launches-u-s-based-300mm-wafer-bumping-capability/?utm_source=rss&utm_medium=rss&utm_campaign=micross-launches-u-s-based-300mm-wafer-bumping-capability": {
+    "title": "Micross, 미국 기반 300mm 웨이퍼 범핑 기능 출시",
+    "summary": "항공우주, 국방, 우주, 의료 및 산업 응용 분야를 위한 Hi-Rel 마이크로 전자 제품 및 서비스를 제공하는 글로벌 공급업체인 Micross Components는 오늘 Durham 시설에서 주요 기능 업그레이드를 발표했습니다. 이곳에서 회사는 현재 고급 패키징 응용 분야를 위한 300mm 웨이퍼 범핑을 제공하고 있습니다. Micross가 미국 기반 300mm 웨이퍼 범핑 기능을 출시한 포스트가 Semiconductor Digest에 처음으로 게재되었습니다.",
+    "source": "Semiconductor Digest",
+    "date": "2026-12-04",
+    "link": "https://www.semiconductor-digest.com/micross-launches-u-s-based-300mm-wafer-bumping-capability/?utm_source=rss&utm_medium=rss&utm_campaign=micross-launches-u-s-based-300mm-wafer-bumping-capability",
+    "original_title": "Micross Launches U.S.-Based 300mm Wafer Bumping Capability",
+    "lang": "en"
+  },
+  "https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/?utm_source=rss&utm_medium=rss&utm_campaign=hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology": {
+    "title": "Hitachi High Tech와 Fractilia, EUV 패턴 계측 자동화 목표",
+    "summary": "공동 작업에는 선도적인 반도체 장치 제조업체의 대량 제조에서 프로세스 제어 및 수율 개선에 기여하는 진화하는 측정 시스템 서비스에 장비 플랫폼과 소프트웨어를 통합하고 이를 반도체용 HMAX 산업을 지원하는 기술로 개발하는 것이 포함됩니다. Hitachi High-Tech와 Fractilia가 EUV 패턴 계측 자동화를 목표로 하는 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
+    "source": "Semiconductor Digest",
+    "date": "2026-12-04",
+    "link": "https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/?utm_source=rss&utm_medium=rss&utm_campaign=hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology",
+    "original_title": "Hitachi High-Tech and Fractilia Aim to Automate EUV Pattern Metrology",
+    "lang": "en"
   },
   "https://www.edie.net/mind-the-purpose-gap-is-climate-quitting-on-the-rise-for-uk-workers/": {
     "title": "'목적 격차'를 염두에 두십시오. 영국 근로자의 기후 변화가 증가하고 있습니까?",
@@ -89,15 +134,6 @@
     "original_title": "Mind the ‘purpose gap’: Is climate quitting on the rise for UK workers?",
     "lang": "en"
   },
-  "https://www.etnews.com/20261203000509": {
-    "title": "“오전 야외활동만으로 '담배 2갑' 피운 꼴”…한국인 몰려가는데 살인먼지 덮친 도시",
-    "summary": "한국인의 주요 여행지인 베트남 수도 하노이가 짙은 미세먼지에 뒤덮이면서 시민과 관광객의 건강에 비상이 걸렸다. 현지 전문가는 심각한 대기오염 상황에서 오전 내내 야외 공기에 노출되는 것만으로도 담배 두 갑을 피우는 것에 맞먹는 건강 피해가 발생할 수 있다고 경고했다. 2일(현지시간) 베트남 매체 VN익스프레스에 따르면 이날 오전 하노이의 대기질지수(AQI)는 237을 기록했다. 스위스 대기질 측정기관 아이큐에어(IQAir)의 실시간 도시별 순위",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-03",
-    "link": "https://www.etnews.com/20261203000509",
-    "original_title": "",
-    "lang": "ko"
-  },
   "https://www.edie.net/how-flexibility-optimisation-can-unlock-the-value-in-your-operations/": {
     "title": "유연성 최적화를 통해 운영 가치를 극대화하는 방법",
     "summary": "영국이 탈탄소 에너지 시스템으로 전환함에 따라 재생 에너지로 구동되는 그리드의 균형을 맞추는 데 수요 유연성이 점점 더 중요해질 것입니다. 야심찬 지속가능성 목표를 가진 조직에게 이는 에너지 전략을 한 단계 더 발전시킬 수 있는 기회를 제공합니다.",
@@ -105,6 +141,15 @@
     "date": "2026-12-03",
     "link": "https://www.edie.net/how-flexibility-optimisation-can-unlock-the-value-in-your-operations/",
     "original_title": "How flexibility optimisation can unlock the value in your operations",
+    "lang": "en"
+  },
+  "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/": {
+    "title": "edie 27의 무료 VIP 패스를 받으세요: 지속 가능성 스냅샷 설문조사에 참여하세요",
+    "summary": "지속 가능성 전문가는 간단한 설문 조사를 완료하여 4월에 edie의 디지털 멤버십 혜택에 대한 6개월 액세스 권한과 edie 27 VIP 패스를 얻을 수 있는 기회를 갖게 됩니다.",
+    "source": "edie (환경 비즈니스)",
+    "date": "2026-12-03",
+    "link": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
+    "original_title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
     "lang": "en"
   },
   "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/": {
@@ -118,21 +163,12 @@
   },
   "https://www.semiconductor-digest.com/asahi-kasei-and-jnc-partner-to-expand-advanced-packaging-materials-production/?utm_source=rss&utm_medium=rss&utm_campaign=asahi-kasei-and-jnc-partner-to-expand-advanced-packaging-materials-production": {
     "title": "Asahi Kasei와 JNC, 첨단 포장재 생산 확대 위해 파트너십 체결",
-    "summary": "다각화된 글로벌 기업인 Asahi Kasei는 첨단 반도체 응용 분야를 위한 Asahi Kasei의 Pimel 감광성 폴리이미드(PSPI) 생산량을 늘리기 위해 도쿄에 본사를 둔 JNC Corporation과 계약을 체결했습니다. 아사히 카세이(Asahi Kasei)와 JNC가 첨단 패키징 재료 생산 확대를 위해 파트너십을 맺은 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
+    "summary": "다각화된 글로벌 기업인 Asahi Kasei는 도쿄에 본사를 둔 JNC Corporation과 고급 반도체 응용 분야를 위한 Asahi Kasei의 Pimel 감광성 폴리이미드(PSPI) 생산량을 늘리는 계약을 체결했습니다. 아사히 카세이(Asahi Kasei)와 JNC가 첨단 패키징 재료 생산 확대를 위해 파트너십을 맺은 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
     "source": "Semiconductor Digest",
     "date": "2026-12-03",
     "link": "https://www.semiconductor-digest.com/asahi-kasei-and-jnc-partner-to-expand-advanced-packaging-materials-production/?utm_source=rss&utm_medium=rss&utm_campaign=asahi-kasei-and-jnc-partner-to-expand-advanced-packaging-materials-production",
     "original_title": "Asahi Kasei and JNC Partner to Expand Advanced Packaging Materials Production",
     "lang": "en"
-  },
-  "https://www.donga.com/news/Society/article/all/20261202/135132733/2": {
-    "title": "광주 하수처리수, 반도체 산단에 하루 30만 t 공급 추진",
-    "summary": "전남광주통합특별시는 2030년까지 하루 30만 t의 하수재이용수를 호남권 반도체 산업단지에 공급한다고 2일 밝혔다. 이는 기후변화와 가뭄에 대비해 안정적인 산업용수 공급 체계를 구축하고 대규모 반도체 투자에 따른 용수 수요에 선제적으로 대응하기 위한 것이다. 민형배 광주특별시장 등이 지난 10월 삼성전자 평택캠퍼스 방문했을 당시 삼성전자는 반도체 산단 조성을 위한 3대 핵심 요구사항 중 하나로 하수재이용시설 구축을 제시하며 안정적인 산업용수 확보의 중요성을 강조했다. 광주특별시는 삼성전자와 SK하이닉스가 하루 약 30만 t 규모의 하수재이용수 활용 의사를 밝힘에 따라 하수처리수를 고도 정화해 산업용수로 활용하는 하수재이용수 공급사업을 추진한다. 현재 광주제1하수처리장에서 하루 평균 약 53만 t의 하수처리수가 영산강으로 방류되고 있는데 이 가운데 일부를 고도 처리해 반도체 산단에 공급할 계획이다. 사업비는 7200억 원으로 2027년 반도체 클러스터가 지정되면 국비 지원율이 최",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-03",
-    "link": "https://www.donga.com/news/Society/article/all/20261202/135132733/2",
-    "original_title": "",
-    "lang": "ko"
   },
   "https://www.edie.net/europe-needs-a-carbon-market-that-invests-in-the-future-of-clean-industry/": {
     "title": "유럽에는 청정 산업의 미래에 투자하는 탄소 시장이 필요합니다",
@@ -161,51 +197,6 @@
     "original_title": "Scientists chase Siberian wildfire smoke across the skies",
     "lang": "en"
   },
-  "https://www.etnews.com/20261202000515": {
-    "title": "“크고, 강하고, 좋은 회사”…삼성전자 '2만원'에 샀다 판 버핏, 얼마나 벌었을까",
-    "summary": "1일(현지시간) 향년 96세로 별세한 워런 버핏 버크셔해서웨이 명예회장이 생전 삼성전자 주식을 주당 2만원(액면분할 환산 기준) 선에 매입해 막대한 수익을 올리는 등 한국 증시에서 남긴 가치투자 행적이 다시 주목받고 있다. '오마하의 현인'으로 불린 버핏은 2000년대 초반 글로벌 자본이 외면하던 한국 시장에서 극단적으로 저평가된 우량주를 선제적으로 발굴해 막대한 시세차익과 환차익을 거뒀다. 버핏의 한국 투자는 버크셔해서웨이를 통한 대형주 매수",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-02",
-    "link": "https://www.etnews.com/20261202000515",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261202000471": {
-    "title": "삼성화재 위탁업체 메타엠 해킹…고객 18명 휴대전화번호 유출",
-    "summary": "삼성화재는 상담 업무를 위탁한 메타엠 상담콜 시스템이 해킹돼 고객 18명 휴대전화번호가 유출됐다고 2일 밝혔다. 현재까지 휴대전화번호 외에 추가로 유출된 고객정보는 없는 것으로 파악됐다. 메타엠은 지난달 12일 상담콜 시스템에 대한 해킹 공격을 인지하고 이튿날 한국인터넷진흥원(KISA)과 개인정보보호위원회에 신고했다. 메타엠은 당초 삼성화재 고객정보는 유출되지 않았다고 삼성화재에 통보했다. 이후 해킹 원인을 분석하기 위해 자체 포렌식 검사를 진",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-02",
-    "link": "https://www.etnews.com/20261202000471",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261202000469": {
-    "title": "보험GA협회·손해사정사회, '소비자보호인증설계사' 70명 첫 배출",
-    "summary": "한국보험대리점협회와 한국손해사정사회가 보험 가입부터 계약 관리, 보험금 청구까지 소비자를 안내하고 지원하는 '소비자보호인증설계사' 70명을 처음 배출했다. 소비자는 협회 홈페이지에서 자신을 상담하는 설계사 인증 여부를 확인할 수 있다. 양 협회는 2일 서울 광화문 GA인재개발센터에서 제1기 소비자보호인증설계사 인증서 수여식을 열고 2기 정규교육을 시작했다. 김용태 한국보험대리점협회장이 1기 인증자 대표들에게 두 협회 공동 명의 인증서를 전달했다",
-    "source": "전자신문 IT",
-    "date": "2026-12-02",
-    "link": "https://www.etnews.com/20261202000469",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261202000269": {
-    "title": "HBM 이은 '낸드 전쟁'…삼성 'zNAND-O' vs SK 'HBF' 격돌",
-    "summary": "삼성전자와 SK하이닉스가 '포스트 HBM(Beyond HBM)' 시대를 겨냥해 낸드플래시 기반 차세대 인공지능(AI) 메모리 전선에서 맞붙는다. 각각 온디바이스용 'zNAND-O'와 데이터센터·에이전틱 AI 중심의 '고대역폭플래시(HBF)'를 전면에 내세우며 뚜렷한 전략적 노선 차이를 드러냈다. 대한전자공학회 반도체소사이어티는 2일 서울 한국반도체산업협회에서 '제7회 메모리 중심 컴퓨팅의 미래와 도전 워크샵'을 개최했다. 이날 양사는 포스트 H",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-02",
-    "link": "https://www.etnews.com/20261202000269",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.edie.net/co-op-launches-sustainability-payments-for-cheese-farmers-and-trials-electric-delivery-trucks/": {
-    "title": "Co-op은 치즈 농부를 위한 지속 가능성 지불을 시작하고 전기 배달 트럭을 시험합니다.",
-    "summary": "Co-op은 영국 낙농가들에게 환경 성과 개선을 위해 추가 지불금을 제공하는 시범 계획을 도입했으며, Biggleswade 유통 센터에서 전기 배달 트럭 시험을 시작했습니다.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-02",
-    "link": "https://www.edie.net/co-op-launches-sustainability-payments-for-cheese-farmers-and-trials-electric-delivery-trucks/",
-    "original_title": "Co-op launches sustainability payments for cheese farmers and trials electric delivery trucks",
-    "lang": "en"
-  },
   "https://www.semiconductor-digest.com/veeco-ships-first-laser-spike-annealing-system-for-3d-nand-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=veeco-ships-first-laser-spike-annealing-system-for-3d-nand-manufacturing": {
     "title": "Veeco, 3D NAND 제조를 위한 최초의 레이저 스파이크 어닐링 시스템 출시",
     "summary": "Veeco Instruments Inc.는 오늘 첫 번째 LSA(Laser Spike Annealing) 시스템을 3D NAND 고객에게 선적했다고 발표했습니다. Veeco가 3D NAND 제조를 위한 최초의 레이저 스파이크 어닐링 시스템을 출시한 게시물이 Semiconductor Digest에 처음으로 게재되었습니다.",
@@ -224,26 +215,8 @@
     "original_title": "Synopsys Showcases Engineering and Design Achievements on Anniversary of Strategic Partnership with NVIDIA",
     "lang": "en"
   },
-  "https://www.edie.net/climate-adaptation-represents-473bn-business-opportunity-bnef-finds/": {
-    "title": "기후 적응은 4,730억 달러 규모의 비즈니스 기회를 의미한다고 BNEF는 밝혔습니다.",
-    "summary": "새로운 보고서에 따르면 기후 적응 솔루션을 개발하는 상장 기업은 이미 연간 2,350억~4,730억 달러의 수익을 창출하고 있습니다.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-02",
-    "link": "https://www.edie.net/climate-adaptation-represents-473bn-business-opportunity-bnef-finds/",
-    "original_title": "Climate adaptation represents $473bn business opportunity, BNEF finds",
-    "lang": "en"
-  },
-  "https://www.edie.net/businesses-are-destroying-their-future-by-failing-to-act-on-climate-change-warns-deborah-meaden/": {
-    "title": "기업들이 기후 변화에 대처하지 못해 미래를 파괴하고 있다고 Deborah Meaden이 경고했습니다.",
-    "summary": "독점: Dragon's Den 투자자는 기후 및 자연 위험에 대한 단기 결정을 계속 우선시하는 기업이 생존을 위협하고 있다고 경고했습니다.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-01",
-    "link": "https://www.edie.net/businesses-are-destroying-their-future-by-failing-to-act-on-climate-change-warns-deborah-meaden/",
-    "original_title": "Businesses are destroying their future by failing to act on climate change, warns Deborah Meaden",
-    "lang": "en"
-  },
   "https://airqualitynews.com/headlines/leaking-gas-the-main-driver-of-methane-emissions-in-a-tokyo-neighbourhood/?utm_source=rss&utm_medium=rss&utm_campaign=leaking-gas-the-main-driver-of-methane-emissions-in-a-tokyo-neighbourhood": {
-    "title": "도쿄 지역의 메탄 배출의 주요 원인인 가스 누출",
+    "title": "도쿄 인근 지역의 메탄 배출의 주요 원인인 가스 누출",
     "summary": "도시들이 이 문제를 과소평가하고 있을 수 있다는 새로운 연구에 따르면 가정과 기업에서 사용되는 천연가스는 도쿄의 인구 밀도가 높은 주거 지역에서 메탄 배출의 주요 원인인 것으로 나타났습니다. 메탄은 이산화탄소 다음으로 인간이 유발하는 온실가스 중 두 번째로 중요한 온실가스입니다. 20년 동안 약 84번이나 […]",
     "source": "Air Quality News",
     "date": "2026-12-01",
@@ -251,112 +224,13 @@
     "original_title": "Leaking gas the main driver of methane emissions in a Tokyo neighbourhood",
     "lang": "en"
   },
-  "https://www.etnews.com/20261201000349": {
-    "title": "하정우 부위원장 “AI 혜택, 중소·벤처까지 확산해야 지속 성장”",
-    "summary": "하정우 국가인공지능전략위원회 상근부위원장이 지속 가능한 인공지능(AI) 산업 성장을 위해 국가 AI 투자 성과를 지역 현장의 중소·벤처기업으로 확산해야 한다고 강조했다. 하 부위원장은 1일 서울 송파구 롯데월드타워에서 열린 'AX 컨퍼런스'에서 “AI 산업의 성장 과실이 소수 분야와 기업에 집중되면 지속가능성에 문제가 생길 수 있다”며 “AI 시대의 도약 기회를 지역과 청년의 성장 기회로 연결해야 한다”며 중소·벤처기업 지원 필요성을 짚었다.",
-    "source": "전자신문 IT",
-    "date": "2026-12-01",
-    "link": "https://www.etnews.com/20261201000349",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261201000218": {
-    "title": "삼성전자, '41% 싼' AI 노트북으로 인도 PC판 흔든다",
-    "summary": "삼성전자가 실속형 인공지능(AI) 노트북 'New 갤럭시 북6'를 인도에 출시하며 신흥시장 공략에 나섰다. 한국, 미국, 영국 등 주요국에 이어 판매 지역을 인도로 넓혔다. 프리미엄 중심이던 갤럭시 북6 시리즈 가격 문턱을 낮춰 성장세가 가파른 인도 PC 수요를 흡수하겠다는 전략이다. 삼성전자는 이달부터 인도 삼성닷컴과 전용 매장, 주요 유통 채널에서 뉴(New) 갤럭시 북6 판매를 시작했다. 학생 대상 추가 혜택도 내걸었다. 신제품은 14형",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-01",
-    "link": "https://www.etnews.com/20261201000218",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/": {
-    "title": "캐나다, 연구소 간 기술 격차 문제 해결",
-    "summary": "실습 교육, 접근 가능한 프로토타입 제작 및 테스트 시설, 캐나다 고용주의 대규모 기반을 통해 국내 칩 인재가 떠나는 것을 막을 수 있습니다. Canada Tackles Lab-to-Fab Skills Gap 포스트가 EE Times에 처음 게재되었습니다.",
-    "source": "EE Times",
-    "date": "2026-12-01",
-    "link": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
-    "original_title": "Canada Tackles Lab-to-Fab Skills Gap",
-    "lang": "en"
-  },
   "https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore": {
     "title": "Lam Research와 A*STAR, 싱가포르에서 Silicon Photonics 혁신 발전 위해 파트너십 체결",
-    "summary": "새로운 R&D 협력 및 교육 센터 확장은 싱가포르에 대한 회사의 오랜 투자를 강조합니다. Lam Research와 A*STAR가 싱가포르에서 실리콘 포토닉스 혁신을 발전시키기 위해 제휴한 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
+    "summary": "새로운 R&D 협력 및 교육 센터 확장은 싱가포르에 대한 회사의 오랜 투자를 강조합니다. Lam Research와 A*STAR가 싱가포르에서 실리콘 포토닉스 혁신을 발전시키기 위해 제휴한 게시물이 Semiconductor Digest에 처음으로 게재되었습니다.",
     "source": "Semiconductor Digest",
     "date": "2026-12-01",
     "link": "https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore",
     "original_title": "Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore",
-    "lang": "en"
-  },
-  "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/": {
-    "title": "미세 피치 TSV를 사용하는 3D 스택 HBM-On-GPU의 대략적인 데이터 액세스(imec, SK hynix)",
-    "summary": "imec과 SK hynix America의 연구원들은 \"Fine-Pitch TSV의 DTCO 및 통합 제약을 사용하여 3D 스택 HBM-on-GPU에 대한 대략적인 액세스\"를 발표했습니다. 요약 발췌 \"GPU 컴퓨팅 처리량과 달성 가능한 메모리 대역폭 간의 불일치 증가로 인해 2.5D 메모리 통합이 미래 고성능 시스템의 중요한 병목 현상이 되었습니다. 이 작업에서 우리는 조밀한 TSV 통합을 분석하고... » 더 읽기 The post Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs(imec, SK hynix)가 Semiconductor Engineering에서 처음으로 등장했습니다.",
-    "source": "SemiEngineering",
-    "date": "2026-12-01",
-    "link": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
-    "original_title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
-    "lang": "en"
-  },
-  "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/": {
-    "title": "Beyond-EUV 리소그래피를 위한 마스크 및 미러의 광학 분석",
-    "summary": "효고대학교 LASTI, EUV 리소그래피 센터, NewSUBARU 싱크로트론 방사선 시설 연구원들은 \"EUV 마스크 및 거울 너머의 광학적 연구\"를 발표했습니다. Abstract Excerpt \"우리는 가스 반응성 증착 중 운동 거칠기를 제어하고 광학 성능을 향상시키기 위한 유망한 BEUV 마스크를 식별하기 위해 질화물 기반 BEUV 광학을 조사합니다.\" 여기에서 기술 문서를 찾아보세요. 2026. Naoki... » 더보기 비욘드-EUV 리소그래피를 위한 마스크 및 거울의 광학 분석 포스트가 Semiconductor Engineering에 처음 게재되었습니다.",
-    "source": "SemiEngineering",
-    "date": "2026-12-01",
-    "link": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
-    "original_title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
-    "lang": "en"
-  },
-  "https://www.etnews.com/20261130000437": {
-    "title": "대기오염 사망자 200만명 넘어…“출근도 하지마” 재택근무 시키는 나라",
-    "summary": "인도가 올해에도 대기오염이 가장 심각한 국가로 지목되며 최악 수준의 공기질에서 벗어나지 못하고 있다. 28일 스위스 대기질 분석업체 IQAir가 발표한 '2025 세계 대기질 보고서'에 따르면 지난해 인도의 인구 가중 평균 초미세먼지(PM2.5) 농도는 48.9㎍/㎥로 세계에서 여섯 번째로 높았다. 전 세계 오염도 상위 100개 도시 중 66곳이 인도에 속했으며, 상위 10개 도시에도 인도 도시 5곳이 포함됐다. 지역별로는 우타르프라데시주 로니",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-01",
-    "link": "https://www.etnews.com/20261130000437",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/": {
-    "title": "물리적 AI를 확장하려면 더 많은 메모리 대역폭이 필요합니다.",
-    "summary": "물리적 AI는 메모리에 바인딩되어 있습니다. AV와 로봇에 LPDDR6 및 1~2TB/s가 필요한 이유. 물리적 AI 확장에 더 많은 메모리 대역폭이 필요하다는 게시물이 EE Times에 처음 게재되었습니다.",
-    "source": "EE Times",
-    "date": "2026-12-01",
-    "link": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
-    "original_title": "Scaling Physical AI Requires More Memory Bandwidth",
-    "lang": "en"
-  },
-  "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/": {
-    "title": "웨이퍼 규모 WS2 원자층 제어를 통해 저수지 컴퓨팅을 위한 광멤리스티브 역학 조정",
-    "summary": "한국기계연구원(KIMM), 한양대학교, 성균관대학교 연구진 등 \"저수지 컴퓨팅을 위한 6인치 웨이퍼 규모 원자층 제어 WS2의 두께 프로그래밍 가능 광멤리스티브 역학\"을 출판했습니다. 발췌 \"뉴로모픽 광전자 하드웨어에는 두께와 그에 따른 밴드 구조가 전체 웨이퍼에서 재현 가능하면서도 전이 금속 디칼코게나이드(TMD)의 원자층 제어가 가능한 2D 채널이 필요합니다... » 더 읽기 웨이퍼 규모 WS2 원자층 제어를 통한 저장소 컴퓨팅을 위한 광멤리스터 역학 조정 게시물이 Semiconductor Engineering에서 처음으로 나타났습니다.",
-    "source": "SemiEngineering",
-    "date": "2026-12-01",
-    "link": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/",
-    "original_title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
-    "lang": "en"
-  },
-  "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/": {
-    "title": "스파이크 신경망을 위한 Mott 뉴런과 Spintronic 메모리의 직접 통합(Max Planck)",
-    "summary": "Max Planck Institute of Microstructure Physics의 연구원들은 \"이벤트 중심 스파이크 신경 네트워크를 위한 Mott 뉴런 및 스핀트로닉 메모리의 통합\"을 발표했습니다. 발췌 \"스파이킹 신경망은 에너지 효율적인 이벤트 중심 컴퓨팅을 제공하지만 휘발성 신경 역학을 비휘발성 메모리에서 분리하면 신호 전송 및 변환 비용이 많이 듭니다. 여기서 우리는 열적으로 직접 통합되는 하이브리드 컴퓨팅 및 저장 코어를 시연합니다... » 자세히 보기 The post Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks(Max Planck)가 Semiconductor Engineering에서 처음으로 등장했습니다.",
-    "source": "SemiEngineering",
-    "date": "2026-12-01",
-    "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
-    "original_title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
-    "lang": "en"
-  },
-  "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/": {
-    "title": "검증자 게이트 메모리(imec)를 사용한 다중 에이전트 RTL 생성, 복구 및 최적화",
-    "summary": "imec의 연구원들은 \"ChipArc: 검증 가능한 다중 에이전트 RTL 생성, 복구 및 검증자 게이트 메모리를 통한 최적화\"를 출판했습니다. 요약 발췌 \"RTL(Register-Transfer Level) 코드는 기능적으로 정확하고 타이밍, 영역 및 에너지 측면에서 물리적으로 효율적이어야 하지만 LLM 기반 RTL 에이전트는 정확성을 인증하거나 수리를 안정적으로 안내할 수 없는 상태에서 타당한 설계 초안을 작성합니다. 우리는 ChipArc, an... » 더보기 The post Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory(imec)가 Semiconductor Engineering에서 처음으로 등장했습니다.",
-    "source": "SemiEngineering",
-    "date": "2026-12-01",
-    "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
-    "original_title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
-    "lang": "en"
-  },
-  "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/": {
-    "title": "방해 감지 기능이 있는 UL-217 연기 감지기 모듈",
-    "summary": "현대식 연기 경보기는 요리와 같은 일상 활동으로 인해 발생하는 잘못된 경보를 피하면서 다양한 화재 유형을 신속하게 감지해야 합니다. 이 문서에서는 이중 파장 광학 감지와 테스트된 감지 알고리즘을 사용하여 연기 및 화재 조건을 성가신 이벤트와 구별하는 실용적인 광전 참조 설계에 대해 설명합니다. 엔지니어들은 광학적 후방 산란, 엄폐 및 […] 방해 감지 기능이 있는 UL-217 연기 감지기 모듈이 EE Times에 처음 등장하는 방법을 배우게 됩니다.",
-    "source": "EE Times",
-    "date": "2026-12-01",
-    "link": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
-    "original_title": "UL-217 Smoke Detector Module with Nuisance Detection",
     "lang": "en"
   },
   "https://airqualitynews.com/health/1-in-17-back-the-payoff-from-uk-air-pollution-science/?utm_source=rss&utm_medium=rss&utm_campaign=1-in-17-back-the-payoff-from-uk-air-pollution-science": {
@@ -368,85 +242,13 @@
     "original_title": "£1 in, £17 back: the payoff from UK air pollution science",
     "lang": "en"
   },
-  "https://www.edie.net/eus-ban-on-plastic-waste-exports-and-mexicos-sme-fleet-electrification-programme-the-sustainability-success-stories-of-the-week/": {
-    "title": "EU의 플라스틱 폐기물 수출 금지 및 멕시코의 SME 차량 전기화 프로그램: 이번 주의 지속 가능성 성공 사례",
-    "summary": "Mission Possible 캠페인의 일환으로 edie는 이번 주 최고의 지속 가능한 비즈니스 성공 사례 5개를 회원 전용으로 매주 모아서 제공합니다. 이번 주 판에서는 EU가 비OECD 국가로의 플라스틱 폐기물 수출을 금지하는 내용 등을 다루고 있습니다.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-11-30",
-    "link": "https://www.edie.net/eus-ban-on-plastic-waste-exports-and-mexicos-sme-fleet-electrification-programme-the-sustainability-success-stories-of-the-week/",
-    "original_title": "EU’s ban on plastic waste exports and Mexico’s SME fleet electrification programme: The sustainability success stories of the week",
+  "https://airqualitynews.com/health/air-pollution-weakens-spring-growth-in-plants-study-finds/?utm_source=rss&utm_medium=rss&utm_campaign=air-pollution-weakens-spring-growth-in-plants-study-finds": {
+    "title": "대기 오염으로 인해 식물의 봄 성장이 약화된다는 연구 결과가 나왔습니다.",
+    "summary": "새로운 연구에 따르면, 대기 오염으로 인해 봄철에 식물이 이산화탄소를 흡수하는 능력이 제한되어 잠재적으로 기후 변화를 늦추는 자연의 역할이 약화될 수 있다고 합니다. 오늘(11월 27일) Nature Plants에 발표된 연구에 따르면 PM2.5는 기온이 올라가고 이산화탄소 수치가 높아지더라도 봄 초목의 성장을 감소시킬 수 있다는 사실이 […]",
+    "source": "Air Quality News",
+    "date": "2026-11-27",
+    "link": "https://airqualitynews.com/health/air-pollution-weakens-spring-growth-in-plants-study-finds/?utm_source=rss&utm_medium=rss&utm_campaign=air-pollution-weakens-spring-growth-in-plants-study-finds",
+    "original_title": "Air pollution weakens spring growth in plants, study finds",
     "lang": "en"
-  },
-  "https://www.etnews.com/20261127000178": {
-    "title": "위즈진, 로봇 액추에이터에 '팹리스' 모델 도입…보안 기술도 차별화",
-    "summary": "로봇 구동부품 산업에 반도체 팹리스(설계 전문기업) 사업모델이 도입된다. 핵심 기술을 확보한 기업이 연구개발과 설계를 담당하고 고객사가 양산을 맡는 방식으로, 제조 중심의 로봇 부품 사업모델을 다변화하려는 시도다. 29일 로봇 구동부품 전문기업 위즈진에 따르면 액추에이터 설계와 생산공정 기술을 고객사에 라이선싱하고 기술 사용료와 영구자석, 연자성 복합소재(SMC) 등 핵심 소재 공급을 통해 수익을 확보하는 사업모델을 추진한다. 윤동국 위즈진 대",
-    "source": "전자신문 IT",
-    "date": "2026-11-30",
-    "link": "https://www.etnews.com/20261127000178",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261130000329": {
-    "title": "삼성전자, 내년 스마트폰 생산 목표 '2억5000만대' 설정",
-    "summary": "삼성전자가 내년 스마트폰 연간 생산 목표치를 2억5000만대 수준으로 잡았다. 올해 예상 출하량과 비교해 10%가량 높은 수치다. 시장 성장세 둔화와 원가 상승이라는 이중고 속에서도 높은 목표를 설정, 시장을 방어하겠다는 전략으로 풀이된다. 30일 업계에 따르면 삼성전자는 최근 2027년도 스마트폰 연간 생산계획을 약 2억5000만대 규모로 잠정 설정하고 협력사에 공유했다. 업계는 삼성전자의 올해 연간 스마트폰 출하량을 2억3000만대 수준으로",
-    "source": "전자신문 (전체)",
-    "date": "2026-11-30",
-    "link": "https://www.etnews.com/20261130000329",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261130000434": {
-    "title": "중진공, 탄소중립 우수 중소기업 12곳 시상…4곳 중기부 장관표창 수여",
-    "summary": "중소벤처기업진흥공단이 30일 대전 유성구 호텔ICC에서 '중소기업 탄소중립 우수사례 성과공유회'를 열고 탄소중립 실천 우수 중소기업 12개사를 시상했다고 밝혔다. 시상식에서는 진성산업, 한고연, 비아이피, 원진월드와이드 4개사가 중소벤처기업부 장관표창을 받았다. 엠에이치다이나믹스, 청룡산업, 넥스젠, 유에너지, 삼성에스티에스, 부곡스텐레스, 한성정공, 엘에스케이 8개사는 중진공 이사장상을 받았다. 원청기업이 협력사와 수행기관을 시상하는 자리도",
-    "source": "전자신문 IT",
-    "date": "2026-11-30",
-    "link": "https://www.etnews.com/20261130000434",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261130000400": {
-    "title": "기정원, 중소기업 ESG·AI 교육…구매상담회 열어 신규 판로 확보 지원",
-    "summary": "중소기업기술정보진흥원이 27일 세종 본원에서 'ESG 동반성장 상생데이'를 진행하며 중소기업과 공공기관을 대상으로 환경·사회·지배구조(ESG), 인공지능(AI) 교육과 1대 1 구매상담회를 열었다. ESG 교육은 친환경 경영 등을 주제로 중소기업과 공공기관 임직원의 ESG 경영 이해와 실천 역량을 높이는 데 초점을 맞췄다. AI 교육에는 정보통신기획평가원(IITP)의 AI 전문가가 강사로 나서 AI 활용 방법 등을 소개했다. 이후 한국조폐공사와",
-    "source": "전자신문 IT",
-    "date": "2026-11-30",
-    "link": "https://www.etnews.com/20261130000400",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261130000320": {
-    "title": "빗썸, '빗썸 AI' PC 버전 출시…투자 편의성 높인다",
-    "summary": "빗썸이 통합 인공지능(AI) 투자정보 서비스 '빗썸 AI'의 지원 환경을 PC 버전으로 확대했다고 30일 밝혔다. 기존 모바일 앱 환경에서 제공되던 서비스를 PC 환경까지 넓혀 이용자의 투자 정보 접근성을 강화하기 위한 조치다. '빗썸 AI'는 빗썸이 크립토 특화 AI 리서치 플랫폼 '서프(Surf)'와 공동 개발해 지난 9월 국내 가상자산거래소 최초로 선보인 AI 리서치 서비스다. △AI 종목시그널 △AI 종목분석 △AI 데일리시황 △AI 추",
-    "source": "전자신문 IT",
-    "date": "2026-11-30",
-    "link": "https://www.etnews.com/20261130000320",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261130000176": {
-    "title": "현대자동차·기아가 모바일 로봇 플랫폼 '모베드(MobED)'의 양산 1호 제품을 고객사에 처음 인도하며 산업 현장 보급을 본격화했다",
-    "summary": "현대자동차·기아가 모바일 로봇 플랫폼 '모베드(MobED)'의 양산 1호 제품을 고객사에 처음 인도하며 산업 현장 보급을 본격화했다. 현대차·기아는 30일 경북 경주시 한국원자력환경공단에서 '모베드 1호 제품 전달식'을 열고 양산 1호 제품을 인도했다. 양산 1호 모베드는 한국로봇산업진흥원 지원과 클로봇 주관의 '고위험 방사성 폐기물 안전관리를 위한 다종로봇 운영 실증' 사업을 통해 한국원자력환경공단 지상지원시설에 투입된다. '모베드 얼라이언스",
-    "source": "전자신문 산업/신사업",
-    "date": "2026-11-30",
-    "link": "https://www.etnews.com/20261130000176",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261128/135102950/2": {
-    "title": "한방-요가… 건강한 삶 설계하는 전문가 양성",
-    "summary": "원광디지털대학교(총장 김윤철)가 2027학년도 1학기 신·편입생을 모집한다. 웰빙건강·한국문화·실용복지 분야의 특성화 교육을 바탕으로 재직자의 직무 역량 강화와 중장년의 진로 전환을 지원한다. 모집 단위는 3개 학부 17개 학과로 △웰빙건강학부(한방건강약선학과, 한방미용예술학과, 요가명상학과, 웰니스치유관광학과) △한국문화학부(전통공연예술학과, 한국복식과학학과, 차문화경영학과, 한국어문화학과, 동양학과, 원불교학과, 태권도스포츠재활학과) △실용복지학부(사회복지학과, 상담심리학과, 언어치료학과, 경찰학과, 부동산학과, 산업안전보건학과)다. 원서 접수는 12월 1일부터 내년 1월 14일까지다.AI로 학습 분석… 성인학습자 맞춤 지원 강화 일과 학업을 병행하는 성인학습자에게는 강의 제공뿐 아니라 학업을 끝까지 이어가도록 돕는 체계가 중요하다. 원광디지털대는 AI 학습분석시스템을 고도화해 학습자의 실제 행동 데이터를 실시간으로 수집·분석하고 개인별 학습 지원에 활용한다. 이 시스템은",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-11-30",
-    "link": "https://www.donga.com/news/Society/article/all/20261128/135102950/2",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261129000040": {
-    "title": "내년 농림식품 R&D 1조원 투입…피지컬 AI·첨단바이오 집중 투자",
-    "summary": "정부가 내년 농림식품 연구개발(R&amp;D)에 1조90억원을 투입한다. 피지컬 인공지능(AI)과 첨단바이오 등 신기술을 활용한 농산업 혁신에 투자를 집중하고, 기후변화 대응과 농업 현장 문제 해결을 위한 기술개발도 확대한다. 농림축산식품부는 농촌진흥청, 산림청, 농림축산검역본부와 함께 다음 달 8일 서울 양재 aT센터에서 '2027 농림식품 R&amp;D 합동설명회'를 개최한다고 29일 밝혔다. 내년도 농림식품 분야 주요 R&amp;D 예산은 정부안 기준 1조90",
-    "source": "전자신문 IT",
-    "date": "2026-11-29",
-    "link": "https://www.etnews.com/20261129000040",
-    "original_title": "",
-    "lang": "ko"
   }
 }
