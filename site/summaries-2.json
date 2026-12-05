@@ -1,0 +1,137 @@
+{
+  "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/": {
+    "title": "웨이퍼 규모 WS2 원자층 제어를 통해 저수지 컴퓨팅을 위한 광멤리스티브 역학 조정",
+    "summary": "한국기계연구원(KIMM), 한양대학교, 성균관대학교 연구진 등 \"저수지 컴퓨팅을 위한 6인치 웨이퍼 규모 원자층 제어 WS2의 두께 프로그래밍 가능 광멤리스티브 역학\"을 출판했습니다. 발췌 \"뉴로모픽 광전자 하드웨어에는 두께와 그에 따른 밴드 구조가 전체 웨이퍼에서 재현 가능하면서도 전이 금속 디칼코게나이드(TMD)의 원자층 제어가 가능한 2D 채널이 필요합니다... » 더 읽기 웨이퍼 규모 WS2 원자층 제어를 통한 저장소 컴퓨팅을 위한 광멤리스터 역학 조정 게시물이 Semiconductor Engineering에서 처음으로 나타났습니다.",
+    "source": "SemiEngineering",
+    "date": "2026-12-01",
+    "link": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/",
+    "original_title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
+    "lang": "en"
+  },
+  "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/": {
+    "title": "스파이크 신경망을 위한 Mott 뉴런과 Spintronic 메모리의 직접 통합(Max Planck)",
+    "summary": "Max Planck Institute of Microstructure Physics의 연구원들은 \"이벤트 중심 스파이크 신경 네트워크를 위한 Mott 뉴런 및 스핀트로닉 메모리의 통합\"을 발표했습니다. 발췌 \"스파이킹 신경망은 에너지 효율적인 이벤트 중심 컴퓨팅을 제공하지만 휘발성 신경 역학을 비휘발성 메모리에서 분리하면 신호 전송 및 변환 비용이 많이 듭니다. 여기서 우리는 열적으로 직접 통합되는 하이브리드 컴퓨팅 및 저장 코어를 시연합니다... » 자세히 보기 The post Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks(Max Planck)가 Semiconductor Engineering에서 처음으로 등장했습니다.",
+    "source": "SemiEngineering",
+    "date": "2026-12-01",
+    "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+    "original_title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+    "lang": "en"
+  },
+  "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/": {
+    "title": "검증자 게이트 메모리(imec)를 사용한 다중 에이전트 RTL 생성, 복구 및 최적화",
+    "summary": "imec의 연구원들은 \"ChipArc: 검증 가능한 다중 에이전트 RTL 생성, 복구 및 검증자 게이트 메모리를 통한 최적화\"를 출판했습니다. 요약 발췌 \"RTL(Register-Transfer Level) 코드는 기능적으로 정확하고 타이밍, 영역 및 에너지 측면에서 물리적으로 효율적이어야 하지만 LLM 기반 RTL 에이전트는 정확성을 인증하거나 수리를 안정적으로 안내할 수 없는 상태에서 타당한 설계 초안을 작성합니다. 우리는 ChipArc, an... » 더보기 The post Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory(imec)가 Semiconductor Engineering에서 처음으로 등장했습니다.",
+    "source": "SemiEngineering",
+    "date": "2026-12-01",
+    "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
+    "original_title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
+    "lang": "en"
+  },
+  "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/": {
+    "title": "방해 감지 기능이 있는 UL-217 연기 감지기 모듈",
+    "summary": "현대식 연기 경보기는 요리와 같은 일상 활동으로 인해 발생하는 잘못된 경보를 피하면서 다양한 화재 유형을 신속하게 감지해야 합니다. 이 문서에서는 이중 파장 광학 감지와 테스트된 감지 알고리즘을 사용하여 연기 및 화재 조건을 성가신 이벤트와 구별하는 실용적인 광전 참조 설계에 대해 설명합니다. 엔지니어들은 광학적 후방 산란, 엄폐 및 […] 방해 감지 기능이 있는 UL-217 연기 감지기 모듈이 EE Times에 처음 등장하는 방법을 배우게 됩니다.",
+    "source": "EE Times",
+    "date": "2026-12-01",
+    "link": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
+    "original_title": "UL-217 Smoke Detector Module with Nuisance Detection",
+    "lang": "en"
+  },
+  "https://airqualitynews.com/health/1-in-17-back-the-payoff-from-uk-air-pollution-science/?utm_source=rss&utm_medium=rss&utm_campaign=1-in-17-back-the-payoff-from-uk-air-pollution-science": {
+    "title": "£1 in, £17 back: 영국 대기 오염 과학의 보상",
+    "summary": "새로운 독립 연구에 따르면 영국 환경 과학 위원회가 자금을 지원한 연구는 2010년 이후 사회에 약 95억 파운드의 이익을 제공하는 데 도움이 되었습니다. NERC(자연 환경 연구 위원회)의 Human Economics 컨설팅 회사가 작성한 보고서에 따르면 2000년 이후 NERC가 대기 질 연구에 투입한 1파운드당 […]",
+    "source": "Air Quality News",
+    "date": "2026-11-30",
+    "link": "https://airqualitynews.com/health/1-in-17-back-the-payoff-from-uk-air-pollution-science/?utm_source=rss&utm_medium=rss&utm_campaign=1-in-17-back-the-payoff-from-uk-air-pollution-science",
+    "original_title": "£1 in, £17 back: the payoff from UK air pollution science",
+    "lang": "en"
+  },
+  "https://www.edie.net/eus-ban-on-plastic-waste-exports-and-mexicos-sme-fleet-electrification-programme-the-sustainability-success-stories-of-the-week/": {
+    "title": "EU의 플라스틱 폐기물 수출 금지 및 멕시코의 SME 차량 전기화 프로그램: 이번 주의 지속 가능성 성공 사례",
+    "summary": "Mission Possible 캠페인의 일환으로 edie는 이번 주 최고의 지속 가능한 비즈니스 성공 사례 5개를 회원 전용으로 매주 모아서 제공합니다. 이번 주 판에서는 EU가 비OECD 국가로의 플라스틱 폐기물 수출을 금지하는 내용 등을 다루고 있습니다.",
+    "source": "edie (환경 비즈니스)",
+    "date": "2026-11-30",
+    "link": "https://www.edie.net/eus-ban-on-plastic-waste-exports-and-mexicos-sme-fleet-electrification-programme-the-sustainability-success-stories-of-the-week/",
+    "original_title": "EU’s ban on plastic waste exports and Mexico’s SME fleet electrification programme: The sustainability success stories of the week",
+    "lang": "en"
+  },
+  "https://www.etnews.com/20261127000178": {
+    "title": "위즈진, 로봇 액추에이터에 '팹리스' 모델 도입…보안 기술도 차별화",
+    "summary": "로봇 구동부품 산업에 반도체 팹리스(설계 전문기업) 사업모델이 도입된다. 핵심 기술을 확보한 기업이 연구개발과 설계를 담당하고 고객사가 양산을 맡는 방식으로, 제조 중심의 로봇 부품 사업모델을 다변화하려는 시도다. 29일 로봇 구동부품 전문기업 위즈진에 따르면 액추에이터 설계와 생산공정 기술을 고객사에 라이선싱하고 기술 사용료와 영구자석, 연자성 복합소재(SMC) 등 핵심 소재 공급을 통해 수익을 확보하는 사업모델을 추진한다. 윤동국 위즈진 대",
+    "source": "전자신문 IT",
+    "date": "2026-11-30",
+    "link": "https://www.etnews.com/20261127000178",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261130000329": {
+    "title": "삼성전자, 내년 스마트폰 생산 목표 '2억5000만대' 설정",
+    "summary": "삼성전자가 내년 스마트폰 연간 생산 목표치를 2억5000만대 수준으로 잡았다. 올해 예상 출하량과 비교해 10%가량 높은 수치다. 시장 성장세 둔화와 원가 상승이라는 이중고 속에서도 높은 목표를 설정, 시장을 방어하겠다는 전략으로 풀이된다. 30일 업계에 따르면 삼성전자는 최근 2027년도 스마트폰 연간 생산계획을 약 2억5000만대 규모로 잠정 설정하고 협력사에 공유했다. 업계는 삼성전자의 올해 연간 스마트폰 출하량을 2억3000만대 수준으로",
+    "source": "전자신문 (전체)",
+    "date": "2026-11-30",
+    "link": "https://www.etnews.com/20261130000329",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261130000434": {
+    "title": "중진공, 탄소중립 우수 중소기업 12곳 시상…4곳 중기부 장관표창 수여",
+    "summary": "중소벤처기업진흥공단이 30일 대전 유성구 호텔ICC에서 '중소기업 탄소중립 우수사례 성과공유회'를 열고 탄소중립 실천 우수 중소기업 12개사를 시상했다고 밝혔다. 시상식에서는 진성산업, 한고연, 비아이피, 원진월드와이드 4개사가 중소벤처기업부 장관표창을 받았다. 엠에이치다이나믹스, 청룡산업, 넥스젠, 유에너지, 삼성에스티에스, 부곡스텐레스, 한성정공, 엘에스케이 8개사는 중진공 이사장상을 받았다. 원청기업이 협력사와 수행기관을 시상하는 자리도",
+    "source": "전자신문 IT",
+    "date": "2026-11-30",
+    "link": "https://www.etnews.com/20261130000434",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261130000400": {
+    "title": "기정원, 중소기업 ESG·AI 교육…구매상담회 열어 신규 판로 확보 지원",
+    "summary": "중소기업기술정보진흥원이 27일 세종 본원에서 'ESG 동반성장 상생데이'를 진행하며 중소기업과 공공기관을 대상으로 환경·사회·지배구조(ESG), 인공지능(AI) 교육과 1대 1 구매상담회를 열었다. ESG 교육은 친환경 경영 등을 주제로 중소기업과 공공기관 임직원의 ESG 경영 이해와 실천 역량을 높이는 데 초점을 맞췄다. AI 교육에는 정보통신기획평가원(IITP)의 AI 전문가가 강사로 나서 AI 활용 방법 등을 소개했다. 이후 한국조폐공사와",
+    "source": "전자신문 IT",
+    "date": "2026-11-30",
+    "link": "https://www.etnews.com/20261130000400",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261130000320": {
+    "title": "빗썸, '빗썸 AI' PC 버전 출시…투자 편의성 높인다",
+    "summary": "빗썸이 통합 인공지능(AI) 투자정보 서비스 '빗썸 AI'의 지원 환경을 PC 버전으로 확대했다고 30일 밝혔다. 기존 모바일 앱 환경에서 제공되던 서비스를 PC 환경까지 넓혀 이용자의 투자 정보 접근성을 강화하기 위한 조치다. '빗썸 AI'는 빗썸이 크립토 특화 AI 리서치 플랫폼 '서프(Surf)'와 공동 개발해 지난 9월 국내 가상자산거래소 최초로 선보인 AI 리서치 서비스다. △AI 종목시그널 △AI 종목분석 △AI 데일리시황 △AI 추",
+    "source": "전자신문 IT",
+    "date": "2026-11-30",
+    "link": "https://www.etnews.com/20261130000320",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261130000176": {
+    "title": "현대자동차·기아가 모바일 로봇 플랫폼 '모베드(MobED)'의 양산 1호 제품을 고객사에 처음 인도하며 산업 현장 보급을 본격화했다",
+    "summary": "현대자동차·기아가 모바일 로봇 플랫폼 '모베드(MobED)'의 양산 1호 제품을 고객사에 처음 인도하며 산업 현장 보급을 본격화했다. 현대차·기아는 30일 경북 경주시 한국원자력환경공단에서 '모베드 1호 제품 전달식'을 열고 양산 1호 제품을 인도했다. 양산 1호 모베드는 한국로봇산업진흥원 지원과 클로봇 주관의 '고위험 방사성 폐기물 안전관리를 위한 다종로봇 운영 실증' 사업을 통해 한국원자력환경공단 지상지원시설에 투입된다. '모베드 얼라이언스",
+    "source": "전자신문 산업/신사업",
+    "date": "2026-11-30",
+    "link": "https://www.etnews.com/20261130000176",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261128/135102950/2": {
+    "title": "한방-요가… 건강한 삶 설계하는 전문가 양성",
+    "summary": "원광디지털대학교(총장 김윤철)가 2027학년도 1학기 신·편입생을 모집한다. 웰빙건강·한국문화·실용복지 분야의 특성화 교육을 바탕으로 재직자의 직무 역량 강화와 중장년의 진로 전환을 지원한다. 모집 단위는 3개 학부 17개 학과로 △웰빙건강학부(한방건강약선학과, 한방미용예술학과, 요가명상학과, 웰니스치유관광학과) △한국문화학부(전통공연예술학과, 한국복식과학학과, 차문화경영학과, 한국어문화학과, 동양학과, 원불교학과, 태권도스포츠재활학과) △실용복지학부(사회복지학과, 상담심리학과, 언어치료학과, 경찰학과, 부동산학과, 산업안전보건학과)다. 원서 접수는 12월 1일부터 내년 1월 14일까지다.AI로 학습 분석… 성인학습자 맞춤 지원 강화 일과 학업을 병행하는 성인학습자에게는 강의 제공뿐 아니라 학업을 끝까지 이어가도록 돕는 체계가 중요하다. 원광디지털대는 AI 학습분석시스템을 고도화해 학습자의 실제 행동 데이터를 실시간으로 수집·분석하고 개인별 학습 지원에 활용한다. 이 시스템은",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-11-30",
+    "link": "https://www.donga.com/news/Society/article/all/20261128/135102950/2",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261129000040": {
+    "title": "내년 농림식품 R&D 1조원 투입…피지컬 AI·첨단바이오 집중 투자",
+    "summary": "정부가 내년 농림식품 연구개발(R&amp;D)에 1조90억원을 투입한다. 피지컬 인공지능(AI)과 첨단바이오 등 신기술을 활용한 농산업 혁신에 투자를 집중하고, 기후변화 대응과 농업 현장 문제 해결을 위한 기술개발도 확대한다. 농림축산식품부는 농촌진흥청, 산림청, 농림축산검역본부와 함께 다음 달 8일 서울 양재 aT센터에서 '2027 농림식품 R&amp;D 합동설명회'를 개최한다고 29일 밝혔다. 내년도 농림식품 분야 주요 R&amp;D 예산은 정부안 기준 1조90",
+    "source": "전자신문 IT",
+    "date": "2026-11-29",
+    "link": "https://www.etnews.com/20261129000040",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261129000013": {
+    "title": "NH농협은행, 2027년 '에이전틱 AI 뱅크' 도약…5대 핵심 전략 가동",
+    "summary": "NH농협은행이 인공지능(AI) 기반 업무 혁신과 초개인화 금융을 앞세운 '2027년 경영전략'을 수립하고 본격적인 실행에 나선다. NH농협은행은 2027년 비전으로 '한계를 넘고, 가능성을 넓히며, 새로운 시대를 여는 금융, 초지능·초금융·초격차'를 제시하고, 고객경험혁신을 중심으로 한 5대 추진전략을 확정했다. 5대 전략은 △고객동반성장 △신뢰기반 에이전틱 AI 뱅크 구현 △국가미래성장 견인 △신뢰·책임경영 강화 △지속가능 경영기반 구축이다.",
+    "source": "전자신문 IT",
+    "date": "2026-11-29",
+    "link": "https://www.etnews.com/20261129000013",
+    "original_title": "",
+    "lang": "ko"
+  }
+}
