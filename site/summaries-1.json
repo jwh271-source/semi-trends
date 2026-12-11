@@ -55,7 +55,7 @@
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=283441&type=HTML&mobileYn=&efYd=20260219": {
     "title": "[법령] 물환경보전법",
-    "summary": "일부개정 | 공포 2026-02-19 | 시행 2026-02-19 | 소관: 기후에너지환경부 | 개정 조항: 20260219:제40조 | 개정 이유: [일부개정] ◇ 개정이유 및 주요내용 기후에너지환경부장관은 수질과 수생태계에 영향을 미칠 우려가 있는 새로운 물질을 관찰물질로 지정ㆍ고시하도록 하고, 방사성물질 및 방사성폐기물의 하천ㆍ호소 유입 여부를 매년 조사하여 그 결과를 누적 관리 및 공개하도록 하며, 낚시금지ㆍ제한구역에 대한 변경 및 해제의 근거를 마련하고, 정기적으로 지정 유지 여부를 재검토하도록 하며, 배출허용기준을 초과하여 개선명령을 받고도 이행하지 아니한 경우 등에 대한 조업정지 처분의 상한을 6개월로 설정하려는 것임.",
+    "summary": "일부개정 | 공포 2026-02-19 | 시행 2026-02-19 | 소관: 기후에너지환경부",
     "source": "법제처 (공공데이터포털 API)",
     "date": "2026-02-19",
     "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=283441&type=HTML&mobileYn=&efYd=20260219",
@@ -70,6 +70,114 @@
     "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=276833&type=HTML&mobileYn=&efYd=20251023",
     "original_title": "",
     "lang": "ko"
+  },
+  "https://www.edie.net/building-resiliency-two-thirds-of-sustainability-practitioners-concerned-about-the-value-of-their-work/": {
+    "title": "탄력성 구축: 지속 가능성 실무자의 2/3가 자신의 업무 가치에 관심을 갖고 있습니다.",
+    "summary": "독점: New Edie 연구에 따르면 지속 가능성 전문가의 3분의 2가 자신의 업무가 비즈니스의 전략적 부분이 아닌 '있으면 좋은' 접근 방식으로 되돌아가는 것을 우려하고 있는 것으로 나타났습니다. 그렇다면 지속가능성은 어떻게 탄력성으로 자리잡을 수 있을까요?",
+    "source": "edie (환경 비즈니스)",
+    "date": "2026-12-11",
+    "link": "https://www.edie.net/building-resiliency-two-thirds-of-sustainability-practitioners-concerned-about-the-value-of-their-work/",
+    "original_title": "Building resiliency: Two-thirds of sustainability practitioners concerned about the value of their work",
+    "lang": "en"
+  },
+  "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/": {
+    "title": "지금 신청하세요: Edie Awards 2027 참가 신청이 시작되었습니다.",
+    "summary": "영국 최대 규모의 기업 지속 가능성 시상식 제도는 AI, 물, 적응을 포함한 새로운 카테고리와 세 가지 핵심을 중심으로 구축된 재구성된 프로그램으로 20주년을 기념하고 있습니다. 1월 13일에 참가가 마감됩니다.",
+    "source": "edie (환경 비즈니스)",
+    "date": "2026-12-11",
+    "link": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
+    "original_title": "Apply now: Entries open for the edie Awards 2027",
+    "lang": "en"
+  },
+  "https://www.etnews.com/20261211000355": {
+    "title": "호주 기후장관, 한·호주 탈탄소 협약식서 고려아연 언급한 까닭은",
+    "summary": "지난달 한국과 호주 정부가 탈탄소 협력을 강화하기 위해 마련한 양해각서(MOU) 체결식에서 국내 기업인 고려아연을 한-호주간 청정 공급망 분야 대표사례로 꼽아 눈길을 끌었다. 크리스 보웬 호주 기후변화·에너지 장관이 양국 간 청정 공급망 협력의 대표 사례로 고려아연을 소개한 것이다. 올해로 호주 진출 30주년을 맞은 고려아연이 현지에서 쌓아온 사업 성과와 신재생에너지 분야에 대한 선제적 투자가 새삼 주목받고 있다. 보웬 장관은 지난달 17일 튀",
+    "source": "전자신문 IT",
+    "date": "2026-12-11",
+    "link": "https://www.etnews.com/20261211000355",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/It/article/all/20261211/135184400/2": {
+    "title": "화장실 바이러스, 하루 만에 온 집 안으로…베개까지 오염 [건강팩트체크]",
+    "summary": "가정집 화장실은 바이러스에 오염되기 쉬운 공간이다. 앞선 연구에서는 감염자의 대변이나 콧물을 통해 배출된 바이러스가 화장실 곳곳을 오염시킬 수 있다는 사실이 확인됐다. 그런데 바이러스는 화장실에만 머물지 않는다. 화장실에 있던 바이러스가 불과 24시간 만에 침실과 거실, 주방 등 집 안 곳곳으로 퍼질 수 있다는 실험 결과가 나왔다. 국제 학술지 ‘응용·환경 미생물학(Applied and Environmental Microbiology)’에 발표된 이번 연구 결과는 최근 국내에서 감염자가 급증하고 있는 노로바이러스·인플루엔자(독감) 바이러스와 같은 RNA 바이러스는 물론 수두를 일으키는 DNA 바이러스도 화장실 밖으로 확산할 가능성이 있음을 시사한다.연구는 미국 애리조나대학교 농업·생명·환경과학대학 연구자들이 주도했다.연구진은 사람에게는 감염을 일으키지 않고 세균을 감염시키는 바이러스인 박테리오파지를 이용해 집 안에서 바이러스가 어떻게 확산하는지 살펴봤다. 실험에 사용한 바",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-11",
+    "link": "https://www.donga.com/news/It/article/all/20261211/135184400/2",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261211000317": {
+    "title": "BYD, S&P 지속가능성 평가 점수 상승",
+    "summary": "BYD가 글로벌 평가기관 스탠더드앤드푸어스(S&amp;P)의 올해 기업지속가능성평가(CSA)에서 68점을 받았다고 11일 밝혔다. 지난해보다 10점 오른 점수다. BYD는 환경·사회·지배구조(ESG) 가치를 기업 전략과 경영 활동 전반에 반영해왔다. 중국 재정부의 기후 관련 공시 기준 도입을 위한 시범 사업과 국제자동차감독기구의 오토카본 산업 탄소관리체계 시범 사업에 참여하고 있다. BYD는 올해 유엔글로벌콤팩트(UNGC)와 지속가능시장 이니셔티브(S",
+    "source": "전자신문 산업/신사업",
+    "date": "2026-12-11",
+    "link": "https://www.etnews.com/20261211000317",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261211/135184567/1": {
+    "title": "무안서 15톤 화물차 중앙분리대 충돌 후 화재…양방향 통제",
+    "summary": "전남광주 무안에서 철제 빔을 싣고 달리던 15톤 화물차가 중앙분리대를 들이받은 뒤 불이 나 도로 양방향이 전면 통제됐다.11일 무안경찰서에 따르면 이날 오후 1시 24분쯤 무안군 무안읍 교촌교차로 인근 외곽도로에서 50대 남성 A 씨가 몰던 화물차에 불이 났다.A 씨는 함평에서 무안 청계면 방면으로 달리던 중 차량이 흔들리자 핸들을 왼쪽으로 꺾다가 중앙분리대를 들이받은 것으로 파악됐다.사고 충격으로 차량에 불이 나고 적재함에 실린 철제 빔이 도로 위로 떨어졌다. A 씨는 경상을 입었으며 음주운전은 아닌 것으로 확인됐다.경찰은 2차 사고 예방을 위해 양방향 차량 통행을 전면 통제했다. 무안군은 재난안전문자를 통해 이날 오후 5시까지 해당 구간을 통제한다며 우회를 당부했다.경찰은 화물 적재에 따른 무게중심 변화로 차량이 흔들린 것으로 보고 정확한 사고 경위를 조사 중이다.(무안=뉴스1)",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-11",
+    "link": "https://www.donga.com/news/Society/article/all/20261211/135184567/1",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261211/135184496/1": {
+    "title": "‘6명 사망’ 부산 리조트 참사 시공사 경영진, 징역 7년 불복해 항소",
+    "summary": "6명의 목숨을 앗아간 부산 기장군 반얀트리 리조트 신축공사장 화재 사건과 관련해 유죄 판결을 받은 시공사 경영진들이 1심 판결에 불복해 항소했다.11일 법조계에 따르면 중대재해처벌 등에 관한 법률 위반(산업재해 치사) 등 혐의로 기소된 박정오 삼정기업 회장과 박상천 삼정이앤씨 대표 측 변호인들은 지난 9일 부산지법 동부지원에 항소장을 제출했다.공소청의 항소 여부는 확인되지 않았다.앞서 지난 8일 부산지법 동부지원 형사2부(김병주 부장판사)는 박 회장과 박 대표에게 각각 징역 7년을 선고했다.함께 기소된 원·하청업체 현장소장에는 각각 징역 4년과 징역 3년, 하청업체 대표에게는 금고 3년을 선고했다. 용접 작업자 A 씨는 무죄를 선고받았다.또 삼정기업과 삼정이앤씨 등 법인에도 각각 벌금 3억 원을, 하청업체에는 벌금 3000만 원을 선고했다.재판부는 피고인들의 안전보건 확보 의무와 업무상 주의의무 위반, 건설업계의 부당한 업무 관행 등이 복합적으로 결합해 발생한 인재라고 판",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-11",
+    "link": "https://www.donga.com/news/Society/article/all/20261211/135184496/1",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261211000040": {
+    "title": "한화손보, ESG 자원순환 어워즈서 기후에너지환경부 장관상 수상",
+    "summary": "한화손보는 지난 10일 웨스틴 서울 파르나스호텔에서 열린 '2026 ESG 자원순환 어워즈'에서 기후에너지환경부 장관상을 받았다고 11일 밝혔다. 폐사무기기를 재활용해 온실가스를 줄이고 수익금을 지역사회에 기부한 공로로 2024년에 이어 두번째 수상했다. 한화손보는 2023년 5월 전자제품 재활용 공제조합 'E-순환거버넌스'와 업무협약을 맺고 '모두 비움, ESG 나눔' 캠페인을 시작했다. 수명이 다한 사무기기를 회수해 다시 쓸 수 있는 자원을",
+    "source": "전자신문 IT",
+    "date": "2026-12-11",
+    "link": "https://www.etnews.com/20261211000040",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261211000037": {
+    "title": "삼성화재, 공항·KTX역 '전진출동포스트' 확대…김해공항·광명역 추가",
+    "summary": "삼성화재는 겨울철 공항과 KTX역 주차장에 긴급출동 인력을 미리 배치하는 '전진출동포스트'를 기존 2곳에서 4곳으로 확대한다고 11일 밝혔다. 인천·김포공항에 이어 올해는 김해공항과 KTX 광명역에서도 장기 주차 차량의 배터리 방전 등 고장에 대응한다. 운영 기간은 이달 14일부터 내년 2월 28일까지다. 여행이나 출장을 마치고 돌아온 고객이 주차장에서 차량 고장을 발견하면 기존처럼 삼성화재 고객콜센터나 모바일 웹으로 긴급출동을 요청하면 된다.",
+    "source": "전자신문 IT",
+    "date": "2026-12-11",
+    "link": "https://www.etnews.com/20261211000037",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261211000020": {
+    "title": "“삼전닉스 여윳돈 363조, 8배 늘어”…배당·투자로 풀라는 한은",
+    "summary": "삼성전자와 SK하이닉스가 올해 벌어들인 막대한 이익을 투자나 배당으로 풀지 않고 사내에 쌓으면서 두 기업의 여윳돈이 363조원에 달할 것이라는 한국은행의 분석이 나왔다. 반도체 수출 호황이 사상 최대 규모의 경상수지 흑자로 이어졌지만, 기업에 축적된 자금이 내수로 충분히 흘러가지 못하고 있다는 지적이다. 한국은행은 10일 발표한 '기업저축 관점에서 본 최근 경상수지 흑자 평가' 보고서에서 삼성전자와 SK하이닉스의 올해 순대출 규모를 약 363조",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-11",
+    "link": "https://www.etnews.com/20261211000020",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.semiconductor-digest.com/lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development": {
+    "title": "Lam Research와 UC Berkeley, 반도체 연구 및 인력 개발 분야에서 파트너십 확대",
+    "summary": "5년간의 새로운 협력은 현재까지 이 대학의 단일 회사 참여로는 최대 규모입니다. Lam Research와 UC Berkeley의 반도체 연구 및 인력 개발 파트너십 확장에 관한 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
+    "source": "Semiconductor Digest",
+    "date": "2026-12-11",
+    "link": "https://www.semiconductor-digest.com/lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development",
+    "original_title": "Lam Research and UC Berkeley Expand Partnership in Semiconductor Research and Workforce Development",
+    "lang": "en"
+  },
+  "https://www.semiconductor-digest.com/synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development/?utm_source=rss&utm_medium=rss&utm_campaign=synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development": {
+    "title": "Synopsys, 반도체 공정 개발을 위한 Sentaurus II TCAD 플랫폼 출시",
+    "summary": "Synopsys, Inc.는 오늘 장치에서 패키지까지 통합된 고충실도 시뮬레이션을 가능하게 하는 새로운 다중물리 분석 및 에이전트 기능을 포함하는 회사의 차세대 기술 컴퓨터 지원 설계(TCAD) 플랫폼인 Sentaurus II를 발표했습니다. Synopsys가 반도체 공정 개발을 위한 Sentaurus II TCAD 플랫폼을 소개한 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
+    "source": "Semiconductor Digest",
+    "date": "2026-12-11",
+    "link": "https://www.semiconductor-digest.com/synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development/?utm_source=rss&utm_medium=rss&utm_campaign=synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development",
+    "original_title": "Synopsys Introduces Sentaurus II TCAD Platform for Semiconductor Process Development",
+    "lang": "en"
   },
   "https://www.edie.net/organisations-dropping-voluntary-reporting-standards-as-sustainability-disclosure-hits-new-heights/": {
     "title": "지속 가능성 공개가 새로운 차원에 도달함에 따라 조직은 자발적인 보고 표준을 삭제합니다.",
@@ -134,51 +242,6 @@
     "original_title": "Designing For Less Memory",
     "lang": "en"
   },
-  "https://www.etnews.com/20261210000469": {
-    "title": "업비트, 1조원대 비트코인 지갑 이전…사후 공지에 투자자 한때 불안",
-    "summary": "국내 최대 가상자산거래소 업비트가 암호 기술 환경 변화에 대비해 비트코인을 신규 콜드월렛으로 이전했다. 사전 공지 없이 1조원대 자산 이동이 포착되면서 투자자 사이에서 한때 해킹 우려가 제기됐다. 업비트는 해외 가상자산거래소의 해킹 사례를 고려해 보안상 사후 공지를 택했다고 설명했다. 10일 블록체인 거래 추적 서비스 웨일얼럿에 따르면 이날 오후 4시 6분부터 7분까지 업비트로 식별된 지갑에서 미확인 지갑으로 총 5건의 대규모 비트코인 이동이",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-10",
-    "link": "https://www.etnews.com/20261210000469",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261210000252": {
-    "title": "[과학 핫이슈]“그때 그 연구, 알고 보니 잘못 주문한 항체였다?”",
-    "summary": "국제학술지 네이처가 최근 과학계 중요한 발견을 이루고 현안에 대한 사회적 관심을 환기하는 데 기여한 '네이처 10인'을 발표했다. 기후·기상 데이터를 누구나 이해할 수 있는 정보로 바꿔 기후변화에 대한 관심을 높인 서맨사 버지스 영국 코페르니쿠스기후변화서비스 전략 책임자, 췌장암 환자의 생존 기간을 크게 늘린 치료제 '다락손라십'의 임상시험을 주도한 브라이언 울핀 미국 다나-파버 암연구소 박사, 아르테미스 2호의 달 표면 사진 촬영 프로젝트에",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-10",
-    "link": "https://www.etnews.com/20261210000252",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261210000240": {
-    "title": "[2026 ESG 자원순환 어워즈]버림의 끝에서 순환의 시작…'불용자산' 가치 다시 쓰다",
-    "summary": "사용이 끝난 전자제품은 폐기물이자 다시 쓸 수 있는 자원이다. 기업과 공공기관이 불용자산을 처리하는 방식을 바꾸면 철·구리·알루미늄 등을 회수하고 기부까지 연결할 수 있다. 자원순환을 일회성 캠페인에서 일상적인 경영 활동으로 넓히려는 이유다. 이순환거버넌스(이사장 이상진)의 '불용전자제품 모두비움'에 참여한 기관은 올해 누적 896곳으로, 지난해보다 236곳 늘었다. 올해 폐전자제품 회수 중량은 3만592톤이다. 이제 과제는 늘어난 참여를 지속",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-10",
-    "link": "https://www.etnews.com/20261210000240",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261210000355": {
-    "title": "코윈로보틱스, 반도체 웨이퍼 이송 로봇 사업 본격화",
-    "summary": "코윈로보틱스가 반도체 웨이퍼 이송용 자율이동로봇(AMR)과 모바일 매니퓰레이터를 중심으로 반도체 로봇 사업을 확대한다고 10일 밝혔다. 코윈로보틱스는 최근 국내 반도체 제조사 협력사 등록을 위한 평가를 완료했다. 기존 반도체 후공정 자동화시스템 공급 경험을 기반으로 반도체 제조공장(팹) 내 웨이퍼 이송 로봇 시장에 진출, 내년부터 공급을 확대할 계획이다. 반도체 팹에서는 천장형 반송시스템(OHT)이 주요 공정 간 웨이퍼 이송을 담당한다. 최근",
-    "source": "전자신문 IT",
-    "date": "2026-12-10",
-    "link": "https://www.etnews.com/20261210000355",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261210000247": {
-    "title": "SBVA, 美 로봇 훈련 데이터 기업 메카에 시리즈C 투자 참여",
-    "summary": "SBVA는 미국 로봇 학습 데이터 기업 메카(Mecka)의 1억2600만달러(약 1700억원) 규모 시리즈C 투자에 참여했다고 10일 밝혔다. 메카는 이번 투자에서 14억달러(약 1조8500억원)의 기업가치를 인정받았다. 이번 투자에는 SBVA와 함께 미국 벤처캐피털 라이트스피드, 세쿼이아캐피털, 반도체 기업 인텔도 참여했다. 메카는 10월 세쿼이아캐피털 주도로 6000만달러 규모의 시리즈B 투자를 유치한 지 두 달 만에 추가 자금을 확보했다.",
-    "source": "전자신문 IT",
-    "date": "2026-12-10",
-    "link": "https://www.etnews.com/20261210000247",
-    "original_title": "",
-    "lang": "ko"
-  },
   "https://www.edie.net/sustainable-uk-smes-more-than-twice-as-likely-to-receive-low-risk-credit-ratings-study-finds/": {
     "title": "연구에 따르면 지속 가능한 영국 중소기업은 저위험 신용 등급을 받을 확률이 2배 이상 높습니다.",
     "summary": "새로운 연구에 따르면 지속 가능성에 전념하는 영국 중소기업(SME) 10명 중 9명은 위험도가 낮은 신용 등급을 받는 것으로 나타났습니다. 이는 영국 기업 인구 전체에 걸쳐 기록된 비율의 두 배 이상입니다.",
@@ -190,7 +253,7 @@
   },
   "https://www.semiconductor-digest.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=psiquantum-and-globalfoundries-expand-silicon-photonics-partnership": {
     "title": "PsiQuantum과 GlobalFoundries가 Silicon Photonics 파트너십 확장",
-    "summary": "PsiQuantum과 GlobalFoundries는 오늘 유틸리티 규모의 내결함성 양자 컴퓨터를 위한 최첨단 실리콘 포토닉스 기술의 개발 및 제조를 발전시키기 위해 실리콘 포토닉스 파트너십을 3년 연장 및 확장한다고 발표했습니다. PsiQuantum과 GlobalFoundries의 Expand Silicon Photonics 파트너십 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
+    "summary": "PsiQuantum과 GlobalFoundries는 오늘 유틸리티 규모의 내결함성 양자 컴퓨터를 위한 최첨단 실리콘 포토닉 기술의 개발 및 제조를 발전시키기 위해 실리콘 포토닉스 파트너십을 3년 연장 및 확장한다고 발표했습니다. PsiQuantum과 GlobalFoundries의 Expand Silicon Photonics 파트너십 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
     "source": "Semiconductor Digest",
     "date": "2026-12-10",
     "link": "https://www.semiconductor-digest.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
@@ -207,67 +270,13 @@
     "lang": "en"
   },
   "https://spectrum.ieee.org/aurora-energy-flexible-data-center": {
-    "title": "새로운 데이터 센터에서 에너지 절약 모드 시연",
-    "summary": "전력망 운영자가 AI 데이터 센터의 급증하는 전력 수요를 충족하기 위해 안간힘을 쓰는 동안, 한 데이터 센터는 그 반대 방향으로 구축되고 있습니다. 즉, 그리드의 요구 사항을 충족하는 것입니다. 2027년 초에 가동을 시작하면 이 96메가와트 시설은 그리드에 긴장이 있다는 신호를 받으면 자동으로 전력 사용량을 줄입니다. 그리고 이를 새로운 방식으로 수행합니다. 즉, 현장 백업 전원으로 전환하는 것이 아니라 컴퓨팅 작업 부하를 늦추고, 일시 중지하고, 지연시키는 방식입니다. 이 전략은 전 세계 다른 모든 AI 데이터 센터의 변화를 나타냅니다. 이러한 시설은 이를 실현하는 데 필요한 전력을 사용하여 초당 최대한 많은 AI 토큰을 생성하기 위해 존재합니다. 속도를 줄이는 것은 일반적으로 상업적으로 실행 가능한 옵션이 아니므로 데이터 센터는 빠르게 그리드의 가장 크고 유연성이 떨어지는 전력 부하가 되고 있습니다. 그러나 Nvidia와 워싱턴 D.C.에 본사를 둔 스타트업 Emerald AI의 협력으로 만들어진 새로운 시설의 개발자들은 다음과 같이 말합니다.",
+    "title": "새로운 데이터 센터는 에너지 절약 모드를 시연합니다.",
+    "summary": "전력망 운영자가 AI 데이터 센터의 급증하는 전력 수요를 충족하기 위해 안간힘을 쓰는 동안, 한 데이터 센터는 그 반대 방향으로 구축되고 있습니다. 즉, 그리드의 요구 사항을 충족하는 것입니다. 2027년 초에 가동을 시작하면 이 96메가와트 시설은 그리드에 긴장이 있다는 신호를 받으면 자동으로 전력 사용량을 줄입니다. 그리고 이를 새로운 방식으로 수행합니다. 즉, 현장 백업 전원으로 전환하는 것이 아니라 컴퓨팅 작업 부하를 늦추고, 일시 중지하고, 지연시키는 방식입니다. 이 전략은 전 세계 다른 모든 AI 데이터 센터의 변화를 나타냅니다. 이러한 시설은 이를 실현하는 데 필요한 전력을 사용하여 초당 최대한 많은 AI 토큰을 생성하기 위해 존재합니다. 속도를 줄이는 것은 일반적으로 상업적으로 실행 가능한 옵션이 아니므로 데이터 센터는 빠르게 그리드의 가장 크고 유연성이 떨어지는 전력 부하가 되고 있습니다. 그러나 Nvidia와 워싱턴 D.C.에 본사를 둔 스타트업 Emerald AI의 협력으로 새로운 시설의 개발자들은 다음과 같이 말합니다.",
     "source": "IEEE Spectrum · Energy",
     "date": "2026-12-09",
     "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
     "original_title": "New Data Center Demos an Energy-Saving Mode",
     "lang": "en"
-  },
-  "https://www.etnews.com/20261209000524": {
-    "title": "경기도 믿고 투자해 달라…김태형 도의원, 외국인투자기업에 정책·예산 뒷받침 '약속'",
-    "summary": "김태형 경기도의회 미래과학협력위원장이 외국인투자기업의 투자 확대를 뒷받침할 정책·예산 지원 의지를 밝혔다. 김 위원장(더불어민주당, 화성5)은 지난 8일 수원 라마다호텔에서 열린 '2026 경기도 외국인투자기업의 날'에 참석해 기업하기 좋은 투자환경 조성을 위한 의회 차원 지원을 약속했다고 9일 밝혔다. 경기도가 주최하고 외국인투자기업지원센터가 주관한 이 행사는 도내 외국인투자기업 투자와 고용 창출 기여를 격려하고, 첨단기업 투자 확대와 재투자",
-    "source": "전자신문 IT",
-    "date": "2026-12-09",
-    "link": "https://www.etnews.com/20261209000524",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance/": {
-    "title": "데이터 센터의 진화: DDR5 듀얼 인라인 메모리 모듈로 서버 성능 향상",
-    "summary": "DDR5 DIMM이 에이전트 AI 워크로드에서 증가하는 메모리 대역폭, 용량, 낮은 대기 시간 및 에너지 효율성에 대한 요구를 해결하는 방법입니다. 포스트 데이터 센터 진화: DDR5 듀얼 인라인 메모리 모듈 고급 서버 성능이 Semiconductor Engineering에서 처음으로 등장했습니다.",
-    "source": "SemiEngineering",
-    "date": "2026-12-09",
-    "link": "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance/",
-    "original_title": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance",
-    "lang": "en"
-  },
-  "https://www.etnews.com/20261209000179": {
-    "title": "[삼성전자, 모덱서스 인수] 칩보다 뜨거운 '열' 전쟁…글로벌 전자·공조 공룡, AI 냉각 쟁탈전",
-    "summary": "AI 데이터센터 냉각 시장을 둘러싼 글로벌 전자·공조 기업 주도권 다툼이 격화되고 있다. 그래픽처리장치(GPU) 집적도가 높아지면서 열을 얼마나 효율적으로 처리하느냐가 데이터센터 성능과 운영비를 좌우하는 변수로 떠올랐다. 삼성전자가 9일 145억달러(약 19조원)에 미국 모덱서스를 인수하기로 하면서 기술과 생산능력을 사들이는 '냉각 M&amp;A' 경쟁도 한층 뜨거워질 전망이다. 미국 데이터센터 전문 평가·인증 기관 업타임 인스티튜트에 따르면 30kW",
-    "source": "전자신문 IT",
-    "date": "2026-12-09",
-    "link": "https://www.etnews.com/20261209000179",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261209000404": {
-    "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
-    "summary": "공공 정보화 사업에 인공지능(AI) 코딩 에이전트의 개발 생산성을 수치로 측정하는 과업이 처음 반영됐다. 사업자가 AI로 개발 환경을 꾸리고, 개발에 든 인력과 기간, 코드 품질, 비용이 기준에 비해 얼마나 나아졌는지 검증한다. 실제 공공 사업에서 AI 개발 생산성을 확인하는 만큼, 공공 소프트웨어(SW) 개발 방식과 대가 산정 기준을 마련하는 데 주요 참고 사례가 될 전망이다. 8일 한국지역정보개발원이 발주한 차세대 지방행정공통시스템(시도행정",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-09",
-    "link": "https://www.etnews.com/20261209000404",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261209000357": {
-    "title": "삼성전자, 美 모덱서스 19조원에 인수… 'AI 냉각' 사업에 '통 큰 투자'",
-    "summary": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각 전문기업 모덱서스 솔루션스(모덱서스)를 인수한다. 인수가는 145억달러(약 19조원)으로, 2017년 하만(80억달러) 인수를 넘어서는 삼성전자 역대 최대 규모 인수합병(M&amp;A)이다. 지난해 독일 플랙트그룹에 이어 북미 냉각 강자까지 인수, 글로벌 AI 데이터센터 공조 시장 공략에 속도를 낸다. 삼성전자는 9일 임시 이사회를 열고 뉴욕증권거래소(NYSE) 상장사인 모덱서스 지분 100%를 인수하는",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-09",
-    "link": "https://www.etnews.com/20261209000357",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261209000175": {
-    "title": "[삼성전자, 모덱서스 인수] 110년 '열 관리 명가'…AI 데이터센터 냉각 강자 부상",
-    "summary": "삼성전자가 인수하는 미국 모덱서스 솔루션스는 110년 역사를 보유한 열 관리 전문 기업이다. 자동차 열 관리 부품을 주력으로 성장한 이후 인공지능(AI) 시대를 맞아 데이터센터 냉각을 핵심 사업으로 육성, 외형을 빠르게 확대하고 있다. 모덱서스는 1916년 미국 위스콘신주 라신에서 설립됐다. 자동차용 라디에이터 등 열 교환기를 기반으로 성장했고, 냉난방공조(HVAC) 분야로 사업 영역을 넓혔다. 2005년 영국 공조 기업 에어데일을 인수해 데이",
-    "source": "전자신문 IT",
-    "date": "2026-12-09",
-    "link": "https://www.etnews.com/20261209000175",
-    "original_title": "",
-    "lang": "ko"
   },
   "https://www.etnews.com/20261209000174": {
     "title": "KAMA “주요국, 차 환경규제 완화·자국 산업지원 병행…국내도 인센티브 연계해야”",
@@ -287,33 +296,6 @@
     "original_title": "",
     "lang": "ko"
   },
-  "https://www.donga.com/news/People/article/all/20261209/135165482/2": {
-    "title": "고려아연, 이웃사랑 성금 30억 기부",
-    "summary": "사랑의열매 사회복지공동모금회는 고려아연이 이웃사랑 성금 30억 원을 기부했다고 8일 밝혔다. 이날 서울 중구 사랑의열매회관에서 열린 성금 전달식에는 정무경 고려아연 지속가능경영부문 사장과 진석범 사회복지공동모금회 사무총장 등이 참석했다. 고려아연은 2007년부터 매년 성금을 전달해 왔다. 이번 기부로 누적 기부액은 427억 원이 됐다. 고려아연은 ‘희망나눔캠페인 400억 클럽’ 인증패를 받았다. 성금은 전국 취약계층의 생활 안정과 교육·의료 지원 등에 쓰일 예정이다.",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-09",
-    "link": "https://www.donga.com/news/People/article/all/20261209/135165482/2",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261208/135164486/2": {
-    "title": "전남 기온 1도 오를 때마다 모기 14.4% 늘었다",
-    "summary": "전남광주통합특별시 전남보건환경연구원이 4년 동안 지역에서 모기 10만 마리를 채집해 조사한 결과, 온도가 1도 상승할 때 모기가 14%가량 증가한 것으로 조사됐다. 광주특별시 전남보건환경연구원은 최지예 연구사(37)가 4년간 모기 발생 자료를 분석한 연구 성과를 SCI(E)급 국제학술지에 게재하고 기후변화 매개체 감시사업에 기여한 공로로 질병관리청장 표창을 받았다고 8일 밝혔다. 연구는 질병관리청 권역별 기후변화 매개체 감시사업을 통해 축적된 자료를 활용했다. 최 연구사는 2021년부터 2024년까지 전남지역 도시공간 3곳, 철새도래지 3곳, 축사 1곳 등 7곳에서 채집한 모기 10만 8498개체를 분석했다. 채집시기는 매년 3월부터 10월이었다. 연구결과, 전남지역 기온이 1도 높아질 때마다 모기 개체수가 14.4% 증가했다. 이러한 연구 성과를 담은 논문은 열대의학·감염병 분야 SCI(E)급 국제학술지인 악타 트로피카에 게재됐다. 최 연구사는 기후변화 매개체 감시사업 합동",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-09",
-    "link": "https://www.donga.com/news/Society/article/all/20261208/135164486/2",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261208/135165051/2": {
-    "title": "남양주, 기업유치 TF 출범… 투자-정착 지원",
-    "summary": "경기 남양주시가 첨단 미래산업 육성과 기업 유치를 위해 전담 태스크포스(TF)를 출범시키고 투자 유치에 나섰다. 남양주시는 8일 ‘기업유치총괄 TF’ 출범식을 열고 본격적인 운영에 들어갔다고 밝혔다. 급변하는 산업 환경에 대응해 유망 기업을 발굴하고, 기업별 투자 여건과 수요에 맞춰 행정·재정적 지원을 연계하겠다는 취지다. TF는 기획조정실장을 단장으로 3개 전담반으로 구성됐다. 기업유치·산업협력반은 유망 기업 발굴과 유치, 산업 협력 및 기업 지원을 맡는다. 행정·기반지원반은 인허가와 도시 기반시설, 정주 여건 개선을 지원한다. 투자·대외협력반은 유관기관과 금융권 협력을 통해 기업의 투자 실행을 돕는다. 시는 기업 유치 이후에도 이들이 안정적으로 정착할 수 있도록 행정과 기반시설, 투자 지원을 연계한다는 구상이다. 시는 내년 1∼2월 유관기관과 금융권 등이 참여하는 첫 전체회의를 열고 구체적인 기업 유치 전략과 협력 방안을 논의할 예정이다. 최현덕 남양주시장은 “기업 유치는",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-09",
-    "link": "https://www.donga.com/news/Society/article/all/20261208/135165051/2",
-    "original_title": "",
-    "lang": "ko"
-  },
   "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors": {
     "title": "핀란드는 소형 모듈형 원자로에 대한 소유권을 주장할 것으로 보입니다.",
     "summary": "핀란드 정부는 최근 헬싱키 시 경계 내 또는 근처에 건설될 소형 모듈형 원자로(또는 원자로 세트)에 대한 최종 후보지 3곳에 대한 환경 영향 연구에 대한 공개 의견을 공개했습니다. 눈길을 끄는 옵션 중 하나는 도시 전역의 온수 네트워크에 연결된 대형 보일러와 같은 일련의 소형 원자로를 만들어 핵으로 구동되는 열을 수도에 전달하는 것입니다. 전반적으로 헬싱키는 2040년까지 에너지 혼합에서 화석 연료를 포함한 모든 가연성 전력원을 제거하기를 원합니다. 그렇게 함으로써 인구가 적고 전력 수요가 탄탄한 중규모 경제인 핀란드는 소형 모듈형 원자로 배치에 새로운 지평을 열 수 있습니다. 이 기술은 캐나다, 중국, 스웨덴, 러시아, 미국 등에서도 개발되고 있습니다. 헬싱키의 소형 모듈형 원자로 계획 Pekka Tolonen이 헬싱키 회의실에 앉아 있습니다. 53세의 그는 시 소유 전력회사 헬렌(Helen)의 새로운 원자력 자회사의 CEO이며, 그는 계획을 세우고 있다.",
@@ -325,109 +307,28 @@
   },
   "https://airqualitynews.com/headlines/combined-air-pollution-emissions-could-increase-ground-level-ozone/?utm_source=rss&utm_medium=rss&utm_campaign=combined-air-pollution-emissions-could-increase-ground-level-ozone": {
     "title": "결합된 대기 오염 배출로 인해 지상 오존이 증가할 수 있음",
-    "summary": "여러 원인으로 인한 대기 오염을 해결하는 것의 중요성을 강조하는 새로운 연구에 따르면 대기 오염 물질 배출의 두 가지 주요 그룹이 결합된 효과는 유해한 지상 오존을 크게 증가시킬 수 있습니다. 연구에 따르면 일산화탄소(CO)와 함께 질소산화물(NOx)과 휘발성 유기 화합물(VOC) 사이의 상호작용이 […]",
+    "summary": "여러 원인으로 인한 대기 오염을 해결하는 것의 중요성을 강조하는 새로운 연구에 따르면 대기 오염 물질 배출의 두 가지 주요 그룹이 결합된 효과는 유해한 지상 오존을 크게 증가시킬 수 있습니다. 연구에 따르면 일산화탄소(CO)와 함께 질소산화물(NOx)과 휘발성 유기 화합물(VOC) 사이의 상호 작용이 […]",
     "source": "Air Quality News",
     "date": "2026-12-08",
     "link": "https://airqualitynews.com/headlines/combined-air-pollution-emissions-could-increase-ground-level-ozone/?utm_source=rss&utm_medium=rss&utm_campaign=combined-air-pollution-emissions-could-increase-ground-level-ozone",
     "original_title": "Combined air pollution emissions could increase ground-level ozone",
     "lang": "en"
   },
-  "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/": {
-    "title": "고급 검사 및 계측을 프런트엔드 공정 제어로 확장",
-    "summary": "더 나은 제조 결정을 지원하기 위해 웨이퍼 표면, 가장자리 및 뒷면의 정보를 연결합니다. 고급 검사 및 계측을 프런트엔드 공정 제어로 확장하는 게시물이 Semiconductor Engineering에 처음 게재되었습니다.",
-    "source": "SemiEngineering",
-    "date": "2026-12-08",
-    "link": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
-    "original_title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
-    "lang": "en"
-  },
-  "https://www.etnews.com/20261208000344": {
-    "title": "'국가 1호 상생 파운드리' 1년째 첫걸음도 못뗐다",
-    "summary": "국내 팹리스 업계 숙원인 '국가 1호 상생 파운드리(위탁생산)' 사업이 1년째 제자리걸음이다. 공장을 짓고 운영할 기업 선정 단계에서 발이 묶여 다음 절차를 이어가지 못하고 있다. 8일 산업통상부와 업계에 따르면 정부는 상생 파운드리 주도기업 선정을 놓고 기업과 협의를 반복하고 있다. 파운드리 사업을 실제 운영하는 주도기업 선정은 이번 사업의 첫 걸음이면서 가장 중요한 단계다. 주도기업 선정 후에도 예비타당성조사와 법인 설립, 부지 확보, 착공",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-08",
-    "link": "https://www.etnews.com/20261208000344",
-    "original_title": "",
-    "lang": "ko"
-  },
   "https://www.etnews.com/20261208000390": {
     "title": "아이케이세미콘, 자동차용 시스템반도체 3종 출시…전장 반도체 국산화 가속",
     "summary": "국내 팹리스 반도체 기업 아이케이세미콘이 차량 통신과 디지털 절연, 전원 변환 기능을 담당하는 자동차용 시스템반도체 신제품 3종을 출시했다. 전기차와 자동차 전장 시스템 고도화에 따라 수요가 늘고 있는 핵심 반도체 제품군을 확대하고 국산화 경쟁력 강화에 나선다. 아이케이세미콘은 자동차용 로컬상호연결네트워크(LIN) 통신 반도체 'IK8303', 4채널 디지털 절연 반도체 'IK8017', 절연형 플라이백 컨버터 'IK8009'를 선보였다고 8일",
-    "source": "전자신문 IT",
+    "source": "전자신문 산업/신사업",
     "date": "2026-12-08",
     "link": "https://www.etnews.com/20261208000390",
     "original_title": "",
     "lang": "ko"
   },
-  "https://www.etnews.com/20261208000289": {
-    "title": "조각투자 발행법 또 밀리나…발행법·거래소 인가 해 넘길 위기",
-    "summary": "조각투자 상품 발행 문턱을 낮추기 위한 자본시장법 개정안의 연내 처리가 불투명해졌다. 정기국회 회기 종료(9일)를 하루 앞두고 다른 쟁점 법안에 또다시 논의 순서가 밀릴 가능성이 커졌다. 조각투자 장외거래소 본인가도 당초 목표일을 넘길 것으로 예상되면서 시장 제도화에 차질이 우려된다. 국회 정무위원회는 8일 오전 법안심사제1소위원회를 열고 환경·사회·지배구조(ESG) 공시 의무화 관련 자본시장법 개정안을 의결했다. 오후에는 금융회사 해킹 사고에",
-    "source": "전자신문 IT",
-    "date": "2026-12-08",
-    "link": "https://www.etnews.com/20261208000289",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261208000245": {
-    "title": "삼성화재, 설계사 지원 시스템 특허 등록…고객 반응따라 '맞춤 영업'",
-    "summary": "삼성화재가 고객이 어떤 안내를 받았을 때 보험 가입에 관심을 보였는지 데이터화해 설계사에게 제공하는 기술을 개발했다. 설계사는 연령대나 직업이 비슷한 고객군이 관심을 보인 내용을 상담에 활용할 수 있다. 8일 지식재산처에 따르면 삼성화재는 이달 1일 '보험보장분석 결과 제공 방법, 컴퓨터 프로그램 및 시스템' 특허 등록을 완료했다. 삼성화재는 지난 2024년 3월 해당 기술로 특허를 출원해 수정·보완을 거쳐 이달 특허 등록을 마쳤다. 보험설계사",
-    "source": "전자신문 IT",
-    "date": "2026-12-08",
-    "link": "https://www.etnews.com/20261208000245",
-    "original_title": "",
-    "lang": "ko"
-  },
   "https://www.etnews.com/20261208000192": {
     "title": "현대위아, 글로벌 기후변화 대응평가 3년 연속 '최고 등급'",
-    "summary": "현대위아가 온실가스 배출량 감축과 재생에너지 사용 확대 등 지속가능경영 성과를 글로벌 시장에서 인정받았다. 현대위아는 8일 탄소정보공개프로젝트(CDP)가 주관하는 기후변화 대응 평가에서 3년 연속 최고 등급 'A등급'을 받았다고 8일 밝혔다. CDP는 기업의 기후변화 대응 수준을 공시·인식·관리·리더십 단계로 평가해 등급을 부여하는 글로벌 환경정보 평가기관이다. 세계 2만개 평가 기업 가운데 기후변화 대응 부문 A등급을 받은 기업은 약 4%에",
+    "summary": "현대위아가 온실가스 배출량 감축과 재생에너지 사용 확대 등 지속가능경영 성과를 글로벌 시장에서 인정받았다. 현대위아는 탄소정보공개프로젝트(CDP)가 주관하는 기후변화 대응 평가에서 3년 연속 최고 등급 'A등급'을 받았다고 8일 밝혔다. CDP는 기업의 기후변화 대응 수준을 공시·인식·관리·리더십 단계로 평가해 등급을 부여하는 글로벌 환경정보 평가기관이다. 세계 2만개 평가 기업 가운데 기후변화 대응 부문 A등급을 받은 기업은 약 4%에 불과하",
     "source": "전자신문 산업/신사업",
     "date": "2026-12-08",
     "link": "https://www.etnews.com/20261208000192",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261208/135158050/2": {
-    "title": "인천 화재 원인 규명 빨라진다… 자체 감정기관 추진",
-    "summary": "인천에서 발생하는 화재의 원인을 규명하는 시간이 단축될 것으로 보인다. 인천소방본부가 내년 6월부터 화재 원인을 자체적으로 규명하는 전문 감정기관을 설립하는 방안을 추진하고 있어서다. 7일 인천소방본부에 따르면 첨단 인프라를 갖춘 화재 감정기관을 구축하는 사업을 추진하고 있다. 우선 서해구 심곡동 인천소방학교 제2캠퍼스 별관에 화재실험실과 증거물 보관실을 만들 계획이다. 또 본부에 설치된 화재감정분석실과 인천소방학교 제1캠퍼스의 실화재 훈련시설을 연계해 화재 감정기관으로 활용할 계획이다. 이와 함께 화재조사에 관한 법률에 맞춘 첨단장비와 시설 보강을 통해 국가 공인 감정 체계를 구축해 화재 원인을 신속하게 규명하기로 했다. 인천소방본부는 계획대로 화재 감정기관이 운영되면 국립과학수사연구원이나 경찰에 의존하지 않고 화재 원인을 신속하게 규명해 조사가 지연되는 경우가 줄어들 것으로 기대한다. 국가 공인 화재 감정기관 지정을 추진해 증거물 감정의 공신력을 높이고 연구 기능도 갖춰 화재",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-08",
-    "link": "https://www.donga.com/news/Society/article/all/20261208/135158050/2",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261207/135157999/2": {
-    "title": "“광주 군공항 부지, 재정투자로 개발해야”",
-    "summary": "호남권 반도체 클러스터 조성사업은 전라도 1008년 역사에서 경제도약과 산업구조 전환을 이끌 최대 발전 기회라는 평가를 받는다. 삼성전자와 SK하이닉스를 중심으로 약 800조 원이 투자되는 호남 반도체 클러스터는 광주 군공항 부지 250만 평에 반도체 팹(Fab·제조공장) 등이 들어설 예정이다. 각계에서 2030년 6월 첫 호남 반도체 생산을 목표로 다양한 준비와 노력을 하고 있다. 호남 반도체 클러스터 조성에 힘쓰는 인물인 ‘호남 반도체인’을 만나 이야기를 들어본다. 한상원 광주상공회의소 회장(72)은 2024년 3월 25대 회장 선거에 출마하며 공약집을 펴냈다. 그는 ‘그동안 받은 도움과 사랑! 은혜로 보답하겠습니다’라는 제목의 공약집 첫머리에 ‘광주 군공항 부지 미래산업 유치’를 내세웠다. 그는 공약에 “일본은 홋카이도에 네덜란드 ASML 반도체 제조설비 업체를, 구마모토에 대만 TSMC 파운드리 업체를 유치하면서 투자비의 40%를 일본 정부에서 부담한다”고 적었다. 그러",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-08",
-    "link": "https://www.donga.com/news/Society/article/all/20261207/135157999/2",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261207/135157995/2": {
-    "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가",
-    "summary": "전남광주통합특별시가 호남권 반도체 클러스터 조성 사업에서 삼성전자와 SK하이닉스와 소통하고 각종 업무를 총괄할 공직자 2명을 선임했다. 광주특별시는 7일 주은기 반도체산업지원실장(64), 전용주 과학기술수석(64)을 선임했다. 주 실장은 삼성전자에서 40여 년 동안 일하며 스마트공장지원센터 관장, 상생협력센터장, 대외협력부사장 등을 역임한 반도체 업무 전문가다. 주 실장은 기업 협력과 산업 생태계 조성에 풍부한 경험과 탁월한 역량을 갖췄다고 평가받고 있다. 주 실장은 “대한민국 산업 지도를 완전히 바꿀 호남 반도체 클러스터에 합류돼 영광”이라며 “호남은 부지, 용수, 전력 등 팹 제반여건을 충분히 갖추고 있어 반도체 생태계를 충분히 만들 수 있다”고 말했다. 전 수석은 30여 년간 SK하이닉스에서 근무하며 수석연구원, 상무를 역임했고 현재 SK하이닉스 사내대학(SK Hynix University) 명예교수를 맡고 있다. 전 수석은 반도체 제품 개발부터 해외 기술지원, 고객 기술",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-08",
-    "link": "https://www.donga.com/news/Society/article/all/20261207/135157995/2",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261207/135158881/2": {
-    "title": "“지구 3도 오르면 韓 폭염-폭우 복합재난 위험 21배”",
-    "summary": "지구 평균 기온이 산업화 이전보다 3도 오르면 한반도에서 223년에 한 번 발생할 폭염, 폭우 등의 ‘복합재난’이 약 10년에 한 번꼴로 잦아질 수 있다는 연구 결과가 나왔다. 민승기 포스텍 환경공학부 교수 연구팀은 영국 옥스퍼드대와 함께 기후 시뮬레이션 자료를 분석해 이 같은 결과를 얻었다고 7일 밝혔다. 연구팀은 2020년 6월 동아시아에서 기록적인 폭염이 발생한 데 이어 같은 해 7, 8월 집중호우가 이어진 사례를 바탕으로 복합재난 발생 확률을 분석했다. 연구 결과는 국제 학술지 ‘날씨와 기후 극한’ 12월호에 실렸다. 분석 결과 한반도에서 기후변화로 인해 폭염과 폭우 등 극한 기상 현상이 연이어 나타나는 복합재난이 발생할 확률은 자연적 요인만 작용했을 때보다 4.6배 높아졌다. 특히 지구 평균 기온이 산업화 이전(1850∼1900년)보다 3도 상승하면 한반도에서 2020년과 같은 복합재난이 발생할 위험은 현재보다 약 21배로 커졌다. 현재 기후에서 223년에 한 번꼴인 복",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-08",
-    "link": "https://www.donga.com/news/Society/article/all/20261207/135158881/2",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261207/135158821/2": {
-    "title": "영등포 쪽방촌 가스버너→인덕션 교체",
-    "summary": "서울시는 겨울철 화재 예방을 위해 영등포 쪽방촌 주민들이 사용하던 가스버너 120대를 인덕션으로 교체했다. 내년에는 쪽방촌 화재안전관리사업 예산 1억3000만 원을 새로 편성해 공공관리인 제도와 안전관리 전담 인력을 운영할 계획이다. 서울시는 4일 영등포 쪽방촌 주민들로부터 화재 위험이 큰 가스버너를 수거하고 전기 인덕션 120대와 인덕션에 쓸 수 있는 스테인리스 냄비를 제공했다고 7일 밝혔다. 하이트진로가 후원에 참여했다. 소화용 멀티탭 등 화재 예방 물품도 지원하고, 인덕션과 안전기구 사용법, 심폐소생술 등을 교육했다. 시에 따르면 영등포 쪽방촌 주민 293명 중 148명은 65세 이상 홀몸 어르신이다. 이 중 장애인은 55명으로 화재 등 재난에 취약하다. 10월 8일 영등포 쪽방촌 화재로 주민 1명이 숨지기도 했다. 서울시는 이 사고를 계기로 재난 관리 기금 2890만 원을 확보해 영등포 쪽방촌 노후 소방 시설을 보강했다. 쪽방 건물에 자동 확산 소화기를 설치하고 기존 소",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-08",
-    "link": "https://www.donga.com/news/Society/article/all/20261207/135158821/2",
     "original_title": "",
     "lang": "ko"
   },
@@ -440,13 +341,31 @@
     "original_title": "Deca Technologies and Nikon Explore Adaptive Patterning for Advanced Packaging Lithography",
     "lang": "en"
   },
-  "https://www.edie.net/cadburys-recyclable-advent-calendar-and-texass-754m-solar-projects-the-sustainability-success-stories-of-the-week/": {
-    "title": "Cadbury의 재활용 가능한 재림절 달력과 텍사스의 7억 5400만 달러 규모의 태양광 프로젝트: 금주의 지속 가능성 성공 사례",
-    "summary": "Mission Possible 캠페인의 일환으로 edie는 이번 주 최고의 지속 가능한 비즈니스 성공 사례 5개를 회원에게만 제공하는 주간 요약을 제공합니다. 이번 주 에디션: Cadbury의 재활용 가능한 재림절 달력 등.",
-    "source": "edie (환경 비즈니스)",
+  "https://airqualitynews.com/health/wildfire-smoke-and-heat-drive-up-death-risk-by-92-for-dialysis-patients/?utm_source=rss&utm_medium=rss&utm_campaign=wildfire-smoke-and-heat-drive-up-death-risk-by-92-for-dialysis-patients": {
+    "title": "산불 연기와 열로 인해 투석 환자의 사망 위험이 92% 증가합니다",
+    "summary": "신부전증을 앓고 있는 사람들은 산불 연기와 극심한 열에 동시에 노출될 때 사망 위험이 훨씬 더 높다는 새로운 연구에 따르면, 복합적인 기후 관련 사건으로 인해 건강상의 위험이 커지고 있음을 강조합니다. 환경 역학(Environmental Epidemiology) 2026년 12월호에 발표된 이 연구에서는 말기 신장을 앓고 있는 사람들이 […]",
+    "source": "Air Quality News",
     "date": "2026-12-07",
-    "link": "https://www.edie.net/cadburys-recyclable-advent-calendar-and-texass-754m-solar-projects-the-sustainability-success-stories-of-the-week/",
-    "original_title": "Cadbury’s recyclable advent calendar and Texas’s $754m solar projects: The sustainability success stories of the week",
+    "link": "https://airqualitynews.com/health/wildfire-smoke-and-heat-drive-up-death-risk-by-92-for-dialysis-patients/?utm_source=rss&utm_medium=rss&utm_campaign=wildfire-smoke-and-heat-drive-up-death-risk-by-92-for-dialysis-patients",
+    "original_title": "Wildfire smoke and heat drive up death risk by 92% for dialysis patients",
+    "lang": "en"
+  },
+  "https://www.semiconductor-digest.com/chip-industry-leaders-urge-congress-to-extend-successful-semiconductor-investment-credit/?utm_source=rss&utm_medium=rss&utm_campaign=chip-industry-leaders-urge-congress-to-extend-successful-semiconductor-investment-credit": {
+    "title": "칩 업계 리더들, 의회에 성공적인 반도체 투자 신용 확대 촉구",
+    "summary": "미국에 본사를 둔 선도적인 반도체 회사 CEO와 고위 임원으로 구성된 SIA 이사회의 서한은 첨단 제조 투자 크레딧의 즉각적인 연장을 요구합니다. 칩 업계 리더들이 의회에 성공적인 반도체 투자 신용 확대를 촉구한 포스트가 Semiconductor Digest에 처음으로 게재되었습니다.",
+    "source": "Semiconductor Digest",
+    "date": "2026-12-05",
+    "link": "https://www.semiconductor-digest.com/chip-industry-leaders-urge-congress-to-extend-successful-semiconductor-investment-credit/?utm_source=rss&utm_medium=rss&utm_campaign=chip-industry-leaders-urge-congress-to-extend-successful-semiconductor-investment-credit",
+    "original_title": "Chip Industry Leaders Urge Congress to Extend Successful Semiconductor Investment Credit",
+    "lang": "en"
+  },
+  "https://www.semiconductor-digest.com/taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers/?utm_source=rss&utm_medium=rss&utm_campaign=taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers": {
+    "title": "Taiyo와 imec, 300mm 웨이퍼의 500nm 재분배 레이어 시연",
+    "summary": "주식회사 태양홀딩스는 2026년 12월 4일(금) 싱가포르에서 개최된 전자패키징 기술에 관한 국제회의인 IEEE 28th Electronics Packaging Technology Conference(EPTC 2026)에서 차세대 반도체 패키징 소재인 'FPIM 시리즈'에 관한 논문을 발표했습니다. Taiyo와 imec이 300mm 웨이퍼에 500nm 재분배 레이어를 시연한 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
+    "source": "Semiconductor Digest",
+    "date": "2026-12-05",
+    "link": "https://www.semiconductor-digest.com/taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers/?utm_source=rss&utm_medium=rss&utm_campaign=taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers",
+    "original_title": "Taiyo and imec Demonstrate 500nm Redistribution Layers on 300mm Wafers",
     "lang": "en"
   }
 }
