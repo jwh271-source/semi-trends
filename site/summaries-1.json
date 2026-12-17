@@ -37,7 +37,7 @@
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=279805&type=HTML&mobileYn=&efYd=20260512": {
     "title": "[법령] 화학물질의 등록 및 평가 등에 관한 법률",
-    "summary": "일부개정 | 공포 2025-11-11 | 시행 2026-05-12 | 소관: 기후에너지환경부",
+    "summary": "일부개정 | 공포 2025-11-11 | 시행 2026-05-12 | 소관: 기후에너지환경부 | 개정 이유: [일부개정] ◇ 개정이유 현행법은 연간 1톤 이상 기존화학물질을 제조ㆍ수입하려는 자에게 공동등록을 의무화하고 있으나 비용 산정이 자율에 맡겨져 있어 과도한 청구나 근거 미공개 등 문제가 발생하고 있는바, 비용 산정 원칙을 법률로 명확히 하고, 분쟁 해결을 위한 조정제도를 강화하며, 국외 제조ㆍ생산자가 선임한 대리인의 변경 시 업무 효력 승계에 관한 근거를 마련하는 한편, 유해성이 입증되지 아니한 ‘유해성미확인물질’을 그 안전성이 입증될 때까지 관리하도록 하는 개정 법률이 2025년 8월 7일부터 시행 중이나 유해성미확인물질 관련 규…",
     "source": "법제처 (공공데이터포털 API)",
     "date": "2025-11-11",
     "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=279805&type=HTML&mobileYn=&efYd=20260512",
@@ -71,57 +71,120 @@
     "original_title": "",
     "lang": "ko"
   },
-  "https://www.etnews.com/20261217000157": {
-    "title": "韓 반도체 기술 유출 국정원에 제보…삼성전자 출신 기술자, 中서 징역 8년",
-    "summary": "중국에서 반간첩법 위반 혐의로 체포된 삼성전자 출신 한국인 반도체 기술자가 구금 약 3년 만에 징역 8년을 선고받았다. 해당 기술자는 한국의 반도체 기술이 중국으로 유출되는 정황을 국가정보원에 제보한 것으로 알려졌다. 16일(현지시간) 로이터통신과 연합뉴스에 따르면 중국 안후이성 허페이시 법원은 이날 반간첩법 위반 혐의로 기소된 한국인 기술자 A씨에게 징역 8년과 벌금 10만 위안을 선고했다. 앞서 중국 검찰은 A씨에게 징역 13년을 구형했으며",
-    "source": "전자신문 (전체)",
-    "date": "2026-12-17",
-    "link": "https://www.etnews.com/20261217000157",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261217/135216720/1": {
-    "title": "담뱃불 탓 이웃 7명 부상…서대문 빌라 화재 20대 구속영장 신청",
-    "summary": "서울 서대문구 다세대주택에서 부주의로 불을 내 7명을 다치게 한 혐의로 긴급체포된 20대 여성에 대해 경찰이 구속영장을 신청할 방침이다.서울 서대문경찰서는 17일 불이 난 세대에 거주하던 20대 여성 A 씨에 대해 중실화 및 중과실치상 혐의로 이날 중 구속영장을 신청할 예정이라고 밝혔다.A 씨는 전날(16일) 오전 3시 29분쯤 서울 서대문구 남가좌동의 한 다세대주택 2층 자택에서 부주의로 불을 내 주민 7명을 다치게 한 혐의를 받는다.이 불로 20대 남녀 7명이 다쳤으며 이 중 5명은 중상을 입고 병원으로 옮겨졌다. 건물 2층의 한 세대가 전소됐고, 내부 약 300㎡가 그을리고 가재도구 등이 불에 탔다.중상자 중 20대 여성 2명은 심정지 상태로 심폐소생술(CPR)을 받으며 이송됐다. 이후 호흡은 돌아왔으나 아직 의식은 회복하지 못한 것으로 파악됐다. 의식 저하 상태로 이송된 20대 남성 3명은 의식을 회복해 치료받고 있다.A 씨도 경상을 입고 병원에서 치료받은 뒤 경찰에",
+  "https://www.donga.com/news/Society/article/all/20261218/135222649/2": {
+    "title": "[단독]돈벌이 수단 된 ‘폭발물 협박’… SNS에 요령 올리고 “팝니다”",
+    "summary": "지난달 22일 신세계백화점에 폭발물을 설치했다는 팩스를 경찰에 보낸 중학생이 익명의 메신저에서 폭탄 제조법을 공유하고 협박 요령 등을 판매하려 한 정황이 드러났다. 지난해 말부터 KT와 카카오 사옥 등의 폭파 협박을 한 10대의 공범은 “5만 원을 주겠다”며 또 다른 협박범에게 범행을 의뢰했다. 경찰이 형사처벌에 손해배상 청구까지 더해 강경 대응하고 있지만, 일부 젊은 층을 중심으로 스와팅(허위 신고로 경찰 등을 출동시키는 범죄)이 돈벌이 수단으로 번지고 있는 것.● “스와팅 기법 판매” “사례비 5만 원” 17일 경찰과 익명 메신저 ‘디스코드’ 이용자들에 따르면 신세계백화점 폭파 협박 혐의로 지난달 23일 검거된 중학생과 같은 활동명을 쓰는 이용자는 디스코드에 스와팅 기법을 “판매한다”는 글을 올렸다. 그가 작성했다는 ‘스와팅 기법’에는 여러 단계를 거쳐 자신의 신원을 숨기는 방법과 함께 협박문에 표적의 이름과 연락처 등을 적으라는 내용이 담겼다. 남에게 누명을 씌우고 자신은",
     "source": "동아일보 (사회/사고)",
-    "date": "2026-12-17",
-    "link": "https://www.donga.com/news/Society/article/all/20261217/135216720/1",
+    "date": "2026-12-18",
+    "link": "https://www.donga.com/news/Society/article/all/20261218/135222649/2",
     "original_title": "",
     "lang": "ko"
   },
-  "https://www.etnews.com/20261217000078": {
-    "title": "한국투자증권, ELW 236종목 신규 상장",
-    "summary": "한국투자증권은 주식워런트증권(ELW) 236종목을 신규 상장한다고 17일 밝혔다. 신규 상장 종목은 코스피200을 기초자산으로 하는 지수형 ELW 76종목과 삼성전자, SK하이닉스, 현대차, 두산에너빌리티, 현대건설 등을 기초자산으로 하는 종목형 ELW 160종목이다. ELW는 개별 주식이나 주가지수를 만기일에 미리 정한 가격으로 사거나 팔 수 있는 권리를 거래하는 상품이다. 기초자산 가격 상승을 예상하면 콜 ELW, 하락을 예상하면 풋 ELW",
+  "https://www.donga.com/news/Society/article/all/20261217/135222215/2": {
+    "title": "기후변화에 말라 죽는 ‘성탄절 트리’",
+    "summary": "크리스마스트리로 세계인의 사랑을 받는 한국의 고유종 구상나무가 정작 자생지인 한반도에서는 소멸 위기에 놓였다. 기후 변화로 고산지대의 생육 환경이 달라지면서 구상나무의 집단 고사가 이어지고 있기 때문이다. 구상나무의 멸종을 막으려면 기후 변화에도 안정적으로 생존할 수 있는 새로운 서식지를 확보하고 유전 자원을 보존하는 등 국가 차원의 복원 전략을 마련해야 한다는 지적이 나온다. 17일 환경단체 등에 따르면 구상나무는 한라산, 지리산, 덕유산 등 한반도 남부 지역의 해발 1000m 이상 산지에서 자생하는 한국 고유 수종이다. 1917년 영국 출신의 식물학자 어니스트 윌슨이 한라산에서 구상나무를 채집해 반출한 뒤 미국, 유럽 등에서 개량돼 크리스마스트리 등으로 상품화했다. 곧고 반듯하게 뻗은 수형이 눈길을 끌며 해외에서 인기를 얻는 동안 한라산의 구상나무 숲은 100년 새 절반 가까이 사라졌다. 제주도 세계유산본부에 따르면 한라산의 구상나무 숲 면적은 1918년 1168.4ha에서",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-18",
+    "link": "https://www.donga.com/news/Society/article/all/20261217/135222215/2",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york/?utm_source=rss&utm_medium=rss&utm_campaign=micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york": {
+    "title": "Micron, 뉴욕에 250억 달러 규모의 첨단 HBM 포장 시설 발표",
+    "summary": "Micron Technology, Inc.(Nasdaq: MU)는 미래의 고대역폭 메모리(HBM) 제품을 위한 미국 최초의 고급 패키징 사이트를 구축하기 위해 뉴욕 마시에 250억 달러를 투자할 계획을 오늘 발표했습니다. Micron이 뉴욕에 250억 달러 규모의 고급 HBM 패키징 시설을 발표한 게시물이 Semiconductor Digest에 처음으로 게재되었습니다.",
+    "source": "Semiconductor Digest",
+    "date": "2026-12-18",
+    "link": "https://www.semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york/?utm_source=rss&utm_medium=rss&utm_campaign=micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
+    "original_title": "Micron Announces $25 Billion Advanced HBM Packaging Facility in New York",
+    "lang": "en"
+  },
+  "https://www.edie.net/whats-in-the-prime-ministers-10-year-plan-for-climate-and-sustainability/": {
+    "title": "기후와 지속 가능성에 대한 총리의 10개년 계획에는 어떤 내용이 있나요?",
+    "summary": "총리는 청정 에너지, 물, 주택, 교통 및 환경에 대한 제안을 제시하고 공공 서비스 및 정치 권력 분배에 대한 광범위한 변화를 제시하는 영국을 위한 10개년 계획을 발표했습니다. 여기서 Edie는 주요 기후 및 지속 가능성 조치를 요약합니다.",
+    "source": "edie (환경 비즈니스)",
+    "date": "2026-12-18",
+    "link": "https://www.edie.net/whats-in-the-prime-ministers-10-year-plan-for-climate-and-sustainability/",
+    "original_title": "What’s in the Prime Minister’s 10-year plan for climate and sustainability?",
+    "lang": "en"
+  },
+  "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/": {
+    "title": "BIWIN, CES 2027에서 AI 메모리와 고밀도 스토리지 선보일 예정",
+    "summary": "AI 컴퓨팅의 차세대 물결 활성화: BIWIN, CES 2027에 고대역폭 메모리 및 고밀도 스토리지 제공 메모리 및 스토리지 솔루션 분야의 선도적인 공급업체인 BIWIN이 1월 6일부터 9일까지 네바다주 라스베이거스에서 열리는 CES 2027에서 최신 기술을 선보일 예정입니다. SP3404, Level 3, Venetian Expo에서 BIWIN은 자사의 기업 포트폴리오에 집중 조명할 예정입니다. […] CES 2027에서 AI 메모리 및 고밀도 스토리지를 선보일 BIWIN의 게시물이 EE Times에 처음 게재되었습니다.",
+    "source": "EE Times",
+    "date": "2026-12-17",
+    "link": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/",
+    "original_title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+    "lang": "en"
+  },
+  "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/": {
+    "title": "소비자 메모리 위기, 미국 제조업이 Apple-Micron 거래를 추진",
+    "summary": "Micron은 버지니아 공장에서 Apple의 사내 셀룰러 모뎀용 LPDDR5X 메모리 칩을 생산할 예정입니다. 소비자 메모리 위기, Apple-Micron 거래를 뒷받침하는 미국 제조 추진 포스트가 EE Times에 처음 게재되었습니다.",
+    "source": "EE Times",
+    "date": "2026-12-17",
+    "link": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
+    "original_title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
+    "lang": "en"
+  },
+  "https://semiengineering.com/high-na-euv-up-in-stitches/": {
+    "title": "High-NA EUV: 스티치 위로",
+    "summary": "새로운 마스크 크기, 디자인 규칙 및 ILT는 높은 NA EUV의 하프 필드 스티칭 문제를 해결하는 것을 목표로 합니다. High-NA EUV: Up In Stitches 게시물이 Semiconductor Engineering에 처음 등장했습니다.",
+    "source": "SemiEngineering",
+    "date": "2026-12-17",
+    "link": "https://semiengineering.com/high-na-euv-up-in-stitches/",
+    "original_title": "High-NA EUV: Up In Stitches",
+    "lang": "en"
+  },
+  "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/": {
+    "title": "반도체의 디지털 계보: 웨이퍼 X,Y에서 기판 패널 X,Y까지",
+    "summary": "고유한 2D ID를 사용하여 완성된 장치의 테스트 결과를 전체 제조 내역에 연결합니다. 반도체의 디지털 계보: 웨이퍼 X,Y에서 기판 패널 X,Y까지의 게시물이 Semiconductor Engineering에 처음 게재되었습니다.",
+    "source": "SemiEngineering",
+    "date": "2026-12-17",
+    "link": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+    "original_title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+    "lang": "en"
+  },
+  "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/": {
+    "title": "메모리 벽 허물기: HBM이 AI 데이터 센터를 강화하는 방법",
+    "summary": "AI 워크로드는 시스템 성능 한계를 뛰어넘어 메모리 대역폭에 병목 현상을 일으키고 있습니다. 메모리 벽 깨기: HBM이 AI 데이터 센터를 강화하는 방법 게시물이 Semiconductor Engineering에서 처음으로 등장했습니다.",
+    "source": "SemiEngineering",
+    "date": "2026-12-17",
+    "link": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+    "original_title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+    "lang": "en"
+  },
+  "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/": {
+    "title": "High-NA EUV: 차세대 AI 칩 제조 등장",
+    "summary": "더 미세한 기능, 더 단순한 패터닝 및 새로운 설계 가능성은 AI 칩 경쟁을 재편할 수 있지만 이를 대량 제조에 도입하려면 반도체 생태계 전반에 걸쳐 변화가 필요합니다. High-NA EUV: 차세대 AI 칩 제조 등장 포스트가 Semiconductor Engineering 에 처음 게재되었습니다.",
+    "source": "SemiEngineering",
+    "date": "2026-12-17",
+    "link": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+    "original_title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
+    "lang": "en"
+  },
+  "https://www.etnews.com/20261217000440": {
+    "title": "삼성전자·레인보우로보틱스 임직원 등 12명, '미공개 정보 이용 혐의' 기소",
+    "summary": "삼성전자가 레인보우로보틱스를 인수하는 과정에서 미공개 정보를 이용해 합계 약 24억원의 부당이득을 챙긴 혐의를 받는 양사 전·현직 임직원과 가족·지인 등이 기소됐다. 서울남부지방공소청 중대범죄기소1부(신동환 부장검사)는 자본시장법 위반 등 혐의로 삼성전자 전 직원 A씨 등 6명을 불구속 기소하고, 나머지 6명을 약식 기소했다고 17일 밝혔다. 이들은 2022~2024년 삼성전자의 레인보우로보틱스 인수 관련 미공개 정보를 활용해 공시 전 주식을",
     "source": "전자신문 IT",
     "date": "2026-12-17",
-    "link": "https://www.etnews.com/20261217000078",
+    "link": "https://www.etnews.com/20261217000440",
     "original_title": "",
     "lang": "ko"
   },
-  "https://www.etnews.com/20261217000046": {
-    "title": "이문화 삼성화재 사장, '사람 살리는 금융' 캠페인 동참",
-    "summary": "삼성화재는 이문화 사장이 불법사금융 피해 예방을 위한 '사람 살리는 금융' 릴레이 캠페인에 동참했다고 17일 밝혔다. 강정훈 iM뱅크 행장 지목을 받은 이문화 삼성화재 사장은 임직원과 함께 캠페인에 참여했다. 이 사장은 다음 주자로 홍원학 삼성생명 사장을 지목했다. 서민금융진흥원은 급전이 필요한 서민이 불법사금융에 내몰리는 일을 막고 금융취약계층 보호의 중요성을 알리기 위해 캠페인을 마련했다. 금융회사와 공공기관이 불법사금융 근절 메시지를 담은",
-    "source": "전자신문 IT",
-    "date": "2026-12-17",
-    "link": "https://www.etnews.com/20261217000046",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.donga.com/news/Society/article/all/20261217/135215985/1": {
-    "title": "제주 해안서 아열대성 두더지게 첫 발견…알 품은 암컷도",
-    "summary": "열대·아열대 연안에 서식하는 갑각류 ‘두더지게’(가칭)가 제주 해안에서 국내 처음으로 발견됐다. 알을 품은 암컷도 확인돼 국내 번식과 정착 가능성에 관심이 쏠린다.기후에너지환경부 소속 국립생물자원관은 7월 제주 서귀포시 안덕면 해안에서 채집한 국내 미기록종의 외부 형태와 유전자를 분석한 결과 두더지게로 확인했다고 17일 밝혔다.두더지게는 인도·서태평양의 열대·아열대 연안에 널리 분포하며 일본과 대만에서도 서식이 확인됐다. 두더지게과에 속하는 생물이 국내에서 보고된 것은 처음이다.열대·아열대 해역에 주로 서식하는 두더지게의 국내 첫 발견은 기후변화에 따른 해양생물의 서식 범위 북상 여부를 파악할 수 있는 사례다.두더지게는 주로 파도가 부서지는 모래 해안에 서식하며 일반적인 게와 달리 집게가 없다. 넓고 납작한 다리로 모래 속을 빠르게 파고드는 모습이 두더지를 닮아 영어로는 ‘몰크랩’(mole crab)으로 불린다.다만 알을 품은 개체가 발견된 것만으로 국내 번식과 정착을 단",
-    "source": "동아일보 (사회/사고)",
-    "date": "2026-12-17",
-    "link": "https://www.donga.com/news/Society/article/all/20261217/135215985/1",
-    "original_title": "",
-    "lang": "ko"
-  },
-  "https://www.etnews.com/20261217000019": {
-    "title": "삼성전자, 텍사스 공장 3곳 추가 건설…투자 181조원으로 확대",
-    "summary": "삼성전자가 미국 텍사스주(州)에서 반도체 공장 3곳을 추가 건설 하고 투자 규모도 대폭 확대할 계획이다. CNBC방송은 16일(현지시간) 삼성전자가 텍사스 지역 총 투자 규모를 최대 1330억 달러(약 180조 5475억원)로 늘리고 칩 제조 공장을 세 곳 더 건설하기로 했다고 보도했다. 전영현 디바이스솔루션(DS) 부문 대표이사(부회장)는 “30년 넘게 텍사스의 삼성전자 반도체 제조 사업장은 고객, 협력사, 지역사회와 함께 성장해왔다”며 “이",
+  "https://www.etnews.com/20261216000184": {
+    "title": "[2035 NDC, 산업전환에서 답을 찾다]국가녹색기술연구소-기후테크 전문가 좌담회 “저탄소 제품 사줄 시장부터 만들어야”",
+    "summary": "#수소환원제철에 필요한 수소 가격은 경제성을 확보할 수 있는 수준보다 세 배 비싸다. 석유화학산업의 핵심인 나프타분해설비(NCC)를 전기화하면 에틸렌 100만톤 생산에 원전 1기 규모인 1GW 전력이 필요하다. 연간 운영비는 기존의 3~4배에 달한다. 탄소중립을 위해 선제적으로 전기로와 폐플라스틱 열분해 설비에 투자한 기업들은 정작 생산한 제품을 제값에 사줄 시장을 찾지 못해 어려움을 겪고 있다. 우리나라는 2035년 국가온실가스감축목표(NDC",
     "source": "전자신문 (전체)",
     "date": "2026-12-17",
-    "link": "https://www.etnews.com/20261217000019",
+    "link": "https://www.etnews.com/20261216000184",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261217000303": {
+    "title": "스페이스X, 브로드컴과 AI칩 자체 개발…“TSMC 위탁생산”",
+    "summary": "일론 머스크가 이끄는 우주항공 기업 스페이스X가 자체 인공지능(AI) 칩을 개발한다. 엔비디아에 대한 의존도를 낮추려는 의도로, TSMC에 위탁생산을 맡길 것으로 알려졌다. 로이터통신은 16일(현지시간) 스페이스X가 브로드컴과 AI 칩을 개발, 이르면 2028년 중반 생산에 나설 것이라고 보도했다. 다만, 스페이스X와 브로드컴이 실제 제조공정에 투입할 칩 설계를 마치려면 2029년은 돼야 할 것이라고 로이터는 부연했다. 스페이스X가 실제로 자체",
+    "source": "전자신문 산업/신사업",
+    "date": "2026-12-17",
+    "link": "https://www.etnews.com/20261217000303",
     "original_title": "",
     "lang": "ko"
   },
@@ -136,7 +199,7 @@
   },
   "https://www.edn.com/micron-samples-automotive-grade-lpddr6/": {
     "title": "Micron의 자동차 등급 LPDDR6 샘플",
-    "summary": "Micron의 자동차용 LPDDR6 메모리는 1-감마 프로세스를 사용하여 소프트웨어 정의 차량에 높은 대역폭과 전력 효율성을 제공합니다. Post Micron 샘플 자동차 등급 LPDDR6이 EDN에 처음 등장했습니다.",
+    "summary": "Micron의 자동차용 LPDDR6 메모리는 1-감마 프로세스를 사용하여 소프트웨어 정의 차량에 높은 대역폭과 전력 효율성을 제공합니다. Post Micron 샘플 자동차 등급 LPDDR6은 EDN에 처음 등장했습니다.",
     "source": "EDN",
     "date": "2026-12-17",
     "link": "https://www.edn.com/micron-samples-automotive-grade-lpddr6/",
@@ -188,15 +251,6 @@
     "original_title": "",
     "lang": "ko"
   },
-  "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/": {
-    "title": "지금 신청하세요: Edie Awards 2027 참가 신청이 시작되었습니다.",
-    "summary": "영국 최대 규모의 기업 지속 가능성 시상식 제도는 AI, 물, 적응을 포함한 새로운 카테고리와 세 가지 핵심을 중심으로 구축된 재구성된 프로그램으로 20주년을 기념하고 있습니다. 1월 13일에 참가가 마감됩니다.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-16",
-    "link": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
-    "original_title": "Apply now: Entries open for the edie Awards 2027",
-    "lang": "en"
-  },
   "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/": {
     "title": "차세대 3D NAND 플래시를 위한 Z-피치 스케일링 잠금 해제",
     "summary": "관리 가능한 비용으로 더 많은 레이어를 스택할 수 있도록 산화물/워드라인 레이어 두께를 줄입니다. 차세대 3D NAND 플래시를 위한 Z-피치 스케일링 잠금 해제 게시물이 Semiconductor Engineering 에 처음 게재되었습니다.",
@@ -209,7 +263,7 @@
   "https://www.etnews.com/20261216000298": {
     "title": "삼성전자, DX부문 임원 전원 내년 연봉 동결…흑자 전환 총력",
     "summary": "삼성전자 디바이스경험(DX)부문 임원 600여명 전원이 내년 연봉을 동결한다. 스마트폰·TV·가전 등 완제품 사업 실적 부진에 대한 책임을 통감하고, 내년 흑자 전환을 위한 책임 경영을 강화하기 위한 의지의 표현으로 해석된다. 삼성전자는 DX부문 임원 전원이 2027년 연봉을 동결하기로 했다고 16일 밝혔다. 임원 개인 업적 평가와 상관없이 일괄 적용된다. 우수한 성과를 기록했거나 신사업을 담당하고 있는 핵심 임원도 예외 없이 동참한다. 이는",
-    "source": "전자신문 IT",
+    "source": "전자신문 (전체)",
     "date": "2026-12-16",
     "link": "https://www.etnews.com/20261216000298",
     "original_title": "",
@@ -224,6 +278,15 @@
     "original_title": "",
     "lang": "ko"
   },
+  "https://www.etnews.com/20261216000285": {
+    "title": "李, 트럼프 초청에 美로 유턴…핵잠·전작권·대미투자 담판 짓나",
+    "summary": "이재명 대통령이 도널드 트럼프 미국 대통령과 정상회담을 갖는다. 주요 20개국(G20) 정상회의 계기 약식회담이 아닌 별도 초청으로 성사된 이번 회담에서는 대미투자·관세부터 조선·반도체 협력, 전시작전권(전작권) 환수와 핵추진잠수함 도입까지 폭넓게 논의될 전망이다. 위성락 안보실장은 15일(현지시간) 미국 마이애미에서 브리핑을 열고 “이 대통령이 트럼프 대통령의 초청으로 미국을 실무 방문하며 18일 오후 한미 정상회담을 가질 예정이다. 정상회담",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-16",
+    "link": "https://www.etnews.com/20261216000285",
+    "original_title": "",
+    "lang": "ko"
+  },
   "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/": {
     "title": "Broadcom, 맞춤형 AI 칩 시장 확대에 투자",
     "summary": "OpenAI의 Jalapeño는 추론이 Broadcom의 맞춤형 가속기 비즈니스 성장을 촉진할 수 있는 이유를 보여줍니다. 맞춤형 AI 칩을 위한 더 큰 시장에 대한 Broadcom의 베팅 게시물이 EE Times에 처음 게재되었습니다.",
@@ -233,14 +296,32 @@
     "original_title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
     "lang": "en"
   },
+  "https://www.donga.com/news/Society/article/all/20261216/135208318/1": {
+    "title": "[속보]서울 남가좌동 빌라에 새벽 화재…20대女 2명 심정지",
+    "summary": "16일 새벽 서울 서대문구 남가좌동의 한 빌라에서 불이 나 20대 여성 2명이 심정지 상태로 병원에 옮겨졌다. 한성숙 국무총리와 한준호 행정안전부 장관은 인명구조에 총력을 다하라고 긴급 지시했다.소방 당국에 따르면 이날 오전 3시 30분경 남가좌동의 4층짜리 빌라 2층에서 불이 났다. 이 불로 현재까지 9명이 구조됐고 6명이 병원으로 옮겨졌다. 이 가운데 20대 여성 2명은 심폐소생술(CPR)을 받으며 심정지 상태로 이송됐다. 소방 당국은 화재 발생 약 20분 만인 오전 3시 50분경 큰 불길을 잡았고, 오전 5시 48분경 불을 완전히 껐다.한 총리는 소방청에 가용 소방력과 장비를 총동원해 화재 진압과 인명구조에 나서라고 지시했다. 행안부와 경찰청, 지방정부 등 관계 기관에는 주민 대피와 구호 조치에 만전을 기해 달라고 주문했고, 현장 소방공무원의 2차 사고 방지 등 안전에도 유의해 달라고 당부했다.15일 공식 업무를 시작한 한준호 장관도 소방청과 경찰청, 서울시, 서대문구 등",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-16",
+    "link": "https://www.donga.com/news/Society/article/all/20261216/135208318/1",
+    "original_title": "",
+    "lang": "ko"
+  },
   "https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer": {
     "title": "CEA-Leti, 300mm 실리콘 웨이퍼에 활성 GaN RF 트랜지스터를 결합한 최초의 CMOS 호환 하이브리드 본딩 발표",
-    "summary": "IEDM 문서에서는 28GHz에서 4.69W/mm2의 증폭기 출력과 구리 기둥보다 약 12배 더 작은 상호 연결을 보고합니다. CEA-Leti가 300mm 실리콘 웨이퍼에 활성 GaN RF 트랜지스터를 최초로 CMOS 호환 가능한 하이브리드 본딩을 선보인 포스트는 Semiconductor Digest에 처음으로 게재되었습니다.",
+    "summary": "IEDM 문서에서는 28GHz에서 증폭기 출력이 4.69W/mm2이고 상호 연결이 구리 기둥보다 약 12배 더 작다고 보고합니다. CEA-Leti가 300mm 실리콘 웨이퍼에 활성 GaN RF 트랜지스터를 최초로 CMOS 호환 가능한 하이브리드 본딩을 선보인 포스트는 Semiconductor Digest에 처음으로 게재되었습니다.",
     "source": "Semiconductor Digest",
     "date": "2026-12-16",
     "link": "https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer",
     "original_title": "CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer",
     "lang": "en"
+  },
+  "https://www.donga.com/news/Society/article/all/20261215/135207432/2": {
+    "title": "“2040년 국가 온실가스 배출, 2018년 대비 최대 80% 감축”",
+    "summary": "환경 분야 최상위 법정 계획에 ‘탈탄소’와 ‘에너지 대전환’이 명시됐다. 또 2040년까지 국가 온실가스 배출량은 2018년 대비 69∼80%를 줄이고, 국내총생산(GDP)에서 녹색·환경산업이 차지하는 비중은 15%로 높인다. 기후에너지환경부는 15일 국무회의에서 이 같은 내용을 담은 ‘제5차 국가환경종합계획 수정 계획’을 심의, 의결했다고 밝혔다. 국가환경종합계획은 환경정책기본법에 따라 20년마다 수립하고 수립 이후 5년마다 재검토한다. 이번 수정 계획은 ‘탈탄소와 에너지 대전환을 통한 지속 가능한 녹색국가 실현’을 비전으로 설정했다. 세부적으로 재생에너지 발전 비중을 2024년 9.1%에서 2035년 30% 이상으로 높이고, 2040년까지 국가 온실가스 배출량을 2018년 배출량의 69∼80%까지 감축하는 목표가 담겼다. 또 GDP에서 녹색·환경산업이 차지하는 비중은 2024년 6.4%에서 2040년 15%로 높이기로 했다. 김성환 기후부 장관은 “이번 수정 계획은 기후위",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-16",
+    "link": "https://www.donga.com/news/Society/article/all/20261215/135207432/2",
+    "original_title": "",
+    "lang": "ko"
   },
   "https://www.semiconductor-digest.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era": {
     "title": "램리서치, AI 시대를 위한 미래 반도체 엔지니어 양성 위해 애리조나 주립대학교와 협력",
@@ -259,6 +340,15 @@
     "link": "https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers",
     "original_title": "Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers",
     "lang": "en"
+  },
+  "https://www.donga.com/news/Politics/article/all/20261216/135208109/1": {
+    "title": "李, G20 계기 믹타 정상들과 회동…“다자주의 강화, AI 격차 해소”",
+    "summary": "이재명 대통령은 15일(현지 시간) 미국 플로리다주 마이애미에서 열린 주요 20개국(G20) 정상회의를 계기로 믹타(MIKTA·멕시코 인도네시아 한국 터키 호주의 협의체) 소속 정상들과 회동했다. 정상들은 다자주의 강화를 위해 회원국 간 공조를 더 긴밀히 하기로 뜻을 모으고 국제사회 주요 과제에 대한 협력 의지를 담은 정상선언문을 채택했다.청와대 성기홍 대통령홍보소통수석비서관은 이날 브리핑에서 이같이 밝혔다. 이날 회동은 올해 2월부터 내년 2월까지 믹타 의장국을 맡은 호주의 앤서니 앨버니지 총리가 주재했으며 클라우디아 셰인바움 멕시코 대통령과 프라보워 수비안토 인도네시아 대통령이 참석했다. 믹타 정상들이 G20 정상회의를 계기로 모인 것은 2022년 이후 5년 연속이다.정상들은 국제사회의 복합 위기에 대응하기 위해 회원국들이 지닌 다양한 관점을 바탕으로 국가 간 입장 차를 좁히는 데 기여하는 범지역 협력체로서 믹타의 역할을 재확인했다.정상선언문에는 지속가능발전목표(SDGs)",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-16",
+    "link": "https://www.donga.com/news/Politics/article/all/20261216/135208109/1",
+    "original_title": "",
+    "lang": "ko"
   },
   "https://www.edie.net/a-limited-waste-act-green-groups-say-eu-circular-economy-act-starts-too-late/": {
     "title": "'폐기물 제한법': 녹색 단체들은 EU 순환 경제법이 너무 늦게 시작된다고 말합니다.",
@@ -298,16 +388,52 @@
   },
   "https://airqualitynews.com/local-government/cornwall-council-challenged-over-air-quality-impact-of-docks-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=cornwall-council-challenged-over-air-quality-impact-of-docks-expansion": {
     "title": "콘월 의회는 부두 확장이 대기 질에 미치는 영향에 대해 이의를 제기했습니다.",
-    "summary": "콘월 의회(Cornwall Council)는 선박 배출 증가와 보호된 해양 서식지 손상에 대한 우려 속에서 1억 5천만 파운드의 Falmouth Docks 재개발을 승인하기로 한 결정에 대해 법적 문제에 직면해 있습니다. 환경 단체인 Opportunity Green은 계획 결정에 대한 사법적 검토를 위한 첫 번째 공식 단계인 사전 조치 프로토콜 서신을 의회에 보냈습니다. […]",
+    "summary": "콘월 의회(Cornwall Council)는 선박 배출 증가와 보호된 해양 서식지 손상에 대한 우려 속에서 1억 5천만 파운드의 Falmouth Docks 재개발을 승인하기로 한 결정에 대해 법적 문제에 직면해 있습니다. 환경 단체인 Opportunity Green은 계획 결정에 대한 사법적 검토를 위한 첫 번째 공식 단계인 사전 조치 프로토콜 서한을 의회에 보냈습니다. […]",
     "source": "Air Quality News",
     "date": "2026-12-15",
     "link": "https://airqualitynews.com/local-government/cornwall-council-challenged-over-air-quality-impact-of-docks-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=cornwall-council-challenged-over-air-quality-impact-of-docks-expansion",
     "original_title": "Cornwall Council challenged over air quality impact of docks expansion",
     "lang": "en"
   },
+  "https://www.etnews.com/20261215000445": {
+    "title": "호남 반도체 국가산단 438만평으로 확대…예타 면제 추진",
+    "summary": "정부가 호남권 반도체 첨단 국가산업단지 조성 규모를 당초 250만평에서 438만평으로 확대한다. 공공기관 예비타당성조사 면제와 인허가 패스트트랙을 추진해 기업 투자 일정에 맞춰 산업단지 조성에 속도를 낼 방침이다. 국토교통부는 15일 제53회 국무회의에서 '호남권 반도체 첨단 국가산업단지 조성안'이 심의·의결됐다고 밝혔다. 호남권 반도체 국가산단은 지난 6월 말 기업의 투자계획 발표를 계기로 조성 절차에 들어섰다. 7월 국가산단 후보지와 예비사",
+    "source": "전자신문 IT",
+    "date": "2026-12-15",
+    "link": "https://www.etnews.com/20261215000445",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261215000414": {
+    "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
+    "summary": "LG이노텍이 인공지능(AI) 시대를 맞아 급증하는 고성능 반도체 기판 수요에 선제 대응하기 위해 총 3조원 규모 대규모 투자를 단행한다. LG이노텍 플립칩-볼그리드어레이(FC-BGA) 신공장 구축 및 기존 설비 고도화에 약 3조원을 투입한다고 15일 밝혔다. 구체적으로 오는 2029년까지 FC-BGA 기판 신규 생산 인프라 확보에 약 2조3000억원을 집행한다. 이 중 국내 신공장 구축에 약 1조1000억원, 베트남 생산법인 생산 설비 및 인프",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-15",
+    "link": "https://www.etnews.com/20261215000414",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261215000373": {
+    "title": "KB금융, 국내 금융그룹 최초 MSCI ESG 평가 6회 연속 'AAA' 획득",
+    "summary": "KB금융그룹이 글로벌 환경·사회·지배구조(ESG) 평가기관 모건스탠리캐피털인터내셔널(MSCI)이 실시한 ESG 평가에서 국내 금융회사 최초로 6회 연속 최고등급인 'AAA'를 획득했다. KB금융은 환경 부문에서 금융활동에 수반되는 환경 리스크 관리체계와 기후변화 대응 노력을 인정받아 만점을 기록했다. 사회 부문에서는 금융소외계층 맞춤형 상품·서비스 제공, 금융교육 지원 등 금융 사각지대 해소와 임직원 역량 개발 항목에서 높은 점수를 받았다. 지",
+    "source": "전자신문 IT",
+    "date": "2026-12-15",
+    "link": "https://www.etnews.com/20261215000373",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261215000275": {
+    "title": "삼성전자, 내년 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+    "summary": "삼성전자가 이르면 내년 첫 슬라이더블 스마트폰을 선보인다. 기기 내부에 말려 있는 디스플레이를 밀어내 화면 크기를 늘리는 방식이다. 세계최초 슬라이더블폰 츨시로 글로벌 스마트폰 폼팩터 혁신을 주도하려는 전략이다. 15일 업계에 따르면 삼성전자는 최근 국내외에 'Z 플렉스(Z Flex)' 상표를 출원했다. 삼성전자는 지난 9일 국내에 상표를 출원한 데 이어 10일 유럽연합(EU)과 영국, 호주에서도 동일한 상표를 출원했다. 삼성전자는 기존 갤럭시",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-15",
+    "link": "https://www.etnews.com/20261215000275",
+    "original_title": "",
+    "lang": "ko"
+  },
   "https://www.edie.net/mars-danones-2-8m-regen-ag-programme-and-byds-ultra-rapid-ev-chargers-uk-rollout-the-sustainability-success-stories-of-the-week/": {
     "title": "Mars-Danone의 280만 달러 재생 프로그램 및 BYD의 초고속 EV 충전기 영국 출시: 금주의 지속 가능성 성공 사례",
-    "summary": "Mission Possible 캠페인의 일환으로 edie는 이번 주 최고의 지속 가능한 비즈니스 성공 사례 5개를 회원 전용으로 매주 모아서 제공합니다. 이번 주 버전에서는 Mars-Danone의 280만 달러 재생 농업 프로그램 등을 소개합니다.",
+    "summary": "Mission Possible 캠페인의 일환으로 edie는 이번 주 최고의 지속 가능한 비즈니스 성공 사례 5개를 회원에게만 제공하는 주간 요약을 제공합니다. 이번 주 버전에서는 Mars-Danone의 280만 달러 재생 농업 프로그램 등을 소개합니다.",
     "source": "edie (환경 비즈니스)",
     "date": "2026-12-15",
     "link": "https://www.edie.net/mars-danones-2-8m-regen-ag-programme-and-byds-ultra-rapid-ev-chargers-uk-rollout-the-sustainability-success-stories-of-the-week/",
@@ -321,51 +447,6 @@
     "date": "2026-12-15",
     "link": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
     "original_title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
-    "lang": "en"
-  },
-  "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria": {
-    "title": "나이지리아의 미니그리드 붐을 스케치한 한 페이지의 개념 계획",
-    "summary": "2009년 출범 이후 IEEE 스마트 빌리지(ISV)는 전 세계적으로 안정적인 전기를 공급하고 기업가 정신을 육성하는 190개 이상의 프로젝트를 지원해 왔습니다. 이 프로그램은 여러 IEEE 협회와 IEEE 재단에서 지원됩니다. ISV는 소외된 지역 사회의 스타트업을 위한 시드 펀드 및 인큐베이터 역할을 하여 비즈니스 모델의 실행 가능성을 입증하고 추가 투자자에게 더욱 매력적인 곳이 되도록 합니다. ISV 접근 방식의 힘을 보여주는 나이지리아 기업 두 곳은 GVE(Green Village Electricity)와 Darway Coast입니다. 그들은 조직의 시드 펀딩을 받은 것에서 시작해 수백만 달러 규모의 글로벌 투자를 유치하는 것으로 성장했습니다. GVE는 IEEE 회원인 Ifeanyi Orajaka, Chuka Eze 및 Ikechukwu Onyekwelu가 공동 창립하여 나이지리아의 농촌 독립형 커뮤니티를 위한 미니그리드를 개발하고 구축했습니다. 주거용, 상업용, 산업용 고객을 위한 태양 에너지 솔루션과 스마트 유틸리티 관리 솔루션을 포함하도록 확장되었습니다. 다웨이 주식회사",
-    "source": "IEEE Spectrum · Energy",
-    "date": "2026-12-12",
-    "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-    "original_title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-    "lang": "en"
-  },
-  "https://airqualitynews.com/headlines/air-pollution-from-data-centers-can-be-detected-from-space/?utm_source=rss&utm_medium=rss&utm_campaign=air-pollution-from-data-centers-can-be-detected-from-space": {
-    "title": "데이터센터의 대기오염은 우주에서도 감지 가능",
-    "summary": "위성 기술을 통해 미국 최대 규모의 인공 지능 데이터 센터 중 하나와 관련된 대기 오염이 크게 증가한 것으로 나타났습니다. MIT(매사추세츠 공과대학) 연구원들은 테네시 주 멤피스에 있는 주요 AI 데이터 센터에서 방출되는 방출이 우주에서도 감지될 수 있다는 사실을 발견했습니다. 이 연구는 […]",
-    "source": "Air Quality News",
-    "date": "2026-12-11",
-    "link": "https://airqualitynews.com/headlines/air-pollution-from-data-centers-can-be-detected-from-space/?utm_source=rss&utm_medium=rss&utm_campaign=air-pollution-from-data-centers-can-be-detected-from-space",
-    "original_title": "Air pollution from data centres can be detected from space",
-    "lang": "en"
-  },
-  "https://www.semiconductor-digest.com/lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development": {
-    "title": "Lam Research와 UC Berkeley, 반도체 연구 및 인력 개발 분야에서 파트너십 확대",
-    "summary": "5년간의 새로운 협력은 현재까지 이 대학의 단일 회사 참여로는 최대 규모입니다. Lam Research와 UC Berkeley의 반도체 연구 및 인력 개발 파트너십 확장에 관한 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
-    "source": "Semiconductor Digest",
-    "date": "2026-12-11",
-    "link": "https://www.semiconductor-digest.com/lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development",
-    "original_title": "Lam Research and UC Berkeley Expand Partnership in Semiconductor Research and Workforce Development",
-    "lang": "en"
-  },
-  "https://www.semiconductor-digest.com/synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development/?utm_source=rss&utm_medium=rss&utm_campaign=synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development": {
-    "title": "Synopsys, 반도체 공정 개발을 위한 Sentaurus II TCAD 플랫폼 출시",
-    "summary": "Synopsys, Inc.는 오늘 장치에서 패키지까지 통합된 고충실도 시뮬레이션을 가능하게 하는 새로운 다중물리 분석 및 에이전트 기능을 포함하는 회사의 차세대 기술 컴퓨터 지원 설계(TCAD) 플랫폼인 Sentaurus II를 발표했습니다. Synopsys가 반도체 공정 개발을 위한 Sentaurus II TCAD 플랫폼을 소개한 게시물이 Semiconductor Digest에 처음 게재되었습니다.",
-    "source": "Semiconductor Digest",
-    "date": "2026-12-11",
-    "link": "https://www.semiconductor-digest.com/synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development/?utm_source=rss&utm_medium=rss&utm_campaign=synopsys-introduces-sentaurus-ii-tcad-platform-for-semiconductor-process-development",
-    "original_title": "Synopsys Introduces Sentaurus II TCAD Platform for Semiconductor Process Development",
-    "lang": "en"
-  },
-  "https://airqualitynews.com/health/combinations-of-air-pollutants-linked-to-worse-lung-function-in-the-middle-aged/?utm_source=rss&utm_medium=rss&utm_campaign=combinations-of-air-pollutants-linked-to-worse-lung-function-in-the-middle-aged": {
-    "title": "중년의 폐 기능 악화와 관련된 대기 오염 물질의 조합",
-    "summary": "대기 오염 물질에 대한 노출은 중년 및 노년층의 폐 기능 저하와 관련이 있으며 남성이 여성보다 잠재적으로 더 취약하다는 새로운 연구 결과가 나왔습니다. 캐나다 뉴펀들랜드 메모리얼 대학교 연구진이 주도한 연구에서는 오존, 이산화질소, 미세먼지 혼합물에 장기간 노출되면 […]",
-    "source": "Air Quality News",
-    "date": "2026-12-10",
-    "link": "https://airqualitynews.com/health/combinations-of-air-pollutants-linked-to-worse-lung-function-in-the-middle-aged/?utm_source=rss&utm_medium=rss&utm_campaign=combinations-of-air-pollutants-linked-to-worse-lung-function-in-the-middle-aged",
-    "original_title": "Combinations of air pollutants linked to worse lung function in the middle-aged",
     "lang": "en"
   }
 }
