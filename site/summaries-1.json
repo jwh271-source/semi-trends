@@ -1,7 +1,151 @@
 {
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=285379&type=HTML&mobileYn=&efYd=20261208": {
+    "title": "[법령] 산업안전보건법",
+    "summary": "타법개정 | 공포 2026-04-07 | 시행 2026-12-08 | 소관: 고용노동부 | 개정 이유: [제정] ◇ 제정이유 근로감독관의 명칭을 노동감독관으로 변경하고, 노동감독관의 직무ㆍ권한ㆍ의무ㆍ업무 절차 등을 규정하는 등 노동 감독 행정의 법적 근거를 마련함으로써 노동감독관의 노동 관계 법령에 대한 집행력을 제고하고, 법치행정의 확립을 통한 예측가능한 노동 행정을 도모하려는 것임. ◇ 주요내용 가. 고용노동부 소속 ‘중앙노동감독관’과 시ㆍ도 소속 ‘지방노동감독관’을 구분하여 정의하고, 노동 감독을 위한 국가의 책무와 지방자치단체의 책무를 규정함(제2조부터 제4조까지). 나. 중앙노동감독관의 직무와 권한 등에 관한 법적 근거를 마…",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2026-04-07",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=285379&type=HTML&mobileYn=&efYd=20261208",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=228817&type=HTML&mobileYn=&efYd=20220127": {
+    "title": "[법령] 중대재해 처벌 등에 관한 법률",
+    "summary": "제정 | 공포 2021-01-26 | 시행 2022-01-27 | 소관: 고용노동부,공정거래위원회,국토교통부,기후에너지환경부,법무부,산업통상부,중소벤처기업부 | 개정 이유: [제정] ◇ 제정이유 현대중공업 아르곤 가스 질식 사망사고, 태안화력발전소 압사사고, 물류창고 건설현장 화재사고와 같은 산업재해로 인한 사망사고와 함께 가습기 살균제 사건 및 4ㆍ16 세월호 사건과 같은 시민재해로 인한 사망사고 발생 등이 사회적 문제로 지적되어 왔음. 이에 사업주, 법인 또는 기관 등이 운영하는 사업장 등에서 발생한 중대산업재해와 공중이용시설 또는 공중교통수단을 운영하거나 위험한 원료 및 제조물을 취급하면서 안전ㆍ보건 조치의무를 위반하여 인명사고가 발생한 중대시민재해의 경우, 사업주와 경영책임자 및 법인 등을 처벌…",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2021-01-26",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=228817&type=HTML&mobileYn=&efYd=20220127",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=259933&type=HTML&mobileYn=&efYd=20250807": {
+    "title": "[법령] 위험물안전관리법",
+    "summary": "타법개정 | 공포 2024-02-06 | 시행 2025-08-07 | 소관: 소방청 | 개정 이유: [일부개정] ◇ 개정이유 및 주요내용 종전 유독물질의 범주를 인체급성유해성물질, 인체만성유해성물질, 생태유해성물질로 차등화하고, 유해화학물질을 인체급성유해성물질, 인체만성유해성물질, 생태유해성물질 및 사고대비물질로 정비하며, 이 법의 적용범위에서 「폐기물관리법」에 따른 지정 폐기물을 제외하고, 소비자가 유해화학물질을 일상생활에서 사용하는 경우에 대해서는 유해화학물질의 일반적인 취급ㆍ관리 의무에서 제외할 수 있도록 특례를 신설하며, 금지ㆍ제한ㆍ허가물질을 국내에 유통하지 아니하고 국외로 전량 수출하기 위하여 제조ㆍ수입하거나 시험용ㆍ연구…",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2024-02-06",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=259933&type=HTML&mobileYn=&efYd=20250807",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=285367&type=HTML&mobileYn=&efYd=20261008": {
+    "title": "[법령] 화학물질관리법",
+    "summary": "일부개정 | 공포 2026-04-07 | 시행 2026-10-08 | 소관: 기후에너지환경부 | 개정 이유: [일부개정] ◇ 개정이유 및 주요내용 현행법은 환각물질 관련 정보에 관한 표시ㆍ광고나 온라인 게시물에 대한 규제 조항이 없어 환각물질 오남용 방지를 위한 단속 및 후속 조치가 어려운바, 환각물질 또는 환각물질이 포함된 제품의 사용방법이나 내용에 관한 표시ㆍ광고 또는 정보통신망에의 게시를 금지하고, 기후에너지환경부장관은 이를 모니터링하고 필요 시 폐기ㆍ철거 등의 조치를 하게 할 수 있도록 그 근거를 마련하는 한편, 환각물질 또는 환각물질이 포함된 제품을 흥분ㆍ환각 또는 마취의 작용을 일으킬 목적으로 사용할 수 있다는 내용 혹은 방법에…",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2026-04-07",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=285367&type=HTML&mobileYn=&efYd=20261008",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=279805&type=HTML&mobileYn=&efYd=20260512": {
+    "title": "[법령] 화학물질의 등록 및 평가 등에 관한 법률",
+    "summary": "일부개정 | 공포 2025-11-11 | 시행 2026-05-12 | 소관: 기후에너지환경부 | 개정 이유: [일부개정] ◇ 개정이유 현행법은 연간 1톤 이상 기존화학물질을 제조ㆍ수입하려는 자에게 공동등록을 의무화하고 있으나 비용 산정이 자율에 맡겨져 있어 과도한 청구나 근거 미공개 등 문제가 발생하고 있는바, 비용 산정 원칙을 법률로 명확히 하고, 분쟁 해결을 위한 조정제도를 강화하며, 국외 제조ㆍ생산자가 선임한 대리인의 변경 시 업무 효력 승계에 관한 근거를 마련하는 한편, 유해성이 입증되지 아니한 ‘유해성미확인물질’을 그 안전성이 입증될 때까지 관리하도록 하는 개정 법률이 2025년 8월 7일부터 시행 중이나 유해성미확인물질 관련 규…",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2025-11-11",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=279805&type=HTML&mobileYn=&efYd=20260512",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=286741&type=HTML&mobileYn=&efYd=20261210": {
+    "title": "[법령] 대기환경보전법",
+    "summary": "일부개정 | 공포 2026-06-09 | 시행 2026-12-10 | 소관: 기후에너지환경부 | 개정 이유: [일부개정] ◇ 개정이유 전기자동차 사용후 배터리에 대한 성능평가 체계를 명확히 하고, 배출가스저감장치 부착 자동차에 대한 검사기준 및 사후관리를 강화하며, 위반 시 제재를 보완함으로써 배터리 재활용 활성화와 대기질 개선 효과를 제고하려는 것임. ◇ 주요내용 가. 저공해엔진으로 개조 또는 교체된 자동차와 건설기계의 등록 말소 시 반납해야 하는 저공해엔진을 기후에너지환경부령으로 정하도록 함(제58조제5항제2호). 나. 성능유지 확인을 받지 아니한 자동차의 소유자에게 성능유지 확인을 받게 명할 수 있도록 하고, 이를 이행하지 아니한 경…",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2026-06-09",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=286741&type=HTML&mobileYn=&efYd=20261210",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=283441&type=HTML&mobileYn=&efYd=20260219": {
+    "title": "[법령] 물환경보전법",
+    "summary": "일부개정 | 공포 2026-02-19 | 시행 2026-02-19 | 소관: 기후에너지환경부 | 개정 조항: 20260219:제40조 | 개정 이유: [일부개정] ◇ 개정이유 및 주요내용 기후에너지환경부장관은 수질과 수생태계에 영향을 미칠 우려가 있는 새로운 물질을 관찰물질로 지정ㆍ고시하도록 하고, 방사성물질 및 방사성폐기물의 하천ㆍ호소 유입 여부를 매년 조사하여 그 결과를 누적 관리 및 공개하도록 하며, 낚시금지ㆍ제한구역에 대한 변경 및 해제의 근거를 마련하고, 정기적으로 지정 유지 여부를 재검토하도록 하며, 배출허용기준을 초과하여 개선명령을 받고도 이행하지 아니한 경우 등에 대한 조업정지 처분의 상한을 6개월로 설정하려는 것임.",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2026-02-19",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=283441&type=HTML&mobileYn=&efYd=20260219",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=276833&type=HTML&mobileYn=&efYd=20251023": {
+    "title": "[법령] 환경영향평가법",
+    "summary": "타법개정 | 공포 2025-10-01 | 시행 2025-10-23 | 소관: 기후에너지환경부 | 개정 조항: 20251023:제52조의2,제52조의3 | 개정 이유: [일부개정] ◇ 개정이유 특정 부처에 집중된 기능과 권한을 분산ㆍ재배치하여 권한 집중에 관한 우려를 해소하고 업무 고유의 전문성을 강화하며, 기후위기 및 인공지능 대전환 등 행정환경의 변화에 능동적으로 대응할 수 있도록 정부 조직 체계를 재설계하고, 과학기술ㆍ인공지능 분야와 국가 데이터 및 지식재산 행정의 역량을 강화하기 위하여 부총리제 및 국무총리 소속 부처 체계를 재조정하며, 성평등 정책 및 산업안전보건 정책을 적극적으로 추진할 수 있도록 정부 기능을 강화하려는 것임. ◇ 주요내용 가. 방송통신위원회를 폐지하고, 방송미디어통신위…",
+    "source": "법제처 (공공데이터포털 API)",
+    "date": "2025-10-01",
+    "link": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=276833&type=HTML&mobileYn=&efYd=20251023",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production/": {
+    "title": "SK하이닉스, 32GB HBM4E 생산량 확대",
+    "summary": "SK하이닉스가 AI 가속기 및 데이터센터 GPU용 32GB·8하이트 HBM4E 스택 조기 양산을 시작했다. SK 하이닉스가 32GB HBM4E 생산량을 늘리는 포스트가 EDN에 처음 등장했습니다.",
+    "source": "EDN",
+    "date": "2026-12-31",
+    "link": "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production/",
+    "original_title": "SK hynix ramps up 32-GB HBM4E production",
+    "lang": "en"
+  },
+  "https://www.edn.com/memory-module-makes-lpddr-ram-pluggable/": {
+    "title": "메모리 모듈은 LPDDR RAM을 플러그 가능하게 만듭니다.",
+    "summary": "Longsys의 LPDIMM은 노트북, 미니 PC 및 에지 AI 추론 장치를 위한 SODIMM과 유사한 폼 팩터의 플러그형 LPDDR5/5X 메모리 모듈입니다. 포스트 메모리 모듈은 LPDDR RAM을 플러그 가능하게 만드는 것으로 EDN에 처음 등장했습니다.",
+    "source": "EDN",
+    "date": "2026-12-31",
+    "link": "https://www.edn.com/memory-module-makes-lpddr-ram-pluggable/",
+    "original_title": "Memory module makes LPDDR RAM pluggable",
+    "lang": "en"
+  },
+  "https://www.etnews.com/20261230000444": {
+    "title": "올해 인공지능(AI)과 반도체 호황에 대한 낙관론을 고수했던 신영증권이 연말을 맞아 자신들의 시장 전망과 투자 판단을 되돌아보는 반성문을 내놨다",
+    "summary": "올해 인공지능(AI)과 반도체 호황에 대한 낙관론을 고수했던 신영증권이 연말을 맞아 자신들의 시장 전망과 투자 판단을 되돌아보는 반성문을 내놨다. 반도체 업황의 폭발적인 성장에 가려 금리와 시장 과열 등 위험 요인을 제대로 살피지 못했다는 자성의 목소리다. 30일 연합뉴스에 따르면 신영증권은 증시 폐장일인 이날 '2026년 나의 실수'라는 제목의 결산 보고서를 발간했다. 증권사가 자신들의 시장 전망을 반성문 형식으로 정리하는 것은 이례적이다.",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-30",
+    "link": "https://www.etnews.com/20261230000444",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261230000441": {
+    "title": "SK하이닉스가 인공지능(AI) 확산에 따른 중장기 메모리 반도체 수요에 대응하기 위해 9조원대 규모의 노광장비 확보에 나선다",
+    "summary": "SK하이닉스가 인공지능(AI) 확산에 따른 중장기 메모리 반도체 수요에 대응하기 위해 9조원대 규모의 노광장비 확보에 나선다. 올해 3월 극자외선(EUV) 장비 계약에 이어 심자외선(DUV) 장비까지 대규모 장기 공급 계약을 체결하면서, 올 한 해 ASML 노광장비 투자 결정액만 21조원을 넘어섰다. SK하이닉스는 네덜란드 반도체 장비업체 ASML(네덜란드 법인)로부터 DUV 노광장비(스캐너)를 취득하기로 결정했다고 30일 공시했다. 계약 금액",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-30",
+    "link": "https://www.etnews.com/20261230000441",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261230000416": {
+    "title": "원림, 첫 지속가능경영보고서 발간…ESG 경영체계 강화",
+    "summary": "산업용 포장재 제조기업 원림이 첫 지속가능경영보고서를 발간하고 환경·사회·지배구조(ESG) 경영체계 강화에 나섰다. 친환경 포장재 개발과 에너지 효율 개선 등 기존 사업과 연계한 ESG 활동을 확대하고 관련 성과를 이해관계자에게 공개한다. 원림은 2025년 ESG 활동과 성과, 최근 3개년 정량 지표 및 향후 추진 과제를 담은 '원림 지속가능경영보고서 2026'을 발간했다고 30일 밝혔다. 이번 보고서는 고객사와 임직원, 협력사, 주주 및 투자",
+    "source": "전자신문 IT",
+    "date": "2026-12-30",
+    "link": "https://www.etnews.com/20261230000416",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261230000283": {
+    "title": "[네이버·두나무 결합 무산] 공정위에 발 묶인 1년…글로벌 거래소는 종합금융 플랫폼으로",
+    "summary": "네이버와 두나무의 기업결합 심사가 진행된 1년 동안 글로벌 디지털자산거래소는 국내 주식시장까지 파고들었다. 국내에서 간편결제와 디지털자산거래소 간 결합이 무산된 사이 해외에서는 주식과 디지털자산을 한곳에서 사고파는 종합금융 플랫폼 경쟁이 본격화했다. 30일 탈중앙화 파생상품거래소 하이퍼리퀴드에서는 이날 오전 9시 49분 기준 삼성전자와 SK하이닉스 주가에 연동한 무기한 선물의 직전 24시간 거래대금은 각각 5347만달러(한화 약 711억원),",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-30",
+    "link": "https://www.etnews.com/20261230000283",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261230000275": {
+    "title": "[네이버·두나무 결합 무산]조건부 승인안 뒤집은 공정위…이종 산업 M&A 문턱 높였다",
+    "summary": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 끝내 불허했다. 양사가 경쟁제한 우려를 해소하기 위한 시정방안을 제출했지만 결합을 허용한 뒤 개별 행위를 규제하는 것보다 독과점 가능성을 원천적으로 차단하는 편이 낫다고 판단했다. 수직·혼합결합의 경쟁제한성을 이유로 기업결합을 금지한 국내 첫 사례라는 점에서 산업 간 융합에 미칠 파장이 적지 않을 전망이다. 30일 공정위에 따르면 이번 심의에서 중점적으로 검토한 것은 플랫폼 기업의 '네트워크",
+    "source": "전자신문 IT",
+    "date": "2026-12-30",
+    "link": "https://www.etnews.com/20261230000275",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261230000054": {
+    "title": "현대차·기아, 美 50개 주와 엔진 화재 분쟁 8000만달러 합의",
+    "summary": "현대자동차와 기아가 엔진 결함·화재 위험을 둘러싼 미국 주 정부 차원의 조사를 종결하기 위해 8000만달러(약 1065억원) 규모의 합의에 도달했다. 29일(현지시간) CBS 뉴스 등 외신과 미국 각 주 검찰총장실에 따르면 양 사는 미국 50개 주 및 워싱턴 D.C. 등 총 51개 관할권 검찰총장단과 이 같은 합의안을 체결했다. 합의에 따라 현대차·기아는 50개 주와 워싱턴 D.C.에 총 8000만달러를 지급한다. 캘리포니아 약 500만달러,",
+    "source": "전자신문 산업/신사업",
+    "date": "2026-12-30",
+    "link": "https://www.etnews.com/20261230000054",
+    "original_title": "",
+    "lang": "ko"
+  },
   "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations": {
-    "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
-    "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed. A typical case, followed throughout this article, is an edge-related failure pattern that appears across several wafers. The engineer must establish whether a process step, a tool, a recipe, or something else is responsible. Two factors govern RCA efficiency: the data and the people involved. Fab data have grown in volume, velocity, and variety to the point where the industry now plans its analytics roadmap in big-data terms [1]. RCA has long been bounded by the availability of experienced engineers who can interpret cross-domain data, and that base is thinning even as the analytical workload grows.",
+    "title": "AI는 Fab 조사 속도를 높이지만 엔지니어는 여전히 근본 원인을 파악합니다.",
+    "summary": "이 기사는 Spotfire에서 제공합니다. 수율 변동의 근본 원인 분석(RCA) 비용은 조사 기간이 길어질수록 더 높아집니다. Fab는 일반적으로 이상 현상을 신속하게 감지하고 의심스러운 로트나 도구를 포함하지만 격리가 진단은 아닙니다. 원인은 아직 확인되지 않았지만 격리 범위는 광범위하고 더 많은 웨이퍼가 위험에 처해 있으며 의심스러운 장비는 유휴 상태로 유지되고 복구가 지연됩니다. 이 기사 전반에 걸쳐 이어지는 일반적인 사례는 여러 웨이퍼에 걸쳐 나타나는 가장자리 관련 오류 패턴입니다. 엔지니어는 프로세스 단계, 도구, 레시피 또는 기타 사항이 책임이 있는지 여부를 확인해야 합니다. RCA 효율성을 좌우하는 두 가지 요소는 데이터와 관련 인력입니다. Fab 데이터는 이제 업계가 빅데이터 측면에서 분석 로드맵을 계획할 정도로 볼륨, 속도, 다양성 면에서 성장했습니다[1]. RCA는 오랫동안 도메인 간 데이터를 해석할 수 있는 숙련된 엔지니어의 가용성에 제약을 받아 왔으며, 분석 작업량이 증가함에도 불구하고 그 기반은 얇아지고 있습니다.",
     "source": "IEEE Spectrum · Semiconductors",
     "date": "2026-12-30",
     "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
@@ -9,17 +153,89 @@
     "lang": "en"
   },
   "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee/": {
-    "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
-    "summary": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness. If you’re an engineer (hardware, systems, power electronics, reliability, telecom, industrial design etc.), here’s why this [&#8230;] The post Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee appeared first on EE Times .",
+    "title": "과도 현상 관리: ESD 및 서지 손상으로부터 고전력 USB-C 설계를 보호하는 방법",
+    "summary": "지금 주문형으로 이용 가능 이 주문형 웨비나는 설계가 이상적인 실험실 조건뿐만 아니라 실제 과도 조건을 어떻게 견뎌야 하는지에 대해 논의합니다. 환경 요인, 시스템 레이아웃, 스위칭 속도, 전력 수준, 기생 및 예측할 수 없는 서지 소스 모두가 보호 효율성에 영향을 미칩니다. 귀하가 엔지니어(하드웨어, 시스템, 전력 전자 장치, 신뢰성, 통신, 산업 디자인 등)인 경우 […] 과도 현상 길들이기: ESD 및 서지 손상으로부터 고전력 USB-C 설계를 보호하는 방법 게시물이 EE Times에 처음 등장한 이유는 다음과 같습니다.",
     "source": "EE Times",
     "date": "2026-12-30",
     "link": "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee/",
     "original_title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
     "lang": "en"
   },
+  "https://www.donga.com/news/Society/article/all/20261229/135286530/2": {
+    "title": "황병우 회장, iM금융지주 3년 더 이끈다",
+    "summary": "황병우 iM금융지주 회장(59·사진)이 연임하게 된다. iM금융 회장후보추천위원회(회추위)는 28일 황 현 회장을 차기 회장 후보로 추천했다. 황 후보자는 내년 3월 중 개최 예정인 주주총회에서 차기 회장으로 선임될 예정이다. 회추위는 황 후보자가 그룹의 경영 현안과 성장 전략을 깊이 파악하고 있다고 평가했다. iM뱅크의 시중은행 전환 등 중장기 성장 기반을 구축한 점도 높이 샀다. iM뱅크는 2024년 5월 지방은행 가운데 처음으로 시중은행 전환 인가를 받았다. 회추위는 황 후보자를 지속가능한 성장과 시중금융그룹 안착을 이끌 적임자로 판단했다. 조강래 회추위원장은 “황 후보자는 우수한 경영관리 능력으로 그룹에 대한 이해도가 높고, 뛰어난 통찰력을 바탕으로 실현 가능한 비전과 전략을 제시했다”며 “충분한 검증 기간과 다각적인 평가를 거쳐 면밀히 평가했다”고 말했다. 승계 절차 개시부터 후보 추천까지는 약 3개월이 걸렸다. 회추위는 9월 28일 승계 절차를 시작해 11월 27일",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-30",
+    "link": "https://www.donga.com/news/Society/article/all/20261229/135286530/2",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261228000383": {
+    "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
+    "summary": "2026년 국내 산업계에서 가장 주목받은 건 반도체 초호황이었다. 글로벌 인공지능(AI) 인프라 투자 경쟁으로 메모리 시장이 전례 없던 슈퍼사이클에 진입했다. 고대역폭메모리(HBM)에 이어 범용 D램과 낸드플래시 가격까지 치솟았다. 옴디아는 올해 세계 메모리 시장 규모가 전년보다 330% 늘어날 것으로 전망했다. 메모리 제조 양대 산맥인 삼성전자와 SK하이닉스 실적은 이 흐름을 그대로 반영했다. 삼성전자는 3분기 글로벌 기술기업 중 처음으로 분",
+    "source": "전자신문 산업/신사업",
+    "date": "2026-12-29",
+    "link": "https://www.etnews.com/20261228000383",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261229000298": {
+    "title": "삼성전자, CES서 북미 상업용 HVAC 정조준…“AI로 냉방 전력 최대 25% 절감”",
+    "summary": "삼성전자가 CES 2027에서 인공지능(AI)으로 전력 사용을 줄이는 냉난방공조(HVAC) 솔루션을 대거 선보인다. 북미용 상업 시스템부터 가정용 히트펌프, 건물 관리 솔루션까지 한자리에 모아 기업간거래(B2B) 공조 시장을 공략한다. 삼성전자는 CES 개막 하루 전인 다음 달 5일(현지시간)부터 7일까지 미국 라스베이거스 윈 호텔에서 여는 '더 퍼스트룩' 전시 B2B존에 주거·상업용 공조 솔루션을 전시한다. 상업용 주력 제품은 시스템에어컨 '",
+    "source": "전자신문 IT",
+    "date": "2026-12-29",
+    "link": "https://www.etnews.com/20261229000298",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261228000387": {
+    "title": "[딥테크 스케일업, KST가 뛴다] 케미폴리오, 버려진 캐슈넛 껍데기의 재발견…글로벌 재생연료 시장 공략",
+    "summary": "캐슈넛 가공 과정에서 버려지던 껍데기가 화석연료를 대체할 새로운 에너지원으로 주목받고 있다. 국내 스타트업이 껍데기에서 추출한 오일(CNSL)을 활용한 재생연료 생산 기술을 독자 개발하고 상업화를 앞두고 있다. 저부가가치 농업 부산물을 고부가가치 에너지·화학 소재로 전환해 글로벌 탄소중립 시장을 선점한다는 전략이다. 한국과학기술지주(KST) 출자기업 케미폴리오(대표 조민재)는 CNSL 기반 바이오 화학제품과 재생연료 생산 기술을 보유한 기업이다",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-29",
+    "link": "https://www.etnews.com/20261228000387",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261229000361": {
+    "title": "삼성전자 디바이스경험(DX)부문이 업무용 인공지능(AI) 에이전트를 도입했다",
+    "summary": "삼성전자 디바이스경험(DX)부문이 업무용 인공지능(AI) 에이전트를 도입했다. 임직원 반복 업무를 자동화해 생산성을 높이고 AI 전환(AX)을 가속화하기 위한 행보다. 삼성전자는 최근 DX부문 임직원을 대상으로 업무용 AI 에이전트 '스피카'를 배포했다. 기존 코딩 지원용 AI와 달리 일반 사무 업무를 수행하는 AI 에이전트를 도입한 건 이번이 처음이다. 스피카는 PC 내 파일 관련 업무를 처리하는 데스크톱 애플리케이션과 웹 기반 업무를 지원하",
+    "source": "전자신문 IT",
+    "date": "2026-12-29",
+    "link": "https://www.etnews.com/20261229000361",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261229000301": {
+    "title": "삼성화재 “사륜구동도 빙판길에선 위험”…전륜구동보다 미끄럼사고율 1.3배",
+    "summary": "사륜구동 차량 눈길·빙판길 미끄럼사고율이 전륜구동 차량보다 높은 것으로 나타났다. 사륜구동 차량 제동 성능에 대한 운전자 과신이 사고 위험을 높인다는 분석이다. 29일 삼성화재 교통안전문화연구소는 2021년 1월~올해 6월까지 자사 자동차보험 가입 승용차 사고 약 672만건을 대상으로 차량 구동방식별 겨울철 미끄럼사고 위험을 분석한 결과를 발표했다. 해당 기간 겨울철 눈길·빙판길 미끄럼사고는 총 5만3346건으로 하루 평균 105건이 발생했다.",
+    "source": "전자신문 IT",
+    "date": "2026-12-29",
+    "link": "https://www.etnews.com/20261229000301",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261229000233": {
+    "title": "김태형 위원장 “팹리스 성장 위해 1000억원 규모 실증펀드 필요”",
+    "summary": "경기도는 반도체를 비롯해 AI, 양자, 바이오, 자율주행 등 핵심 산업의 기반을 갖추고 있다. 앞으로 기업의 기술 실증과 투자, 판로 확보를 지원하는 데 집중해야 한다. 공공이 마중물 역할을 해 민간투자를 유도하고 대학·연구기관·기업 간 협력을 통해 산업 현장에 필요한 전문인력을 양성해야 한다. 재정난 속에서는 예산의 일률적인 축소보다 선택과 집중이 필요하다. 성장 가능성과 사업화 성과 등을 기준으로 우선순위를 정하고 국비·민간투자를 연계해야",
+    "source": "전자신문 IT",
+    "date": "2026-12-29",
+    "link": "https://www.etnews.com/20261229000233",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261229000129": {
+    "title": "수출 1조달러 넘었지만 '투자 주저할 수 있다'...최태원 “다음 세대 길 열어야 할 때”",
+    "summary": "최태원 대한상공회의소 회장이 수출 1조달러 달성 성과를 기술과 사람에 다시 투자하겠다는 뜻을 밝혔다. 정부와 국회에는 기업 규모가 커질수록 지원이 줄고 규제가 늘어나는 구조를 개선해 달라고 요청했다. 최 회장은 29일 신년사에서 “새해에는 성장세를 이어 가면서 성과가 우리 경제 전반에 고루 미치도록 해야 한다”고 말했다. 수출 증가가 협력사 일감과 지역 일자리, 가계 소득으로 이어져야 국민도 성장을 체감할 수 있다는 설명이다. 최 회장은 성과",
+    "source": "전자신문 IT",
+    "date": "2026-12-29",
+    "link": "https://www.etnews.com/20261229000129",
+    "original_title": "",
+    "lang": "ko"
+  },
   "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/": {
-    "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
-    "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacial evolution is still predominantly assessed qualitatively, precluding objective comparison across copper microstructures and process conditions.... &#187; read more The post Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research) appeared first on Semiconductor Engineering .",
+    "title": "이미지 기반 계측을 사용하여 하이브리드 결합을 위한 구리 입자 혼합 정량화(Lam Research)",
+    "summary": "Lam Research 연구원들은 \"하이브리드 결합 응용 분야를 위한 Cu-Cu 입자 상호 혼합 정량화\"라는 제목의 새로운 기술 논문을 발표했습니다. 개요: \"감소된 열 예산에서의 Cu-Cu 하이브리드 본딩은 본딩 인터페이스 전반에 걸쳐 신뢰할 수 있는 입자 상호 혼합에 결정적으로 달려 있습니다. 그러나 계면 진화는 여전히 주로 정성적으로 평가되므로 구리 미세 구조 및 공정 조건 전반에 걸친 객관적인 비교가 불가능합니다.... » 더 읽기 이미지 기반 계측을 사용하여 하이브리드 본딩을 위한 구리 입자 상호 혼합 정량화(Lam Research) 게시물이 Semiconductor Engineering에서 처음으로 게재되었습니다.",
     "source": "SemiEngineering",
     "date": "2026-12-29",
     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
@@ -27,8 +243,8 @@
     "lang": "en"
   },
   "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/": {
-    "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
-    "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a... &#187; read more The post Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta) appeared first on Semiconductor Engineering .",
+    "title": "효율적인 LLM 디코딩을 위한 컴퓨팅 및 메모리 요구 균형 조정(Duke, Meta)",
+    "summary": "Duke University와 Meta의 연구원들은 \"Duet: LLM 디코딩을 위한 컴퓨팅 및 메모리 요구 조화\"라는 제목의 새로운 기술 논문을 발표했습니다. 요약 발췌: \"자동 회귀 디코딩 단계는 대규모 언어 모델을 제공하는 비용을 지배하며 생산 시스템은 연속 일괄 처리 및 사전 채우기-디코딩 분할 하에서 이를 실행합니다. 이 설정에서 연산자는... » 자세히 보기 The post Balancing Compute And Memory Demands For Efficient LLM Decoding(Duke, Meta)은 Semiconductor Engineering에서 처음으로 등장했습니다.",
     "source": "SemiEngineering",
     "date": "2026-12-29",
     "link": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
@@ -36,84 +252,201 @@
     "lang": "en"
   },
   "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/": {
-    "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-    "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid... &#187; read more The post Variable-Granularity HBM For More Efficient LLM Decoding (SNU) appeared first on Semiconductor Engineering .",
+    "title": "보다 효율적인 LLM 디코딩을 위한 가변 세분성 HBM(SNU)",
+    "summary": "서울대학교 연구진은 \"VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality\"라는 제목의 새로운 기술 논문을 발표했습니다. 요약 발췌: \"현대의 대형 언어 모델(LLM)은 이질적인 메모리 액세스 패턴을 나타냅니다. 모델 가중치 및 변수에 대한 대량 순차 전송, 신흥 스파스 어텐션 메커니즘 하에서 키-값 캐시에 대한 스파스 액세스. 이 하이브리드... » 더 읽기 더 효율적인 LLM 디코딩(SNU)을 위한 포스트 Variable-Granularity HBM이 Semiconductor Engineering에서 처음 등장했습니다.",
     "source": "SemiEngineering",
     "date": "2026-12-29",
     "link": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
     "original_title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
     "lang": "en"
   },
+  "https://www.donga.com/news/Society/article/all/20261229/135280122/2": {
+    "title": "의정부 상가 화재… 인명 피해는 없어",
+    "summary": "28일 경기 의정부시 장암동의 한 상가에서 불이 나 소방대원들이 진화 작업을 벌이고 있다. 이날 오전 7시 56분경 불이 난 뒤 검은 연기가 치솟으면서 119에 신고 50여 건이 접수됐다. 불은 건물 2개 동을 태우고 4시간 6분 만에 완전히 꺼졌다. 인명 피해는 없었다.",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-29",
+    "link": "https://www.donga.com/news/Society/article/all/20261229/135280122/2",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261229/135278981/2": {
+    "title": "SL공사, 카자흐스탄서 매립가스 발전 추진",
+    "summary": "수도권매립지관리공사(SL공사)는 카자흐스탄 알마티주와 카라사이 매립가스 발전사업 추진을 위한 업무협약(MOU)을 체결했다고 28일 밝혔다. 협약에 따라 SL공사는 쓰레기 매립장 운영 경험과 매립가스 자원화 기술 등을 알마티주가 도입할 수 있도록 협력 체계를 구축하게 된다. 카라사이 매립가스 발전사업은 이 지역의 생활폐기물 매립장에서 발생하는 매립가스를 모아 전력을 생산하는 온실가스 감축 프로젝트다. 알마티주 카라사이 지역에 위치한 아이테이 매립장은 약 203ha(헥타르) 규모로 하루 평균 1500t의 폐기물이 반입된다. SL공사는 “이곳에서 발생하는 메탄을 발전 연료로 활용하면 온실가스 배출을 줄이는 동시에 현지 전력 공급에도 기여할 수 있다”고 설명했다. SL공사는 알마티주와 공동으로 아이테이 매립장에 5MW(메가와트) 규모의 매립가스 발전시설을 설치해 15년간 약 325만 t의 온실가스를 감축할 계획이다. 총 시설 설치비 298억 원 가운데 100억 원은 기후에너지환경부의 온",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-29",
+    "link": "https://www.donga.com/news/Society/article/all/20261229/135278981/2",
+    "original_title": "",
+    "lang": "ko"
+  },
   "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/": {
-    "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-    "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
+    "title": "MacDermid Alpha, SiC, GaN 포장 재료를 인도에 가져옴",
+    "summary": "MacDermid Alpha의 Bengaluru 애플리케이션 연구소 및 현지화 계획은 EV, 데이터 센터 및 재생 에너지 수요를 충족하는 것을 목표로 합니다. MacDermid Alpha가 SiC, GaN 포장 재료를 인도에 가져옴이라는 게시물이 EE Times에 처음 게재되었습니다.",
     "source": "EE Times",
     "date": "2026-12-29",
     "link": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
     "original_title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
     "lang": "en"
   },
+  "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/": {
+    "title": "실리콘 팹에서 AI 공장까지: 무어의 법칙과 자본 교체의 경제학",
+    "summary": "반도체 제조 역사는 AI 인프라의 하드웨어 교체 주기, 경제적 감가상각, 자본 생산성을 이해하기 위한 프레임워크를 제공합니다. 실리콘 팹에서 AI 공장으로: 무어의 법칙과 자본 교체의 경제학이라는 게시물이 EE Times에 처음 게재되었습니다.",
+    "source": "EE Times",
+    "date": "2026-12-28",
+    "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+    "original_title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+    "lang": "en"
+  },
+  "https://www.etnews.com/20261228000270": {
+    "title": "송도 바이오 생산능력 115만리터 돌파…정부, 소부장 자립 속도",
+    "summary": "인천 송도 바이오의약품 생산설비 규모가 115만5000ℓ로 6년 만에 두 배 이상 늘어난 가운데 정부가 수입 의존도 95%에 달하는 바이오 원부자재 국산화에 나선다. 정부가 직접 국산 원료 품질을 인증하고, 제약·바이오 기업이 수입 원료를 국산으로 교체할 때 따르는 인허가 부담도 낮춘다. 식품의약품안전처는 31일 '바이오의약품 위탁개발생산 기업 등의 규제지원에 관한 특별법'(CDMO 특별법)을 시행하고 바이오의약품 원료물질 인증제를 도입한다.",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-28",
+    "link": "https://www.etnews.com/20261228000270",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261228000277": {
+    "title": "유안타증권, 안전보건경영시스템 'ISO45001' 인증 획득",
+    "summary": "유안타증권이 평가인증기관 ICR로부터 안전보건경영시스템 국제표준 'ISO45001' 인증을 획득했다고 28일 밝혔다. ISO45001은 국제표준화기구(ISO)가 제정한 안전보건경영시스템 표준으로, 업무 관련 재해와 질병을 예방하고 안전하고 건강한 근무환경을 조성하기 위한 조직의 관리체계와 운영 요구사항을 규정한다. 임직원이 안심하고 업무에 집중할 수 있는 근무환경을 조성하기 위해 법적 및 시스템적 기준을 마련하고, 산업안전보건 활동을 통해 예방",
+    "source": "전자신문 IT",
+    "date": "2026-12-28",
+    "link": "https://www.etnews.com/20261228000277",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261228000158": {
+    "title": "'원자력 안전 및 진흥의 날'…정부, 글로벌 SMR 공급망 핵심 거점 육성",
+    "summary": "정부가 혁신형 소형모듈원자로(i-SMR) 개발을 가속화하고 차세대 원자로 개발을 위한 대형 연구개발·사업화(R&amp;BD) 프로그램에 착수한다. 재생에너지와 원전이 조화롭게 공존하는 에너지 정책을 수립하는 한편 우리나라를 글로벌 SMR 공급망 핵심 거점으로 육성한다. 과학기술정보통신부는 기후에너지환경부, 산업통상부, 원자력안전위원회와 28일 서울 중구 웨스틴조선호텔에서 '제16회 원자력 안전 및 진흥의 날' 기념행사를 공동 개최했다. 행사에는 배경훈",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-28",
+    "link": "https://www.etnews.com/20261228000158",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261228000244": {
+    "title": "칠갑농산, 스마트 생태공장 구축… 연간 전력 92만kWh·온실가스 384톤 줄일 전망",
+    "summary": "충남 청양의 떡·면류 식품기업 칠갑농산이 2026년 스마트 생태공장 구축사업의 설비 구축을 마쳤다. 이번 사업으로 공장의 전력 사용량은 연간 약 92만kWh, 온실가스 배출량은 연간 약 384톤 줄어들 것으로 회사는 보고 있다. 에너지 비용으로는 해마다 약 1억 8,500만 원을 아끼는 셈이다. 전체 전력 절감량의 상당 부분은 연중 24시간 가동되는 저온저장고의 냉동설비 교체를 통해 확보될 것으로 예상된다. 스마트 생태공장 구축사업은 기업이 온",
+    "source": "전자신문 IT",
+    "date": "2026-12-28",
+    "link": "https://www.etnews.com/20261228000244",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261228/135273863/1": {
+    "title": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아",
+    "summary": "27일 오후 경기 용인시 처인구 포곡읍의 한 가구 공장에서 불이 나 소방 당국이 4시간 50여 분 만인 28일 오전 2시 30분께 큰불을 잡았다.소방 당국에 따르면 불은 27일 오후 9시 38분께 발생했다. 소방 당국은 연소 확대를 우려해 오후 9시 55분께 대응 1단계를 발령했다.대응 1단계는 관할 소방서 인력 전체와 인접 소방서 4곳 이하의 인력·장비를 동원하는 경보령이다. 화재 규모와 피해 정도에 따라 대응 2~3단계로 확대될 수 있다.소방 당국은 장비 22대와 인원 59명을 투입해 진화 작업을 벌였으며, 28일 오전 2시 30분께 큰불을 잡았다.현재까지 인명피해는 없는 것으로 파악됐다.경찰과 소방 당국은 잔불 정리와 현장 수습을 마치는 대로 정확한 화재 원인과 피해 규모 등을 조사할 방침이다.(용인=뉴스1)",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-28",
+    "link": "https://www.donga.com/news/Society/article/all/20261228/135273863/1",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261227/135273273/2": {
+    "title": "노동부 소속-산하기관 4년간 43만명 개인정보 유출",
+    "summary": "최근 4년간 고용노동부 산하 공공기관과 지방고용노동청에서 약 43만 명의 개인정보가 유출된 것으로 나타났다. 한국산업안전보건공단은 약 9만 명의 개인정보가 무단 반출된 사실을 2년 9개월이 지나서야 파악했다. 27일 국회 기후에너지환경노동위원회 소속 국민의힘 이종배 의원이 노동부에서 받은 자료에 따르면 2023년부터 이달 21일까지 노동부 소속 및 산하기관에서 총 42건의 개인정보 유출 사고가 발생했다. 지방고용노동청 등 소속 기관 31건, 산하 공공기관 11건이다. 유출 인원을 단순 합산하면 43만5289명으로, 이 중 99.2%가 산하 공공기관에 집중됐다. 특히 산업안전보건공단은 2024년 2월 8만9448명의 이름과 휴대전화번호가 무단 반출됐지만, 지난달 5일에서야 사고 사실을 인지했다. 근로복지공단은 이달 15일 한 직원이 파일을 잘못 첨부해 2만4455명의 이름과 생년월일, 보수총액 등을 유출했다. 외부 해킹에 따른 개인정보 유출도 잇따랐다. 2023년엔 한국고용정보원",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-28",
+    "link": "https://www.donga.com/news/Society/article/all/20261227/135273273/2",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261226/135264287/2": {
+    "title": "약가-관세-특허… 제약바이오 법률 난제 해결",
+    "summary": "글로벌 제약바이오 업계에 규제가 한꺼번에 몰려오고 있다. 미국은 올해 9월 말부터 무역확장법 제232조에 따른 의약품 관세를 적용하는 한편 생물보안법을 통해 국내 기업에 공급망 실사라는 숙제를 안겼다. 국내에서도 내년 4월 ‘약제 상한금액 재평가’에 따른 1단계 약가 인하가 시행된다. 또 디지털의료제품법과 의약품 판촉영업자(CSO) 신고제, 개정 의료기기법이 맞물려 돌아간다. 신약 하나를 내놓거나 해외 파트너와 계약 하나를 맺는 데도 약가와 인허가, 컴플라이언스, 통상 판단이 한꺼번에 얽히는 셈이다. 이는 법무법인(유한) 대륙아주가 지난달 25일 ‘헬스케어 전략센터’를 출범한 배경이다. 오인서 센터장(사법연수원 23기)은 “약가·인허가·통상·거래 이슈가 한꺼번에 몰려오는 지금 기업에 필요한 것은 쟁점마다 다른 창구가 아니라 하나의 의사결정을 끝까지 함께하는 파트너”라고 말했다.193억 배상 판결 뒤집고 241억 받아내 센터가 내세우는 근거는 구성원들이 쌓아온 성적표다. 사전 예",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-28",
+    "link": "https://www.donga.com/news/Society/article/all/20261226/135264287/2",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261226/135264327/2": {
+    "title": "선례 없는 공정거래 분쟁… 전문가 150여 명 ‘새 법리’ 개척",
+    "summary": "국내 한 포털 사업자는 2020년 공정거래위원회로부터 267억 원의 과징금 처분을 받았다. 공정위는 이 사업자가 자사 오픈마켓 상품이 자사 비교쇼핑 검색 결과에 우선 노출되도록 ‘검색 알고리즘’을 조정했다고 봤다. 공정거래법에 어긋나는 차별 행위라는 판단이었다. 포털 사업자의 검색 알고리즘 조정과 자사 우대를 경쟁 당국이 제재한 첫 사례였다. 사업자는 행정소송을 냈지만 서울고법도 공정위 손을 들어줬다. 대법원 판단만 남은 상황에서 김앤장 공정거래그룹 변호사들이 투입됐다. 변론의 핵심은 두 가지였다. 검색 알고리즘 연구·조정은 검색 결과의 다양성을 확보하기 위한 과정이었고, 그로 인해 오픈마켓 시장에서 경쟁이 부당하게 제한되지 않았다는 점을 입증하는 것이었다. 소송의 판도는 지난해 10월 대법원 판결이 나오면서 뒤집혔다. 대법원이 “시장지배적 플랫폼이라는 이유만으로 자사와 타사 상품·용역을 동등하게 대우하도록 요구할 법령상 근거가 없고 당시 신규 사업자들이 시장에 진입하는 등 유효",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-28",
+    "link": "https://www.donga.com/news/Society/article/all/20261226/135264327/2",
+    "original_title": "",
+    "lang": "ko"
+  },
   "https://spectrum.ieee.org/top-power-energy-news-2026": {
-    "title": "The Top 5 Energy Stories of 2026",
-    "summary": "This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strained, and spread out power demand by building fleets of micro–data centers right next to substations. But engineers quietly advanced fascinating projects for other applications too, and communities far from data centers built energy solutions that suited their unique power needs. It turns out that these were the stories our readers were most keen to learn about, judging by the number of online visitors. So if you’re sick of hearing about AI’s power demand, here’s some good news: Below we give you Spectrum ’s top five energy stories of 2026, and not one of them is about data centers. 1. Delhi’s Epic Power-Grid Fix Sanchit Khanna/Hindustan Times/Getty Images The city of Delhi used to lose half ",
+    "title": "2026년 상위 5개 에너지 스토리",
+    "summary": "올해는 AI 에너지 난제를 해결하는 것이 에너지 부문의 모든 사람들이 이야기하는 전부인 것처럼 느껴질 때가 많았습니다. 엔지니어들은 데이터 센터의 급격한 전력 변동으로부터 그리드를 보호하고, 그리드에 부담이 있을 때 전력 사용을 줄일 수 있도록 데이터 센터를 에너지 유연성 있게 만들고, 변전소 바로 옆에 마이크로 데이터 센터를 구축하여 전력 수요를 분산시키는 방법을 찾아왔습니다. 그러나 엔지니어들은 조용히 다른 응용 분야에 대한 흥미로운 프로젝트를 진행했으며, 데이터 센터에서 멀리 떨어진 지역 사회는 고유한 전력 요구 사항에 맞는 에너지 솔루션을 구축했습니다. 이는 온라인 방문자 수로 판단할 때 독자들이 가장 배우고 싶어하는 이야기인 것으로 나타났습니다. 따라서 AI의 전력 수요에 대해 듣는 것이 지겹다면 여기 좋은 소식이 있습니다. 아래에서는 Spectrum의 2026년 상위 5대 에너지 기사를 제공하는데, 그 중 데이터 센터에 관한 내용은 하나도 없습니다. 1. 델리의 엄청난 전력망 수정 Sanchit Khanna/Hindustan Times/Getty Images 델리시는 절반을 잃었습니다.",
     "source": "IEEE Spectrum · Energy",
     "date": "2026-12-27",
     "link": "https://spectrum.ieee.org/top-power-energy-news-2026",
     "original_title": "The Top 5 Energy Stories of 2026",
     "lang": "en"
   },
-  "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/": {
-    "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-    "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .",
-    "source": "EE Times",
-    "date": "2026-12-24",
-    "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-    "original_title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-    "lang": "en"
+  "https://www.etnews.com/20261227000005": {
+    "title": "SK하이닉스가 업계 처음으로 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다",
+    "summary": "SK하이닉스가 업계 처음으로 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다. 경쟁사보다 수개월 이상 빠른 것으로 차세대 인공지능(AI) 메모리 시장 주도권을 보다 견고히 하려는 포석이다. SK하이닉스는 27일 HBM4E 8단(32GB) 제품 양산을 시작했다고 밝혔다. 지난 6월 HBM4E 12단(48GB) 샘플을 공급한 데 이어, 시장 수요 변화에 선제 대응해 8단 제품 양산 시점을 당초 계획보다 앞당겼다. HBM4E는 6세대 고대역폭메모",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-27",
+    "link": "https://www.etnews.com/20261227000005",
+    "original_title": "",
+    "lang": "ko"
   },
-  "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling": {
-    "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-    "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increasingly turning to direct-to-chip liquid cooling (D2C) — an approach that removes heat far more efficiently than traditional air systems. But simply bringing coolant to the processor isn’t enough. The real performance gains come from how precisely that fluid is controlled, metered, and distributed to the chip. This article explores how precision microfluidic components can help thermal design engineers get more out of their direct-to-chip cooling systems through smarter flow control. To do tha",
-    "source": "IEEE Spectrum · Energy",
-    "date": "2026-12-23",
-    "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-    "original_title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-    "lang": "en"
+  "https://www.etnews.com/20261223000320": {
+    "title": "새해 '패널 레벨 패키징(PLP)' 공정 시장 본격 개화…공급망 구축 잰걸음",
+    "summary": "반도체 칩을 웨이퍼 대신 사각 패널에서 패키징해 완성하는 '패널레벨패키징(PLP)' 공정이 새해 본격 확대될 것으로 전망된다. 글로벌 반도체 제조사들이 서둘러 PLP 공정에 뛰어든데다, 자체 인공지능(AI) 칩을 준비하는 빅테크들도 PLP 공정을 채택하고 있어서다. 수요 급증으로 PLP 소재·부품·장비(소부장) 생태계도 함께 성장할 것으로 관측된다. 업계에 따르면, 세계 최대 반도체 위탁생산(파운드리) 기업 TSMC는 자사 PLP 공정인 'Co",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-27",
+    "link": "https://www.etnews.com/20261223000320",
+    "original_title": "",
+    "lang": "ko"
   },
-  "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/": {
-    "title": "Apply now: Entries open for the edie Awards 2027",
-    "summary": "The UK’s largest corporate sustainability awards scheme is celebrating its 20th year with a restructured programme, built around three pillars and new categories including AI, water and adaptation. Entries close on 13 January.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-23",
-    "link": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
-    "original_title": "Apply now: Entries open for the edie Awards 2027",
-    "lang": "en"
+  "https://www.etnews.com/20261227000023": {
+    "title": "삼성화재 이어 KB손보도 英 로이즈 공략 확대…해외로 눈 돌리는 보험업계",
+    "summary": "삼성화재에 이어 KB손해보험이 영국 로이즈 보험시장 공략에 속도를 낸다. 국내 보험시장이 포화 상태에 이르고 저출산·고령화 등 인구구조 변화로 성장 한계에 직면하자, 대형 보험사들이 해외서 새로운 먹거리를 찾는 모습이다. 27일 보험업계에 따르면 KB손해보험은 이달 영국 현지법인 KB인슈어런스런던이 발행한 보통주 687만3065주를 687만3065파운드(약 118억원)에 취득했다. 지난 9월 18일 자본금 25만파운드로 영국법인을 설립한 지 석",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-27",
+    "link": "https://www.etnews.com/20261227000023",
+    "original_title": "",
+    "lang": "ko"
   },
-  "https://www.edie.net/a-very-merry-christmas-and-a-happy-new-year-2027-from-edie/": {
-    "title": "A very Merry Christmas and a Happy New Year 2027 from edie!",
-    "summary": "The edie editorial team is signing off for a well-deserved break until the New Year. However, we are leaving you with some festive treats to tide you over, help you recap on the year’s biggest sustainability stories and plan ahead for 2027.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-23",
-    "link": "https://www.edie.net/a-very-merry-christmas-and-a-happy-new-year-2027-from-edie/",
-    "original_title": "A very Merry Christmas and a Happy New Year 2027 from edie!",
-    "lang": "en"
+  "https://www.etnews.com/20261227000020": {
+    "title": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
+    "summary": "삼성전자가 실외기 한 대로 공기 냉방과 바닥 난방, 급탕을 모두 제공하는 가정용 히트펌프 'EHS 올인원'을 국내에 출시한다. 앞서 4월 내놓은 'EHS 히트펌프 보일러'에 냉방 겸용 제품을 더해 라인업을 넓혔다. 공기를 직접 냉방하는 방식과 물을 활용한 난방·급탕 방식을 결합했다. 삼성전자는 국내 난방 전기화 보급사업 참여사 중 최초라고 설명했다. 실외기 한 대에 에어컨 실내기와 난방·급탕 설비를 연결해 실외기를 따로 둘 필요가 없다. 핵심은",
+    "source": "전자신문 IT",
+    "date": "2026-12-27",
+    "link": "https://www.etnews.com/20261227000020",
+    "original_title": "",
+    "lang": "ko"
   },
-  "https://www.edie.net/from-burnhams-arrival-to-cop31s-collapse-the-12-biggest-sustainability-stories-of-2026-part-two/": {
-    "title": "From Burnham’s arrival to COP31’s collapse: The 12 biggest sustainability stories of 2026 (Part Two)",
-    "summary": "As the end of the year approaches, edie summarises 12 of the biggest stories of the year in the fields of environmental policy and corporate sustainability, including a new UK Prime Minister, the SBTi's fresh net-zero standard and a no-deal climate summit.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-23",
-    "link": "https://www.edie.net/from-burnhams-arrival-to-cop31s-collapse-the-12-biggest-sustainability-stories-of-2026-part-two/",
-    "original_title": "From Burnham’s arrival to COP31’s collapse: The 12 biggest sustainability stories of 2026 (Part Two)",
-    "lang": "en"
+  "https://www.donga.com/news/Society/article/all/20261226/135269349/1": {
+    "title": "시흥 아파트 6층서 화재, 여고생 1명 사망…주민 50여 명 대피 끝 완진",
+    "summary": "26일 오후 7시 2분께 경기 시흥시 신천동 15층짜리 아파트 6층 세대에서 불이 나 이 집에 살던 고등학생 1명이 숨졌다. 경찰과 소방 당국에 따르면 고등학생 A 양은 심정지 상태로 구조돼 인근 병원으로 옮겨졌으나 30여 분 만인 오후 7시 38분께 사망했다. 총대피 인원은 50여 명으로 집계됐다. 신고를 접수한 소방 당국은 장비 25대와 인력 75명을 투입해 최초 신고 접수 약 40분 만인 오후 7시 41분께 불을 완전히 껐다. 경찰은 A 양이 집에 홀로 있던 중 불이 난 것으로 보고 정확한 경위를 조사 중이다.(시흥=뉴스1)",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-26",
+    "link": "https://www.donga.com/news/Society/article/all/20261226/135269349/1",
+    "original_title": "",
+    "lang": "ko"
   },
-  "https://www.edie.net/bonaire-climate-ruling-and-global-wind-and-solar-milestones-the-sustainability-success-stories-of-2026/": {
-    "title": "Bonaire climate ruling and global wind and solar milestones: The sustainability success stories of 2026",
-    "summary": "For the final edition of our Sustainability Success Stories series for 2026, edie looks back at some of the year's notable developments across the sustainability sector.",
-    "source": "edie (환경 비즈니스)",
-    "date": "2026-12-23",
-    "link": "https://www.edie.net/bonaire-climate-ruling-and-global-wind-and-solar-milestones-the-sustainability-success-stories-of-2026/",
-    "original_title": "Bonaire climate ruling and global wind and solar milestones: The sustainability success stories of 2026",
-    "lang": "en"
+  "https://www.etnews.com/20261226000021": {
+    "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
+    "summary": "삼성전자가 자체 애플리케이션(앱) 장터 '갤럭시 스토어'에 인공지능(AI) 기반 앱 요약 기능을 도입한다. 이용자가 앱의 주요 기능과 특징을 한눈에 파악할 수 있도록 지원하는 서비스다. 26일 샘모바일 등 외신에 따르면 삼성전자는 갤럭시S26 시리즈 대상 원UI 9.5 베타 버전에서 'AI 앱 오버뷰(AI App Overview)' 기능을 개발 중이다. 이 기능은 갤럭시 스토어에 등록된 앱과 게임의 상세 설명을 AI로 분석해 4~5개 핵심 항목",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-26",
+    "link": "https://www.etnews.com/20261226000021",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.donga.com/news/Society/article/all/20261226/135268841/1": {
+    "title": "부산 기장군 농막서 불…인접 차량 1대·창고 전소",
+    "summary": "부산 기장군의 한 농막에서 불이 나 농막은 물론 인접한 주택 창고 1동 및 차량 1대도 전소됐다.26일 부산소방재난본부에 따르면 이날 오전 4시 25분쯤 부산 기장군 장안읍의 한 비닐하우스 농막에서 화재가 발생했다.한국도로공사 울산지사 상황실의 신고를 접수한 소방은 인원 72명 및 펌프·물탱크 등 장비 21대를 동원해 화재발생 50여 분 만인 새벽 5시 13분 완진했다.불은 인접한 주택창고로 번져 해당 창고 및 주변에 있던 차량 1대가 완전히 불에 탔다. 소방은 2355만 원 상당의 재산피해가 발생한 것으로 추산했다. 사고 당시 주변에 주민 등이 없어 인명피해는 발생하지 않았다.소방은 현장조사 결과 농막 내부에서 최초 발화가 일어난 것으로 보고 있다. 다만 최초 신고접수가 장시간 지연된 데다 농막 내부 피해가 극심해 발화지점을 특정하기 어려운 만큼 오는 28일 유관기관 합동감식을 통해 정확한 발화지점 및 원인을 특정할 계획이다.(부산=뉴스1)",
+    "source": "동아일보 (사회/사고)",
+    "date": "2026-12-26",
+    "link": "https://www.donga.com/news/Society/article/all/20261226/135268841/1",
+    "original_title": "",
+    "lang": "ko"
+  },
+  "https://www.etnews.com/20261223000012": {
+    "title": "호남 반도체 클러스터 내년 첫 삽…'제2의 반도체 생산거점' 도약",
+    "summary": "호남권 반도체 클러스터 조성사업이 내년부터 본격적인 실행 단계에 들어간다. 정부가 2027년 7월 호남권 반도체 국가산업단지를 지정하고 전력·용수 등 핵심 기반시설 공사에 착수하기로 하면서 수도권에 이어 호남을 대한민국 제2의 반도체 생산거점으로 육성하기 위한 대형 프로젝트가 속도를 내고 있다. 정부가 최근 발표한 '2027년 경제정책방향'에 따르면 호남권 반도체 클러스터는 재생에너지 기반 반도체·인공지능(AI) 산업의 핵심 거점으로 조성된다.",
+    "source": "전자신문 (전체)",
+    "date": "2026-12-26",
+    "link": "https://www.etnews.com/20261223000012",
+    "original_title": "",
+    "lang": "ko"
   }
 }
